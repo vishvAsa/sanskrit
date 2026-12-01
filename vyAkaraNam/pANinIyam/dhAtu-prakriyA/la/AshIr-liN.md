@@ -43,7 +43,7 @@ unicode_script: devanagari
  वर्धिषीष्ठाः वर्धिषीयास्थाम् वर्धिषीध्वम्  
  वर्धिषीय वर्धिषीवहि वर्धिषीमहि
 
-<div class="js_include" url="../../angAni/ArdhadhAtuka-kAryANi/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/ArdhadhAtuka-kAryANi/" newLevelForH1="4" includeTitle="true"> </div>
 
 ## अङ्गकार्याणि
 कित्त्वकार्याणि।

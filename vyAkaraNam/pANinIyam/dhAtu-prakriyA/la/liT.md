@@ -47,7 +47,7 @@ unicode_script: devanagari
 <div class="js_include" url="../../angAni/kNit/"  newLevelForH1="3" includeTitle="true"> </div>
 
 
-<div class="js_include" url="../../angAni/abhyAsaH/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/abhyAsaH/" newLevelForH1="3" includeTitle="true"> </div>
 
 ## अभ्यासयोजनम्
 - अभ्यासस्य सम्प्रसारणम् पिति

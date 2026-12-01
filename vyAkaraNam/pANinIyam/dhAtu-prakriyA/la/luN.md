@@ -30,18 +30,19 @@ unicode_script: devanagari
 ### इडागमः
 - [आनुकूल्यविचारोऽत्र](../../angAni/iDAgama-nishcayaH/)।
 
-<div class="js_include" url="../../angAni/ArdhadhAtuka-kAryANi/"  newLevelForH1="1" includeTitle="true"> 
-## लोपक्रिया
+<div class="js_include" url="../../angAni/ArdhadhAtuka-kAryANi/" newLevelForH1="4" includeTitle="true">
+- सार्वधातुकार्धधातुकयोः [गुण इकः]। पुगन्तलघूपधस्य च।
+
+##### लोपक्रिया
 अतो लोपः । यस्य हलः। णेर् अनिटि। निष्ठायां सेटि ।
 
 - [अत्र](https://docs.google.com/spreadsheets/d/1DVFj51q9dd34v_-78pAZ3zyNsaUrMO6NPm2JzGeQFDw/edit#gid=37) विस्तारः।
 
-## धात्वादेशाः
+##### धात्वादेशाः
 - [अत्र](https://docs.google.com/spreadsheets/d/1DVFj51q9dd34v_-78pAZ3zyNsaUrMO6NPm2JzGeQFDw/edit#gid=37) विस्तारः।
 
-### आद् एच् अशिति 
+###### आद् एच् अशिति 
 विस्तारो [ऽत्र](https://docs.google.com/spreadsheets/d/1DVFj51q9dd34v_-78pAZ3zyNsaUrMO6NPm2JzGeQFDw/edit#gid=39)।
-  
 </div>
 
 ## सिचि

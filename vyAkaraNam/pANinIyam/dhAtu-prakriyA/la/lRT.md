@@ -17,5 +17,5 @@ unicode_script: devanagari
 ### इडागमः
 - [आनुकूल्यविचारोऽत्र](../../angAni/iDAgama-nishcayaH/)।
 
-<div class="js_include" url="../../angAni/ArdhadhAtuka-kAryANi/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/ArdhadhAtuka-kAryANi/" newLevelForH1="4" includeTitle="true"> </div>
 

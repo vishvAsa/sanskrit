@@ -15,9 +15,9 @@ unicode_script: devanagari
 थास् आथाम् ध्वम्  
 इट् वहि महिङ्
 
-<div class="js_include" url="../../angAni/sArvadhAtuka-saMjJNA/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/sArvadhAtuka-saMjJNA/" newLevelForH1="3" includeTitle="true"> </div>
 
-<div class="js_include" url="../../angAni/sArvadhAtuka-kAryANi/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/sArvadhAtuka-kAryANi/" newLevelForH1="3" includeTitle="true"> </div>
 
 ## सन्धिकार्यम्
 

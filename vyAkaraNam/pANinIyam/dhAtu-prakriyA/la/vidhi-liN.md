@@ -18,9 +18,9 @@ unicode_script: devanagari
 ईय ईवहि ईमहि
   - +++(प्रायेण ईयङ् + लङ् इति स्मर्तुम् उचितम् - ईरन्‌, ईय इति विहाय।)+++
 
-<div class="js_include" url="../../angAni/sArvadhAtuka-saMjJNA/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/sArvadhAtuka-saMjJNA/" newLevelForH1="3" includeTitle="true"> </div>
 
-<div class="js_include" url="../../angAni/sArvadhAtuka-kAryANi/"  newLevelForH1="1" includeTitle="true"> </div>
+<div class="js_include" url="../../angAni/sArvadhAtuka-kAryANi/" newLevelForH1="3" includeTitle="true"> </div>
 
 
 ## सन्धिकार्यम्
