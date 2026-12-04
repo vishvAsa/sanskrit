@@ -1,5 +1,5 @@
 +++
-title = "+चिदस्थिमाला"
+title = "+वैद्यनाथपायगुण्डः - चिदस्थिमाला"
 unicode_script = "devanagari"
 +++
 

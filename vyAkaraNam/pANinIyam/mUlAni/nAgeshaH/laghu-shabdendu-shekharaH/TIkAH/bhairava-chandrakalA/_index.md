@@ -1,5 +1,5 @@
 +++
-title = "+चन्द्रकला"
+title = "+भैरवमिश्रः - चन्द्रकला"
 unicode_script = "devanagari"
 +++
 

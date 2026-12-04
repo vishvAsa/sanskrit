@@ -1,5 +1,5 @@
 +++
-title = "+बृहच्छब्दरत्न"
+title = "+हरिदीक्षितः - बृहच्छब्दरत्नम्"
 unicode_script = "devanagari"
 +++
 
