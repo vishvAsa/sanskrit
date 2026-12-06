@@ -30,7 +30,7 @@ All three are raw OCR of the *Tattva-muktā-kalāpa* / *Sarvārtha-siddhi* corpu
 | `kn.md` | ~4.0 KB | Kannada commentary in Devanāgarī with embedded Sanskrit ślokas/pratīkas; stray page headers (`जीवसर`, `87`, `- 72 -`, `श्लोक 2]`) to remove | 8 OCR errors across Kannada and Sanskrit, incl. `स्याब्यास्`, `वर्ष्म`, `चर्मदृष्टेर्`; Kannada words must **not** be hyphenated |
 | `ta.md` | ~8.6 KB | Tamil commentary in Devanāgarī with embedded Sanskrit verses; title/maṅgala verses to restore | 5 errors, all in embedded Sanskrit (`प्रम्ह`, `पोदायनर्`, …); Tamil words must **not** be hyphenated or "corrected" |
 
-Eval inputs, per-language prompts and all raw outputs are in the scratch dir `/tmp/opencode/model_eval/` (not committed: `sa.md`, `kn.md`, `ta.md`, `run_eval.py`, `outputs/`); the prompt itself is `~/gitland/vishvAsa/dyumatsyAH/content/prakriyA/proofreading/editing/AI-prompt/Sanskrit_devanAgarI_markdown.md`.
+Eval inputs, per-language prompts and all raw outputs are in the scratch dir `/tmp/opencode/model_eval/` (not committed: `sa.md`, `kn.md`, `ta.md`, `run_eval.py`, `outputs/`); the prompt itself is `~/gitland/vishvAsa/sanskrit/content/lekhanam/proofreader/llm/prompt/Sanskrit_devanAgarI_markdown.md`.
 
 ## Caveats
 
