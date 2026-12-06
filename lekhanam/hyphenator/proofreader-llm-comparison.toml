@@ -1,0 +1,71 @@
+[[data]]
+Model = "gemini-4-hydrogen #xhigh ✓"
+"Sanskrit (sa)" = "12/12; exact देहातिरेकं; caught 6-4-2"
+"Kannada (kn)" = "8/8; [[स्याब्यास्|??]]"
+"Tamil (ta)" = "5/5 + title; 0 over-edits"
+Verdict = "Most precise; 61k–88k tokens."
+"s/pg" = "361–762"
+
+[[data]]
+Model = "gemini-4-hydrogen #high ✓"
+"Sanskrit (sa)" = "11/12 + caught 6-4-2"
+"Kannada (kn)" = "8/8; watch [[[ typo"
+"Tamil (ta)" = "5/5; 0 over-edits"
+Verdict = "For subtle citation/verse doubts."
+"s/pg" = "129–169"
+
+[[data]]
+Model = "gemini-4-hydrogen #medium ✓"
+"Sanskrit (sa)" = "12/12; 0 false edits"
+"Kannada (kn)" = "8/8; 0 over-hyphenation"
+"Tamil (ta)" = "5/5; 0 over-edits"
+Verdict = "DEFAULT; best accuracy/speed."
+"s/pg" = "38–57"
+
+[[data]]
+Model = "gemini-4-hydrogen #low ✓"
+"Sanskrit (sa)" = "12/12; marks [[??]] not guesses"
+"Kannada (kn)" = "6/8; missed वर्ष्म, चर्मदृष्टेर्"
+"Tamil (ta)" = "5/5 + title; 0 over-edits"
+Verdict = "Fast first pass; verify output."
+"s/pg" = "20–23"
+
+[[data]]
+Model = "gemini-4-neon #high/#xhigh –"
+"Sanskrit (sa)" = "Timed out >900 s"
+"Kannada (kn)" = "Timed out >900 s"
+"Tamil (ta)" = "Not reached (>900 s)"
+Verdict = "Exceeds 15 min/snippet; avoid."
+"s/pg" = ">900"
+
+[[data]]
+Model = "gemini-4-neon #medium ✓"
+"Sanskrit (sa)" = "11/12; exact देहातिरेकं"
+"Kannada (kn)" = "8/8"
+"Tamil (ta)" = "5/5; 0 over-edits"
+Verdict = "2–3× slower than hydrogen#medium."
+"s/pg" = "109–137"
+
+[[data]]
+Model = "gemini-4-neon #low ✓"
+"Sanskrit (sa)" = "12/12; [[घनीयम्|गणनीयम्]]"
+"Kannada (kn)" = "6/8"
+"Tamil (ta)" = "5/5; 0 over-edits"
+Verdict = "Fallback if hydrogen quota tight."
+"s/pg" = "40–67"
+
+[[data]]
+Model = "muse-spark-1.3 ✗"
+"Sanskrit (sa)" = "7–9/12; false edits; sandhi broken"
+"Kannada (kn)" = "2–4/8; kept नीत-रागो"
+"Tamil (ta)" = "low/med: 12–15 false; high: 5/5"
+Verdict = "Avoid low/medium; high only ta."
+"s/pg" = "-"
+
+[[data]]
+Model = "Qwen3-14B LoRA –"
+"Sanskrit (sa)" = "97% char sim; 0% [[OLD|NEW]] recall"
+"Kannada (kn)" = "Sanskrit-only SFT"
+"Tamil (ta)" = "Sanskrit-only SFT"
+Verdict = "Good formatting; verify typos."
+"s/pg" = "offline"
