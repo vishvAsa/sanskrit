@@ -9,7 +9,7 @@ Benchmarks for **LLM OCR proofreading, hyphenation and Markdown formatting** of 
 - **`s/pg`** = wall-clock seconds for one snippet through `agy` (Gemini) or the model's own harness; token-heavy tiers report output+thinking tokens.
 - The `Model` column includes the effort tier. Rows are grouped by family, fastest/cheapest tier first within a family. `RECOMMENDED DEFAULT` marks the routing we actually use.
 
-<div class="spreadsheet" src="../proofreader-llm-comparison.toml" fullHeightWithRowsPerScreen=9> </div>
+<div class="spreadsheet" src="../llm-comparison.toml" fullHeightWithRowsPerScreen=9> </div>
 
 > **Default routing:** Use **`antigravity` `gemini-4-hydrogen#medium`** (or `gemini-4-hydrogen` via `llm/gemini` when API keys are unthrottled) for Sanskrit, Kannada-in-Devanāgarī, and Tamil-in-Devanāgarī OCR proofreading; escalate tricky Sanskrit passages to `gemini-4-hydrogen#high` or `gemini-4-neon#medium`. Always run `validate_proofread_markdown(..., strict_markers=True)` on outputs.
 
