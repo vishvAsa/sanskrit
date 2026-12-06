@@ -15,6 +15,7 @@ summary: "संस्कृत-पदानां समास-पद-भेद
 ### दोषा मार्जनीयाः
 **सावधानम्**! यन्त्रम् इदं दोषान् करोत्य् एव।  
 अल्पतर-दोष-दुष्टं फलं तु LLM-AI उपयुज्य लभताम् - Source: [TW](https://sanskrit.github.io/groups/dyuganga/projects/text/proofreading/editing/AI-prompt/Sanskrit_devanAgarI_markdown)।  
+विविध-LLM-प्रयोगाणां तुलना: [proofreader-llm-comparison](proofreader-llm-comparison/)।  
 
 ## परिचयः
 

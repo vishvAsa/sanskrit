@@ -30,11 +30,11 @@ All three are raw OCR of the *Tattva-muktā-kalāpa* / *Sarvārtha-siddhi* corpu
 | `kn.md` | ~4.0 KB | Kannada commentary in Devanāgarī with embedded Sanskrit ślokas/pratīkas; stray page headers (`जीवसर`, `87`, `- 72 -`, `श्लोक 2]`) to remove | 8 OCR errors across Kannada and Sanskrit, incl. `स्याब्यास्`, `वर्ष्म`, `चर्मदृष्टेर्`; Kannada words must **not** be hyphenated |
 | `ta.md` | ~8.6 KB | Tamil commentary in Devanāgarī with embedded Sanskrit verses; title/maṅgala verses to restore | 5 errors, all in embedded Sanskrit (`प्रम्ह`, `पोदायनर्`, …); Tamil words must **not** be hyphenated or "corrected" |
 
-Eval inputs, per-language prompts and all raw outputs are in `/tmp/opencode/model_eval/` (`sa.md`, `kn.md`, `ta.md`, `run_eval.py`, `outputs/`); the prompt itself is `~/gitland/vishvAsa/dyumatsyAH/content/prakriyA/proofreading/editing/AI-prompt/Sanskrit_devanAgarI_markdown.md`.
+Eval inputs, per-language prompts and all raw outputs are in the scratch dir `/tmp/opencode/model_eval/` (not committed: `sa.md`, `kn.md`, `ta.md`, `run_eval.py`, `outputs/`); the prompt itself is `~/gitland/vishvAsa/dyumatsyAH/content/prakriyA/proofreading/editing/AI-prompt/Sanskrit_devanAgarI_markdown.md`.
 
 ## Caveats
 
-- **Scores are error-recall checklists, not CER.** A `12/12` says the model caught every planted/known error; it does not prove it introduced none, which is why `Strict ok` and the false-edit notes matter just as much.
-- **Snippet length drives the speed spread.** The `sa`/`kn` snippets are ~1.5–4 KB; `ta` is ~8.6 KB. Compare tiers within a language, not across languages.
+- **Scores are error-recall checklists, not CER.** A `12/12` says the model caught every planted/known error; it does not prove it introduced none, which is why the `✓`/`✗` marker and the false-edit notes matter just as much.
+- **Snippet length drives the speed spread.** The `sa`/`kn` snippets are ~3.3–4.0 KB; `ta` is ~8.6 KB. Compare tiers within a language, not across languages.
 - **Re-run before trusting a row** after changing the prompt, model version, or effort mapping — several failures here (Muse over-edits, `[[[` typos) are prompt/settings-sensitive.
-- **Qwen3-14B rows are held-out metrics**, not this 3-language harness: `97.0%` char similarity, `62.5%` clause breaks, `0.0%` raw `[[OLD|NEW]]` recall on subtle one-character typos (`merger_veto_acc` `42.9%` → `100%` with the guards).
+- **The Qwen3-14B row is held-out metrics**, not this 3-language harness: `97.0%` char similarity, `62.5%` clause breaks, `0.0%` raw `[[OLD|NEW]]` recall on subtle one-character typos (`merger_veto_acc` `42.9%` → `100%` with the guards).
