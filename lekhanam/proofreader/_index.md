@@ -74,7 +74,7 @@ If in our experience, omitting one of the steps (usually the last) does not lead
 
 
 ### Fully manual workflow
-Within sanskrit text, you insert spaces and hyphens to the maximum possible extant, subject to the [pada-separation rules](pada-separation). So, you get text like - सिद्धिस् साध्ये सताम् अस्त्व् इत्य् अवदत् instead of सिद्धिस्साध्ये सतामस्त्वित्यवदत्.
+Within sanskrit text, you insert spaces and hyphens to the maximum possible extant, subject to the [pada-separation rules](/sanskrit/lekhanam/punctuation/pada-separation/). So, you get text like - सिद्धिस् साध्ये सताम् अस्त्व् इत्य् अवदत् instead of सिद्धिस्साध्ये सतामस्त्वित्यवदत्.
 
 ## Contribution levels
 Our expectation: when we read the corrected text, we expect to have atleast the same experience as reading the original pdf (if not better). <u>Even otherwise, if you leave the text in a significantly better state than earlier, it is valuable.</u>

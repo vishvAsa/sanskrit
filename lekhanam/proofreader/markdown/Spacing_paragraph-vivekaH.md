@@ -10,7 +10,7 @@ title = "Spacing, paragraph-विवेकः"
 - रिक्तस्थानम् = space, obtained by pressing "space bar" key.
 
 ## पदानि
-पदेषु नियमा [अन्यत्रोक्ताः](../../pada-separation)। 
+पदेषु नियमा [अन्यत्रोक्ताः](/sanskrit/lekhanam/punctuation/pada-separation/)। 
 
 ## Paragraphs
 - Paragraphs are separated by empty lines. Please remove empty spaces at the beginning of lines. निरन्तर-पङ्क्ति-चयानां (paragraph इत्येषां) विवेकः सम्यक् स्यात् - रिक्तपङ्क्ति-रिक्तस्थानादियोजनैः।

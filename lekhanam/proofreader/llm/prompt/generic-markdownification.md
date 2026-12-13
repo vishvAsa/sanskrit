@@ -33,7 +33,7 @@ Are you ready?
 
 
 ## English text with sanskrit footnotes
-See: [TW](/dyumatsyAH/prakriyA/proofreading/proposed/kANe-instructions)
+See: TW kANe-instructions (page removed from dyumatsyAH `prakriyA/proofreading/proposed/` in e944c05; recover from git history if needed)
 
 
 
