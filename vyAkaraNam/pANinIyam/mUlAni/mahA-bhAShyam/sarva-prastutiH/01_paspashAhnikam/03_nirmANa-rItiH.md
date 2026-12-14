@@ -15,35 +15,39 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-शब्दानुशासनमिदानीं कर्तव्यम् । तत्कथं कर्तव्यम्, किं शब्दोपदेशः कर्तव्यः, आहोस्वित् अपशब्दोपदेशः, आहोस्वित् उभयोपदेशः इति !
+शब्दानुशासनमिदानीं कर्तव्यम् । तत्कथं कर्तव्यम्, किं शब्दोपदेशः कर्तव्यः, आहोस्वित् अपशब्दोपदेशः, आहोस्वित् उभयोपदेशः इति ?
 
-S'abdanusāsana is now to be expounded. How should it be done? Is a list of correct words to be given, or a list of incorrect words; or both ?
+S'abdānuśāsana is now to be expounded. How should it be done? Is a list of correct words to be given, or a list of incorrect words; or both?
 
-अन्यतरोपदेशेन कृतं स्यात् । तद्यथा भक्ष्यनियमेन अभक्ष्यप्रतिषेधो गम्यते— पञ्च पञ्चनखा भक्ष्याः *" इत्युक्ते गम्यत एतद् अतोऽन्ये अभक्ष्या इति । अभक्ष्यप्रतिषेधेन वा भक्ष्यनियमः ; तद्यथा अभक्ष्यो ग्राम्यकुक्कुटः, अभक्ष्यो ग्राम्यसूकरः इत्युक्ते गम्यत एतद् 'आरण्यो भक्ष्यः' इति । एवमिहापि — यदि तावच्छब्दोपदेशः cf. भक्ष्याः श्वाविद्गोधाशशशल्यककच्छपखड्गाः खड्गवजीः पञ्चनखाः (Bodh. Dharma. 1-5. 131). and (Mahabharata, s'anti. 141, 70).
+अन्यतरोपदेशेन कृतं स्यात् । तद्यथा भक्ष्यनियमेन अभक्ष्यप्रतिषेधो गम्यते- "पञ्च पञ्चनखा भक्ष्याः” इत्युक्ते गम्यत एतद् अतोऽन्ये अभक्ष्या इति । अभक्ष्यप्रतिषेधेन वा भक्ष्यनियमः ; तद्यथा " अभक्ष्यो ग्राम्यकुक्कुटः, अभक्ष्यो ग्राम्यसूकरः " इत्युक्ते गम्यत एतद् 'आरण्यो भक्ष्यः' इति । एवमिहापि – यदि तावच्छब्दोपदेशः
 
-क्रियते, गौरि येतस्मिन्नुपदिष्टे, गम्यत एतद्गाव्यादयोऽपशब्दाः इति । अथाप्यपशब्दोपदेशः क्रियते, गाव्यादिषु उपदिष्टेषु, गम्यत एतद् 'गौरित्येष शब्द ' इति ॥
+Cf. भक्ष्याः श्वाविद्गोधाराशशल्यंकच्छपखड्गाः खड्गवर्जाः पञ्चनखाः (Bodh. Dharma.
 
-It is done by either method. From the injunction restricting the eatables, the non-eatables are inferred-when the injunction "Eat five five-clawed animals" is pronounced, it is inferred that all but those five animals are non-eatable. Similarly from the injunction restraining the non-eatables, the eatables are inferred. When the injunction 'Do not eat the domestic cock and the domestic pig' is pronounced, it is inferred that the wild cock and boar may be eaten. Similar is the case here also; if the list of correct words like it: is given, it is inferred that ref etc., are incorrect and if, on the other hand, the list of incorrect words like reft etc., is given, it may be inferred that : etc., are correct words.
+1-5. 131), and (Mahabharata, s'anti. 141, 70).
 
-NOTE 1. पञ्च पञ्चनखा भक्ष्याः - Is this अपूर्वविधिः, नियमविधिः or after arfafa: ? Since there is always a craving for every one to eat anything and hence even without this injunction one may eat the flesh of the five five-clawed animals, it is not अपूर्वविधिः like व्रीहीन् प्रोक्षति.
+क्रियते, गौरि येतस्मिन्नुपदिष्टे, गम्यत एतद्भाव्यादयोऽपशब्दाः इति । अथाप्यपशब्दोपदेशः क्रियते, गाव्यादिषु उपदिष्टेषु, गम्यत एतद् 'गौरित्येष शब्दः' इति ॥
 
-Cf. Kaiyaṭa's statement at farfar, ardenera.
+It is done by either method. From the injunction restricting the eatables, the non-eatables are inferred-when the injunction "Eat five five-clawed animals" is pronounced, it is inferred that all but those five animals are non-eatable. Similarly from the injunction restraining the non-eatables, the eatables are inferred. When the injunction 'Do not eat the domestic cock and the domestic pig' is pronounced, it is inferred that the wild cock and boar may be eaten. Similar is the case here also; if the list of correct words like गौ: is given, it is inferred that गावी etc., are incorrect and if, on the other hand, the list of incorrect words like गावी etc., is given, it may be inferred that गौ: etc., are correct words.
 
-It may be taken as परिसङ्ख्याविधिः like इमामगृभ्णन् रशनामृतस्य इत्यश्वाभिधानीमादत्ते, since by this injunction one is prevented from tasting the flesh of animals other than these five. Still Mahabhaṣyakāra takes it to be a fafafa: since it also wards off one from doing what is not mentioned there.
+NOTE 1. पञ्च पञ्चनखा भक्ष्याः - Is this अपूर्वविधिः, नियमविधिः or परिसङ्ख्याविधिः ? Since there is always a craving for every one to eat anything and hence even without this injunction one may eat the flesh of the five five-clawed animals, it is not अपूर्वविधिः like ब्रीहीन् प्रोक्षति.
+
+Cf. Kāiyaṭa's statement न त्वयं विधिः, अप्राप्तेरभावात्.
+
+It may be taken as परिसङ्ख्याविधिः like इमामगृभ्णन् रशनामृतस्य
+
+इत्यश्वाभिधानीमादत्ते, since by this injunction one is prevented from tasting the flesh of animals other than these five. Still Mahabhasyakara takes it to be a नियमविधिः since it also wards off one from doing what is not mentioned there.
 
 Cf. Nagōjibhatta's statement
 
-पाक्षिकाप्राप्तिकाप्राप्तांशपरिपूरणफलो नियमः । अन्यनिवृत्तिफला च परिसङ्ख्येति चेन्न। नियमेऽप्यप्राप्तांशपरिपूरणरूपफलबोधनद्वारा अर्थादन्यनिवृत्तेः सत्त्वेन अभेदमाश्रित्योक्तेः॥
+पाक्षिकाप्राप्तिकाप्राप्तांशपरिपूरणफलो नियमः । अन्यनिवृत्तिफला च परिसङ्ख्येति चेन्न | नियमेऽप्यप्राप्तांशपरिपूरणरूपफलबोधनद्वारा अर्थादन्यनिवृत्तेः सत्त्वेन अभेदमाश्रित्योक्तेः ॥
 
-NOTE 2. From Nagōjibhaṭṭa's statement
+NOTE 2. From Nagōjibhatta's statement
 
-ये तु पञ्चपदस्य तदतिरिक्ते लक्षणा, भक्ष्यपदस्य च अभक्ष्ये सा it is clear that some scholars took to mean 'other than five' and भक्ष्याः to mean अभक्ष्याः; Nagojibhatta refutes them. Among many reasons cited in support of his view, the most important is the statement of Mahābhāṣyakāra himself
+ये तु पञ्चपदस्य तदतिरिक्ते लक्षणा, भक्ष्यपदस्य च अभक्ष्ये सा it is clear that some scholars took to mean 'other than five' and : to mean ; Nāgōjibhaṭṭa refutes them. Among many reasons cited in support of his view, the most important is the statement of Mahābhāṣyakāra himself
 
-भक्ष्यनियमेन अभक्ष्यप्रतिषेधो गम्यते
+भक्ष्यनियमेन अभक्ष्यप्रतिषेधो गम्यते किं पुनरत्र ज्यायः ? लघुत्वात् शब्दोपदेशः – लघीयान् शब्दोपदेशः; गरीयान् अपशब्दोपदेश: ; एकैकस्य शब्दस्य बहवोऽपभ्रंशाः, तद्यथा - गौरित्यस्य शब्दस्य गावी गोणी गोता गोपोतलिका इत्येवमादयोऽपभ्रंशाः । इष्टान्वाख्यानं खल्वपि भवति ।
 
-किं पुनरत्र ज्यायः ? लघुत्वात् शब्दोपदेशः लघीयान् शब्दोपदेशः गरीयान् अपशब्दोपदेशः ; एकैकस्य शब्दस्य बहवोऽपभ्रंशाः, तद्यथा गौरित्यस्य शब्दस्य गावी गोणी गोता गोपोतलिका इत्येवमादयोऽपभ्रंशाः । इष्टान्वाख्यानं खल्वपि भवति ।
-
-Which is better? The enumeration of the correct words (is better) since it is easier - The enumeration of correct words is easier and that of incorrect words is longer; for every correct word, there are many corrupt forms. For instance the corruptions of the word गौः are गावी, गोणी, गोता, गोपोतलिका etc. We also have (another advantage of) the direct enumeration of the words that we require.
+Which is better? The enumeration of the correct words (is better) since it is easier-The enumeration of correct words is easier and that of incorrect words is longer; for every correct word, there are many corrupt forms. For instance the corruptions of the word : are गावी, गोणी, गोता, गोपोतलिका etc. We also have (another advantage of) the direct enumeration of the words that we require.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -145,29 +149,35 @@ Moreover, there is also the direct explanation of what is desired.
 
 NOTE 3. The second reason given above suggests that the list of corrupt forms cannot enable us to understand the correct form of a word.
 
-अथैतस्मिन् शब्दोपदेशे सति किं शब्दानां प्रतिपत्तौ प्रतिपदपाठः कर्तव्यः, गौः, अश्वः, पुरुषः, हस्ती, शकुनिः, मृगः, ब्राह्मणः इत्येवमादयः शब्दाः पठितव्याः नेत्याह, अनभ्युपाय एष शब्दानां प्रतिपत्तौ प्रतिपदपाठः । एवं हि श्रूयते —— बृहस्पतिरिन्द्राय दिव्यं वर्षसहस्रं प्रतिपदोक्तानां शब्दानां शब्दपारायणं प्रोवाच नान्तं जगाम ' । बृहस्पतिश्च प्रवक्ता, इन्द्रश्च अध्येता, दिव्यं वर्षसहस्रम् अध्ययनकालः न चान्तं जगाम । किं पुनरद्यत्वे यः सर्वथा चिरं जीवति स वर्षशतं जीवति ; चतुर्भिश्च प्रकौरर्विद्या उप-
+अथैतस्मिन् शब्दोपदेशे सति किं शब्दानां प्रतिपत्तौ प्रतिपदपाठः कर्तव्यः, गौः, अश्वः, पुरुषः, हस्ती, शकुनिः, मृगः, ब्राह्मणः इत्येवमादयः शब्दाः पठितव्याः ?
 
-* शब्दपारायणं नाम ग्रन्थः (Pradipika) शब्दपारायणशब्दः शास्त्रविशेषे (Pradipa)
+नेत्याह, अनभ्युपाय एव शब्दानां प्रतिपत्तौ प्रतिपदपाठः । एवं हि श्रूयते- 'बृहस्पतिरिन्द्राय दिव्यं वर्षसहस्रं प्रतिपदोक्तानां शब्दानां शब्दपारायणं प्रोवाच, नान्तं जगाम' ।
 
-युक्ता भवति आगमकालेन, स्वाध्यायकालेन, प्रवचनकालेन व्यवहारकालेन इति । तत्र च अस्य आगमकालेनैव आयुः कृत्स्नं पर्युपयुक्तं स्यात् । तस्मात् अनभ्युपायः शब्दानां प्रतिपत्तौ प्रतिपदपाठः ॥
+बृहस्पतिश्च प्रवक्ता, इन्द्रश्च अध्येता, दिव्यं वर्षसहस्रम् अध्येयनकालः, न चान्तं जगाम ।
 
-When it has thus been decided that the list of correct words is to be given, there arises the question whether an inventory of all available correct words should be taken. Are we to enumerate words like गौः, अश्वः पुरुषः, हस्ती, शकुनिः,
+किं पुनरद्यत्वे? यः सर्वथा चिरं जीवति स वर्षशतं जीवति; चतुर्भिश्च प्रकौरविंद्या उप-
 
-:: etc.? 'No' says he, for such a list is not an easy means to learn correct words.' Thus runs a story in scriptures-Bṛhaspati (the preceptor of the gods) taught Indra the work called S'abdaparayana containing all available correct words for thousand divine years, but could not exhaust it; Bṛhaspati is the teacher, Indra is the student, the period of instruction is thousand divine years and still it was not possible to come to an end. When such is the case, how is it possible now? He who, after all, lives longest, lives hundred summers; Vidya is used in four ways in a man's life-time; it is learnt at the feet of the guru, it is revised, it is taught to a student and it is made use of in practical life (as in sacrifices etc.). If one attempts to learn at the feet of a guru the list of all correct words, his whole life-time will be used only in learning. Hence pratipadapatha is not an easy means to get at the knowledge of correct words.
+* शब्दपारायणं नाम ग्रन्थः (Pradipikā). शब्दपारायणशब्दः... शास्त्रविशेषे (Pradipa)
 
-कथं तर्हि इमे शब्दाः प्रतिपत्तव्याः ? किञ्चित् सामान्यविशेषवलक्षणं प्रवर्त्यम्, येन अल्पेन यत्नेन महतो महतः शब्दौघान् प्रतिपद्येरन् ॥
+युक्ता भवति आगमकालेन, स्वाध्यायकालेन, प्रवचनकालेन, व्यवहारकालेन इति । तत्र च अस्य आगमकालेनैव आयुः कृत्स्नं * पर्युपयुक्तं स्यात् । तस्मात् अनभ्युपायः शब्दानां प्रतिपत्तौ प्रतिपदपाठः ॥
+
+When it has thus been decided that the list of correct words is to be given, there arises the question whether an inventory of all available correct words should be taken. Are we to enumerate words like गौः, अश्वः, पुरुषः, हस्ती, शकुनिः, मृगः, ब्राह्मण: etc.? 'No' says he, for such a list is not an easy means to learn correct words.' Thus runs a story in scriptures-Brhaspati (the preceptor of the gods) taught Indra the work called S'abdaparayana containing all available correct words for thousand divine years, but could not exhaust it; Brhaspati is the teacher, Indra is the student, the period of instruction is thousand divine years and still it was not possible to come to an end. When such is the case, how is it possible now? He who, after all, lives longest, lives hundred summers; Vidya is used in four ways in a man's life-time; it is learnt at the feet of the guru, it is revised, it is taught to a student and it is made use of in practical life (as in sacrifices etc.). If one attempts to learn at the feet of a guru the list of all correct words, his whole life-time will be used only in learning. Hence pratipadapatha is not an easy means to get at the knowledge of correct words.
+
+कथं तर्हि इमे शब्दाः प्रतिपत्तव्याः ? किञ्चित् सामान्यविशेषवलक्षणं प्रवर्त्यम्, येन अल्पेन यत्नेन महतो महतः शब्दौघान् प्रतिपद्येरन् ||
 
 How then are the correct words to be learnt? Some work formulating general and special rules should be written
 
-*The word is not found in some editions.
+* The word कृत्स्नम् is not found in some editions.
 
 so that people can with a little effort learn the vast ocean of words.
 
-किं पुनस्तत् ? उत्सर्गापवादौ— कश्चिदुत्सर्गः कर्तव्यः कश्चिदपवादः । कथंजातीयकः पुनरुत्सर्गः कर्तव्यः कथंजातीयकोऽपवादः ? सामान्येनोत्सर्गः कर्तव्यः, तद्यथा 'कर्मण्यण् ' ; तस्य विशेषेणापवादः, तद्यथा 'आतोऽनुपसर्गे कः ' ॥
+किं पुनस्तत् ? उत्सर्गापवादौ – कश्चिदुत्सर्गः कर्तव्यः कश्चिदपवादः । कथंजातीयकः पुनल्लसर्गः कर्तव्यः कथंजातीयकोऽपवादः ? सामान्येनोत्सर्गः कर्तव्यः, तद्यथा 'कर्मण्यण्'; तस्य विशेषेणापवादः, तद्यथा 'आतोऽनुपसर्गे कः' ||
 
-What is it? General rules and exceptions: some general rule is to be formulated and some exception. How is the general rule to be framed and how the exception? General rule which is to apply to things in general, like is to be read and so are exceptions to apply to some special things among them like आतोऽनुपसर्गे कः
+What is it? General rules and exceptions: some general rule is to be formulated and some exception. How is the general rule to be framed and how the exception? General rule which is to apply to things in general, like कर्मण्यण् is to be read and so are exceptions to apply to some special things among them like आतोऽनुपसर्गे कः
 
-NOTE. The sutra means that, if in a compound the verb is preceded by the object which qualifies it, the suffix अण् follows the verb; आतोऽनुपसर्गे कः means that, if the verb mentioned above ends in a and is not preceded by a preposition, it takes the suffix क.
+NOTE. The sutra means that, if in a compound the verb is preceded by the object which qualifies it, the suffix follows the verb; means that, if the verb mentioned above ends in and is not preceded by a preposition, it takes the suffix क.
+
+**VI.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

@@ -58,39 +58,53 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-यदि तर्हि लोक एषु प्रमाणम्, किं शास्त्रेण क्रियते ! 'लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः ' । लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः क्रियते । किमिदं धर्मनियम इति धर्माय नियमो धर्मनियमः, धर्मार्थो वा नियमः धमनियमः, धर्मप्रयोजनो वा नियमः धर्मनियमः
+यदि तर्हि लोक एषु प्रमाणम्, किं शास्त्रेण क्रियते ? 'लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः' | लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः क्रियते ।
 
-If then the world is the authority for the use of words, what purpose is served by the Vyakarana sastra? When words
+किमिदं धर्मनियम इति ! धर्माय नियमो धर्मनियमः, धर्मार्थो वा नियमः धमनियमः, धर्मप्रयोजनो वा नियमः धर्मनियमः ॥
 
-एषु शब्देषु is another reading.
+If then the world is the authority for the use of words, what purpose is served by the Vyakaraṇa śāstra? When words
 
-are used in the sense in which each is current in the world, injunction to use the correct word is made by the sastra for the sake of dharma. Dharma-niyama, what does it mean? It means niyama for dharma, niyama for the sake of dharma and niyama having for its fruit dharma.
+* एषु शब्देषु is another reading.
 
-NOTE. It deserves to be noted that Kāiyata clearly says that the compound dharma-niyamaḥ should be split only as dharmasya niyamah. If so, Mahabhaṣyakara does not mention how the compound is split, but brings out the sense of the compound. All the three ways mentioned there -धर्माय नियमः, धर्मार्थो वा नियमः and धर्मप्रयोजनो वा नियमः may be taken to mean the same. The only difference is that the second is more explanatory than the first and the third is more explanatory than the second. What is, then, the meaning of dharma? It may be interpreted in three ways: 1. नित्यकर्म Cf. निष्कारणो धर्मः पडङ्गो वेदोऽध्येयः ज्ञेयश्च (M. B. I. 1, 1). 2. यज्ञकर्म Cf. याज्ञे कर्मणि स नियमः । (M. B. I, 1, 1). 3. अपूर्वम् Cf. ज्ञाने धर्म इति चेत्तथाधर्मः । ( M. B. I, 1, 1).
+are used in the sense in which each is current in the world, injunction to use the correct word is made by the śāstra for the sake of dharma. Dharma-niyama, what does it mean?
 
-Nagōjibhaṭṭa says (as the opinion of some) that in a fagm: धर्म has the first meaning, in धर्मार्थो वा नियमः it has the second meaning and in as a far: it has the third meaning. But it is better to take that it has all the three meanings in each.
+It means niyama for dharma, niyama for the sake of dharma and niyama having for its fruit dharma.
 
-यथा लौकिकवैदिकेषु । प्रियतद्धिता दाक्षिणात्याः, यथा लोके वेदे चेति प्रयोक्तव्ये यथा लौकिकवैदिकेष्विति प्रयुञ्जते । अथवा युक्त एवात्र तद्धितार्थः, यथा लौकिकेषु वैदिकेषु च कृतान्तेषु । लोके तावत् अभक्ष्यो ग्राम्यकुक्कुट, अभक्ष्यो ग्राम्यसूकर
+NOTE. It deserves to be noted that Kaiyaṭa clearly says that the compound dharma-niyamah should be split only as dharmasya niyamah. If so, Mahabhasyakara does not mention how the compound is split, but brings out the sense of the compound. All the three ways mentioned there
 
-Cf. Bodhayana Dharmasutra 1, 12, 1.
+-धर्माय नियमः, धर्मार्थो वा नियम: and धर्मप्रयोजनो वा नियम: may be taken to mean the same. The only difference is that the second is more explanatory than the first and the third is more explanatory than the second. What is, then, the meaning of dharma? It may be interpreted in three ways:
 
-इत्युच्यते । भक्ष्यं च नाम क्षुलतिघातार्थमुपादीयते, शक्यं चानेन श्वमांसादिभिरपि क्षुत्प्रतिहन्तुम्, तत्र नियमः क्रियते इदं भक्ष्यम् इदम् अभक्ष्यम् इति । तथा खेदात् स्त्रीषु प्रवृत्तिर्भवति, समानश्च खेदविगमो गम्यायां च अगम्यायां च तत्र नियमः क्रियते इयं गम्या इयम् अगम्या इति ॥
+1. नित्यकर्म Cf. निष्कारणो धर्मः पडङ्गो वेदोऽध्येयः ज्ञेयश्च (M. B. I. 1, 1).
 
-As in laukika and vaidika incidentst. The Southerners are fond of using words with taddhita suffixes (without special significance). They, instead of using लोके and वेदे, use लौकिकवैदिकेषु. Or it is but proper that the taddhita suffix has a meaning. The term fag may be taken to mean लौकिकेषु वैदिकेषु च कृतान्तेषु. There is with reference to the worldly incident, the saying that the domestic cock should not be eaten nor the domestic pig; food is taken to remove. hunger; it may be removed by any one even with dogs' meat; there is the restriction made that one is eatable and the other is non-eatable. Similarly man meets woman to satisfy his sexual passion; it may be had in meeting any woman deserving or non-deserving; there is the restriction made that one is meet-able and the other is non-meet-able.
+2. यज्ञकर्म Cf. याज्ञे कर्मणि स नियमः । (M. B. I, 1, 1).
 
-NOTE. The mention of the word for suggests that Katyayana was a Southerner, while both the Sutrakāra and the Bhasyakara were Northerners. Some think that there is a little sneer here.
+3. अपूर्वम् Cf. ज्ञाने धर्म इति चेत्तथाधर्मः । (M. B. I, 1, 1).
 
-वेदे खल्वपि पयोव्रतो ब्राह्मणः, यवागूत्रतो राजन्यः, आमिक्षानतो वैश्यः इत्युच्यते ; व्रतं च नाम अभ्यवहारार्थमुपादीयते; शक्यं चानेन शालिमांसादीन्यपि ऋतयितुम् ; तत्र नियमः क्रियते । तथा बैल्वः खादिरो वा यूपः स्यात् इत्युच्यते ; f The expression लौकिकवैदिकेषु is taken to mean in the smrti and śruti texts by Kaiyaṭa and others. But on viewing this with pit it is better to take it in the sense 'in the incidents of the world and Védic rituals.' In that case शास्त्रेण धर्मनियमः is understood after लौकिकवैदिकेषु.
+Nagōjibhaṭṭa says (as the opinion of some) that in धर्माय नियमः धर्म has the first meaning, in धर्मार्थो वा नियम: it has the second meaning and in धर्मप्रयोजनो वा नियम: it has the third meaning. But it is better to take that it has all the three meanings in each.
 
-यूपश्च नाम पश्चनुबन्धार्थमुपादीयते ; शक्यं चानेन यत्किंचिदेव काष्ठमुच्छ्रित्य अनुच्छ्रित्य वा पशुरनुबन्धुम् तत्र नियमः क्रियते । तथा अनौ कपालान् अधिश्रित्य अभिमन्त्र - यते - भृगूणामङ्गिरसां धर्मस्य तपसा तप्यध्वम् इति; अन्तरेणापि मन्त्रम् अग्निर्दहनकर्मा कपालानि सन्तापयति तत्र च नियमः क्रियते — एवं क्रियमाणमभ्युदयकारि भवतीति ॥
+यथा लौकिकवैदिकेषु | मियतद्धिता दाक्षिणात्याः, यथा लोके वेदे चेति प्रयोक्तव्ये यथा लौकिकवैदिकेप्विति प्रयुञ्जते । अथवा युक्त एवात्र तद्धितार्थः, यथा लौकिकेषु वैदिकेषु च कृतान्तेषु । लोके तावत् अभक्ष्यो ग्राम्यकुक्कुटः, अभक्ष्यो ग्राम्यसूकर
 
-So with reference to the Vedic rituals it is said that during austerities Brāhmaṇa, if hungry, may take milk, Kṣattriya Yavagu, and Vaisya curd of milk and whey; Vrata intends only food; Rice and meat may serve the same purpose; still restriction is made. So also it is said that the stake to which the sacrificial animal is tied should be of bilva tree or khadira tree; the stake is intended to tie the sacrificial animal; any piece of wood standing upright or otherwise may serve the purpose; there is the restriction made. Similarly kapala's-small pieces of mud-are put in fire and the mantra which means, Heat them with the intense heat of Bhrgus and Angiras' is pronounced; the small pieces will be heated whether the mantra is recited or not; there is the restriction made that, if it is done so, it begets merit.
+Cf. Bodhāyana Dharmasūtra 1, 12, 1.
 
-एवमिहापि समानायामर्थावगतौ शब्देन चापशब्देन च धर्मनियमः क्रियतेशब्देनैव अर्थोऽभिधेयो, नापशब्देन इति; एवं क्रियमाणमभ्युदयकारि भवतीति ॥
+इत्युच्यते । भक्ष्यं च नाम क्षुत्प्रतिघातार्थमुपादीयते, शक्यं चानेन श्रमांसादिभिरभि क्षुत्प्रतिहन्तुम्, तत्र नियमः क्रियते – इदं भक्ष्यम् इदम् अभक्ष्यम् इति । तथा खेदात् स्त्रीषु प्रवृत्तिर्भवति, समानश्च खेदविगमो गम्यायां च अगम्यायां च, तत्र नियमः क्रियते इयं गम्या इयम् अगम्या इति ॥
+
+As in laukika and vaidika incidents. The Southerners are fond of using words with taddhita suffixes (without special significance). They, instead of using लोके and वेदे, use लौकिक- वैदिकेषु. Or it is but proper that the taddhita suffix has a meaning. The term लौकिकवैदिकेषु may be taken to mean लौकिकेषु वैदिकेषु च कृतान्तेषु. There is with reference to the worldly incident, the saying that the domestic cock should not be eaten nor the domestic pig; food is taken to remove hunger; it may be removed by any one even with dogs' meat; there is the restriction made that one is eatable and the other is non-eatable. Similarly man meets woman to satisfy his sexual passion; it may be had in meeting any woman deserving or non-deserving; there is the restriction made that one is meet-able and the other is non-meet-able.
+
+NOTE. The mention of the word दाक्षिणात्य suggests that Katyāyana was a Southerner, while both the Sūtrakāra and the Bhasyakāra were Northerners. Some think that there is a little sneer here.
+
+वेदे खल्वपि – पयोव्रतो ब्राह्मणः, यवागूव्रतो राजन्यः, आमिक्षाव्रतो वैश्यः इत्युच्यते; व्रतं च नाम अभ्यवहारार्थमुपादीयते; शक्यं चानेन शालिमांसादीन्यपि व्रतयितुम् ; तत्र नियमः क्रियते । तथा बैल्वः खादिरो वा यूपः स्यात् इत्युच्यते;
+
+↑ The expression लौकिकवैदिकेषु is taken to mean in the smrti and śruti texts by Kāiyata and others. But on viewing this with शब्दप्रयोगे it is better to take it in the sense 'in the incidents of the world and Vedic rituals.' In that case शास्त्रेण धर्मनियम: is understood after लौकिकवैदिकेषु.
+
+यूपश्च नाम पश्वनुबन्धार्थमुपादीयते; शक्यं चानेन यत्किचिदेव काष्ठमुच्छ्रित्य अनुच्छ्रित्य वा पशुरनुबन्धुम्; तत्र नियमः क्रियते । तथा अग्नौ कपालन् अविश्रित्य अभिमन्त्रयते – भृगूणामङ्गिरसां धर्मस्य तपसा तप्यध्वम् इति ; अन्तरेणापि मन्त्रम् अमिर्दहनकर्मा कपालानि सन्तापयति; तत्र च नियमः क्रियते – एवं क्रियमाणमभ्युदयकारि भवतीति ॥
+
+So with reference to the Vedic rituals it is said that during austerities Brāhmaṇa, if hungry, may take milk, Kṣattriya Yavāgū, and Vaiśya curd of milk and whey; Vrata intends only food; Rice and meat may serve the same purpose; still restriction is made. So also it is said that the stake to which the sacrificial animal is tied should be of bilva tree or khadira tree; the stake is intended to tie the sacrificial animal; any piece of wood standing upright or otherwise may serve the purpose; there is the restriction made. Similarly kapāla's-small pieces of mud-are put in fire and the mantra which means, 'Heat them with the intense heat of Bhrgus and Angiras' is pronounced; the small pieces will be heated whether the mantra is recited or not; there is the restriction made that, if it is done so, it begets merit.
+
+एवमिहापि समानायामर्थावगतौ शब्देन चापशब्देन च, धर्मनियमः क्रियतेशब्देनैव अर्थोऽभिधेयो, नापशब्देन इति; एवं क्रियमाणमभ्युदयकारि भवतीति ॥
 
 So here also though the meaning is understood both from the correct word and the corrupt one, still restriction is made that meaning is to be made out only from the correct word, since from it alone accrues merit.
 
-The meaning of the first varttika having been fully explained, there arises a doubt whether word that is not current in the world is correct or not, since it has been said there that it is used only in such meanings as are current in the world.
+The meaning of the first vārttika having been fully explained, there arises a doubt whether word that is not current in the world is correct or not, since it has been said there that it is used only in such meanings as are current in the world.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

@@ -12,17 +12,11 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**VIII.**
+अथ व्याकरणमित्यस्य शब्दस्य कः पदार्थः ?
 
-fan: is
+Now what is the meaning of the word vyakaraṇa?
 
-In the first vārttika, the statement are found. There the word e denotes . This is evident from the following statements of Mahābhāsyakāra रक्षार्थ वेदानामध्येय व्याकरणम्, तस्मादध्येय व्याकरणम्, न चान्तरेण व्याकरणम्, किं पुनरिदं व्याकरणमेवाधिजिगांसमानेभ्यः, व्याकरणं स्माधीयते, अनर्थकं व्याकरणम् etc.
-
-Now begins the the discussion on the meaning of the word vyakarana.
-
-अथ व्याकरणमित्यस्य शब्दस्य कः पदार्थः
-
-Now what is the meaning of the word vyakarana?
+सूत्रम् Sūtra.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -67,33 +61,25 @@ Now then, what is the meaning of this word "grammar" (vyākaraṇa)?
 
 <details><summary>Subrahmanya Sastri</summary>
 
-सूत्रम् Sutra.
+सूत्रे व्याकरणे पष्ठयर्थोऽनुपपन्नः सूत्रे व्याकरणे पष्ठ्यर्थो नोपपद्यते-- व्याकरणस्य सूत्रम् इति । किं तर्हि तदन्यसूत्राद् व्याकरणम्, यस्यादः सूत्रं स्यात् ?
 
-सूत्रे व्याकरणे षष्ठयर्थोऽनुपपन्नः
+Vyakaraṇa being sutra, unsuitability of the sixth case meaning. If Vyakaraṇa means sutra, sixth case meaning in the expression "Vyakaraṇasya sutram" won't suit. Is it then that vyakaraṇa is different from sutra, so that it may be said that this sutra is of that?
 
-सूत्रे व्याकरणे षष्ठ्यर्थो नोपपद्यते व्याकरणस्य सूत्रम् इति । किं तर्हि तदन्यत्सूत्राद् व्याकरणम, यस्यादः सूत्रं स्यात्
+शब्दाप्रतिपत्तिः शब्दानां चाप्रतिपत्तिः प्राप्नोति, व्याकरणात् शब्दान्प्रतिपद्यामहे इति । न हि सूत्रत एव शब्दान्प्रतिपद्यन्ते ।
 
-Vyakarana being sutra, unsuitability of the sixth case meaning. If Vyakarana means sutra, sixth case meaning in the expression " Vyakaranasya sutram" won't suit. Is it then that vyakarana is different from sutra, so that it may be said that this sutra is of that?
+Non-knowledge of sabdas. Knowledge of words cannot be had in the manner in which it is generally known that we get the knowledge of words from Vyakaraṇa; for words are not understood only from sutras.
 
-शब्दाप्रतिपत्तिः
-
-शब्दानां चाप्रतिपत्तिः प्राप्नोति, व्याकरणात् शब्दान्प्रतिपद्यामहे इति । न हि सूत्रत एव शब्दान्प्रतिपद्यन्ते ।
-
-Non-knowledge of sabdas. Knowledge of words cannot be had in the manner in which it is generally known that we get the knowledge of words from Vyakarana; for words are not understood only from sutras.
-
-faf Whence then?
+किं तर्हि ? Whence then ?
 
 व्याख्यानतश्च From the commentary also.
 
-ननु च तदेव सूत्रं विगृहीतं व्याख्यानं भवति :
+ननु च तदेव सूत्रं विगृहीतं व्याख्यानं भवति !
 
-Is it not that the same sutra split into words becomes commentary?
+Is it not that the same sutra split into words becomes commentary ?
 
 न केवलानि चर्चापदानि व्याख्यानम् वृद्धिः आत् ऐच् इति
 
-The mere repetition of words composing a sutra like vrddhih, at, aic does not serve as commentary.
-
-f! What then?
+The mere repetition of words composing a sutra like vrddhiḥ, at, äic does not serve as commentary. किं तर्हि ? What then ?
 
 उदाहरणं प्रत्युदाहरणं वाक्याध्याहार इत्येतत्समुदितं व्याख्यानं भवति
 
@@ -226,43 +212,39 @@ In the sūtra.
 
 एवं तर्हि शब्दः
 
-If so, sabda is vyākarana.
+If so, śabda is vyakaraṇa.
 
-शब्दे ल्युडर्थः
+शब्दे ल्युडर्थ:
 
-यदि शब्दो व्याकरणं ल्युडर्थो नोपपद्यते, व्याक्रियन्ते शब्दा अनेनेति व्याकरणम् । न हि शब्देन किंचिद् व्याक्रियते ।
+यदि शब्दो व्याकरणं ल्युडर्थो नोपपद्यते, व्यक्रियन्ते शब्दा अनेनेति व्याकरणम् ।
 
-Sabda being Vyakarana, the (unsuitability of the) meaning of the suffix ana. If sabda is taken to be vyakarana, the meaning of the suffix ana in the word vyakarana does not suit since it is derived as vyakriyante sabda anena; for nothing is analysed into prakrti and pratyaya on the authority of sabda.
+न हि शब्देन किंचिद् व्याक्रियते ।
+
+Sabda being Vyākarana, the (unsuitability of the) meaning of the suffix ana. If śabda is taken to be vyākaraṇa, the meaning of the suffix ana in the word vyākaraṇa does not suit since it is derived as vyakriyante śabdā anēna; for nothing is analysed into prakṛti and pratyaya on the authority of śabda.
 
 केन तर्हि ? If so, by what ?
 
-सूत्रेण । By sutra.
+सूत्रेण | By sutra.
 
-भवे च तद्धितः
+भवे च तद्धितः भवे च तद्धितो नोपपद्यते, व्याकरणे भवो योगो वैयाकरण इति । न हि शब्दे भवो योगः
 
-भवे च तद्धितो नोपपद्यते, व्याकरणे भवो योगो वैयाकरण इति । न हि शब्दे भवो योगः
-
-The unsuitability of the secondary suffix in the sense of bhava. The secondary suffix which has the sense of existing in the word vaiyakarana, which means the sutra in vyakarana, does not suit; for sūtra does not exist in sabda.mer
-
-क तर्हि ? Where then ?
+The unsuitability of the secondary suffix in the sense of bhava. The secondary suffix which has the sense of existing in the word vaiyakaraṇa, which means the sutra in vyakaraṇa, does not suit; for sutra does not exist in śabda. क तर्हि ? Where then ?
 
 सूत्रे In the sutra.
 
-प्रोक्तादयश्व तद्धिताः
+प्रोक्तादयश्च तद्धिताः प्रोक्तादयश्च तद्धिता नोपपद्यन्ते, पाणिनिना प्रोक्तं पाणिनीयम्, आफिशलं काशकृत्स्नम् इति । न हि पाणिनिना शब्दाः प्रोक्ताः ।
 
-प्रोक्तादयश्च तद्धिता नोपपद्यन्ते, पाणिनिना प्रोक्तं पाणिनीयम्, आपिशलं काशकृत्स्नम् इति । न हि पाणिनिना शब्दाः प्रोक्ताः ।
+Besides, the unsuitability of the secondary suffixes used in the sense 'said by' etc. The secondary suffixes used in the sense 'said by' etc. in the words Paniniyam-that which is said by Panini-Apiśalam, Kāśakṛtsnam do not fit in; for śabdas are not said by Panini.
 
-Besides, the unsuitability of the secondary suffixes used in the sense ‘said by' etc. The secondary suffixes used in the sense ‘said by' etc. in the words Paniniyam - that which is said by Panini-Apisalam, Kasakṛtsnam do not fit in ; for sabdas are not said by Pānini.
-
-किं तर्हि ? What then?
+किं तर्हि ? What then ?
 
 सूत्रम् Sūtra.
 
-किमर्थमिदमुच्यते भवे प्रोक्तादयश्च तद्धिता इति न प्रोक्तादयश्च तद्धिताः इत्येव भवेऽपि तद्धितचोदितः स्यात् ?
+किमर्थमिदमुच्यते भवे प्रोक्तादयश्च तद्धिता इति, न प्रोक्तादयश्च तद्धिताः इत्येव, भवेऽपि तद्धितश्चोदितः स्यात् ?
 
-What for have the two-bhave, proktadayaśca taddhitaḥ been said here instead of the latter alone, since it can include the former also?
+What for have the two-bhavē, proktādayaśca taddhitāḥ been said here instead of the latter alone, since it can include the former also?
 
-पुरस्तादिदमाचार्येण दृष्टम् भवे च तद्धितः इति, तत् पठितम् ; तत उत्तरकालमिदं दृष्टं प्रोक्तादयश्च तद्धिताः इति, तदपि पठितम् न चेदानीमाचार्याः सूत्राणि कृत्वा निवर्तयन्ति ।
+पुरस्तादिदमाचार्येण दृष्टम् भवे च तद्धितः इति, तत् पठितम्; तत उत्तरकालमिदं दृष्टं प्रोक्तादयश्च तद्धिताः इति, तदपि पठितम्; न चेदानीमाचार्याः सूत्राणि कृत्वा निवर्तयन्ति ।
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -388,15 +370,15 @@ Why are both of these stated: "in the sense of 'occurring therein'" and "seconda
 
 अयं तावददोषः यदुच्यते शब्दे ल्युडर्थः इति । नावश्यं करणाधिकरणयोरेव ल्युड् विधीयते ।
 
-The objection sabde lyudarthah does not stand, since the suffix ana is not invariably used in the sense of instrument or place of action.
+The objection śabdē lyudarthah does not stand, since the suffix ana is not invariably used in the sense of instrument or place of action.
 
 किं तर्हि ? Where then ?
 
-अन्येष्वपि कारकेषु कृत्यल्युटो बहुलम् इति, तद्यथा प्रस्कन्दनं, प्रपतनम् इति ।
+अन्येष्वपि कारकेषु – कृत्यल्युटो बहुलम् इति, तद्यथा प्रस्कन्दनं, प्रपतनम् इति ।
 
-In the meanings of other cases also; it is used to denote apadana as in the words praskandana and prapatana.
+In the meanings of other cases also; it is used to denote apādāna as in the words praskandana and prapatana.*
 
-अथवा शब्दैरपि शब्दा व्याकियन्तौ तद्यथा गौरित्युक्ते सर्वे सन्देहा निवर्तन्ते, नाश्वो न गर्दभ इति
+अथवा शब्दैरपि शब्दा व्याक्रियन्ते - तद्यथा गौरित्युक्ते सर्वे सन्देहा निवर्तन्ते, नाश्वो न गर्दभ इति
 
 Or words are explained by words-viz. on saying the word gauh, all doubts whether the object denoted is horse or ass are removed.
 </details>
@@ -457,37 +439,33 @@ As in: praskandana ("that which leaps forward"), prapatana ("that which falls fo
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अयं तर्हि दोषः - भवे प्रोक्तादयश्च तद्धिताः इति
+अयं तर्हि दोषः – भवे प्रोक्तादयश्च तद्धिताः इति
 
-Then this defect bhave proktadayaśca taddhitaḥ' stands.
+Then this defect 'bhavē proktādayaśca taddhitāḥ' stands.
 
-एवं तर्हि
+एवं तर्हि लक्ष्यलक्षणे व्याकरणम् लक्ष्यं च लक्षणं चैतत्समुदितं व्याकरणं भवति
 
-लक्ष्यलक्षणे व्याकरणम्
+If so, Vyakarana consists of lakṣya and lakṣaṇa. Both lakṣya and lakṣaṇa form Vyakaraṇa.
 
-लक्ष्यं च लक्षणं चैतत्समुदितं व्याकरणं भवति
+किं पुनर्लक्ष्यं लक्षणं च? What is lakṣya and what is lakṣaṇa?
 
-If so, Vyakarana consists of lakṣya and lakṣana. Both lakṣya and laksana form Vyakarana.
-
-sama.
-
-किं पुनर्लक्ष्यं लक्षणं च What is lakesya and what is laksana ?
-
-शब्दो लक्ष्यः, सूत्रं लक्षणम् Word is laksya and sūtra is lak-
+शब्दो लक्ष्यः, सूत्रं लक्षणम् Word is lakṣya and sutra is laksana.
 
 एवमप्ययं दोषः, समुदाये व्याकरणशब्दः प्रवृत्तोऽवयवे नोपपद्यते, सूत्राणि चाप्यधीयान इप्यते वैयाकरण इति
 
-• Praskandana = the place from which one has slipped ; prapatana = the place from which one has fallen.
+* Praskandana = the place from which one has slipped; prapatana = the place from which one has fallen.
 
-† Here vyakyti does not mean the determination of prakyti and pratyaya, but viparitavyavṛtti and sadysasangraha.
++ Here vyākṛti does not mean the determination of prakṛti and pratyaya, but viparitavyavṛtti and sadṛśasangraha.
 
-Even then there is this defect that the word vyakarana which denotes a whole cannot denote its part. But one who studies sutras alone is taken to be a vaiyakarana.
+Even then there is this defect that the word vyakaraṇa which denotes a whole cannot denote its part. But one who studies sūtras alone is taken to be a vāiyākaraṇa.
 
-नैष दोषः, समुदायेषु हि शब्दाः प्रवृत्ताः अवयवेष्वपि वर्तन्ते, तद्यथा पूर्वे पञ्चालाः, उत्तरे पञ्चालाः तैलं भुक्तं, घृतं भुक्तं, शुक्लो नीलः कपिलः कृष्ण इति । एवमयं समुदाये व्याकरणशब्दः प्रवृत्तोऽवयवेष्वपि वर्तते ।
+नैष दोषः, समुदायेषु हि शब्दाः प्रवृत्ताः अवयवेष्वपि वर्तन्ते, तद्यथा – पूर्वे पञ्चालाः, उत्तरे पञ्चालाः, तैलं भुक्तं, घृतं भुक्तं, शुक्लो नीलः कपिलः कृष्ण इति ।
 
-It is no defect, for words denoting wholes are used to denote parts also. viz. East Pañcala, North Pañcala, tāila is taken in, ghrta is taken in; white, blue, brown, and black, objects. So also the word vyakarana used here to denote the whole may denote a part also.
+एवमयं समुदाये व्याकरणशब्दः प्रवृत्तोऽवयवेष्वपि वर्त्तते ।
 
-Vārttikakāra has thus closed the topic with the conclusion that Vyakarana includes lakṣya and lakṣaṇa. Mahabhāṣyakāra is not satisfied with it and hence reopens the topic and decides that laksana (sutra) alone is denoted by the word vyakarana.
+It is no defect, for words denoting wholes are used to denote parts also. viz. *East Pañcāla, North Pañcāla, taila is taken in, ghrta is taken in; white, blue, brown, and black, objects. So also the word vyākaraṇa used here to denote the whole may denote a part also.
+
+Vārttikakāra has thus closed the topic with the conclusion that Vyākaraṇa includes lakṣya and lakṣaṇa. Mahābhāṣyakāra is not satisfied with it and hence reopens the topic and decides that lakṣaṇa (sūtra) alone is denoted by the word vyākaraṇa.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -579,33 +557,37 @@ Just as: "the eastern Pañcālas", "the northern Pañcālas"; "oil was eaten", "
 
 अथवा पुनरस्तु सूत्रम् Or let it denote only sūtra.
 
-ननु चोक्तम् सूत्रे व्याकरणे षष्ठ्यर्थोऽनुपपन्नः इति ?
+ननु चोक्तम् सूत्रे व्याकरणे पञ्चश्रोऽनुपपन्नः इति ?
 
-Has it not been said that if vyakarana denotes sutra, the meaning of the sixth case does not suit?
+Has it not been said that if vyākaraṇa denotes sūtra, the meaning of the sixth case does not suit?
 
-नैष दोषः व्यपदेशिवद्भावेन भविष्यति
+नैष दोष: ; व्यपदेशिवद्भावेन भविष्यति
 
-The word Рañcila denotes the whole; but in the expressions Púrvě Pañcālāḥ etc. it denotes a part. Taila and ghrta denote medicated oil and ghee, so that they refer to the ingredients also which form a part of them. Though the word sukla denotes only white object, yet it includes also the black border in a white cloth.
+* The word Pañcāla denotes the whole; but in the expressions Pūrvē Pañcalah etc. it denotes a part. Tāila and ghrta denote medicated oil and ghee, so that they refer to the ingredients also which form a part of them. Though the word śukla denotes only white object, yet it includes also the black border in a white cloth.
 
 It is no defect. It can be removed by adopting the principle of व्यपदेशिवद्भाव*
 
-यदप्युच्यते शब्दाप्रतिपत्तिः इति, नहि सूत्रत एव शब्दान् प्रतिपद्यन्ते । किं तर्हि ? व्याख्यानतश्चेति परिहृतमेतत्, तदेव सूत्रं विगृहीतं व्याख्यानं भवतीति ।
+यदप्युच्यते शब्दाप्रतिपत्तिः इति, नहि सूत्रत एव शब्दान् प्रतिपद्यन्ते ।
 
-The objection sabdapratipattih...vyakhyanatasca' was met by the statement tadeva sutram vigrhitam vyakhyānam bhavati.
+किं तर्हि ? व्याख्यानतश्चेति; परिहृतमेतत्, तदेव सूत्रं विगृहीत व्याख्यानं भवतीति ।
+
+The objection 'śabdāpratipattih...vyākhyānataśca' was met by the statement 'tadēva sutram vigrhitam vyākhyānam bhavati.'
 
 ननु चोक्तं न केवलानि चर्चापदानि व्याख्यानं वृद्धिः आत् ऐज् इति । किं तर्हि, उदाहरणं प्रत्युदाहरणं वाक्याध्याहार इत्येतत्समुदितं व्याख्यानं भवतीति ?
 
-Has it not been said na kevalani...bhavati'?
+Has it not been said 'na kevalāni...bhavati'?
 
-अविजानत एतदेवं भवत । सूत्रत एव हि शब्दान् प्रतिपद्यन्ते । आतश्च सूत्रत एव । यो त्सूत्रं कथयेन्नादो । गृह्येत ।
+अविजानत एतदेवं भवत | सूत्रत एव हि शब्दान् प्रतिपद्यन्ते । आतश्च सूत्रत एव । यो ह्युत्सूत्रं कथयेन्नादो गृह्येत ।
 
-This is with the dullard; for words are learnt only from sutras. If, on the other hand, one deviates from sutra, the sound alone and not the substance will be taken to account.
+This is with the dullard; for words are learnt only from sūtras. If, on the other hand, one deviates from sūtra, the sound alone and not the substance will be taken to account. Having thus discussed the meaning of the word Vyākarana, and before handling the first sūtra of Acarya Pāṇini, Mahābhāṣyakāra has to deal with the Mahēśvarasūtras made use of by Pāṇini and discussed by Vārttikakāra. He does this in the next āhnika in detail. In order that this
 
-Having thus discussed the meaning of the word Vyakarana, and before handling the first sutra of Acarya Panini, Mahabhāṣyakāra has to deal with the Mahēśvarasutras made use of by Panini and discussed by Vārttikakāra. He does this in the next āhnika in detail. In order that this
+Cf. Nimittasadbhāvāt mukhyavyapadēsō yasya asti, sa vyapadēs'i, yastu vyapadēs'ahētvabhāvat avidyamānavyapadēs'ah sa tēna tulyam vartatē kāryam prati iti vyapadēs'ivad bhavati iti ucyatā (Kāiyata 1-1-5 sūtra 21). Though rāhu and śiras are identical, yet there is the vyavahāra "rāhośśirah" where mind takes rāhu to be a whole and śīras to be a part. So also tho' vyākarana and sutra are identical, yet in the prayoga 'vyākaranasya sutram' the former is taken to be the whole and the latter a part.
 
-Cf. Nimittasadbhāvāt mukhyavyapadesõ yasya asti, sa vyapadés'i, yastu vyapadés'ahētvabhāvāt avidyamanavyapades'ah sa tena tulyam vartaté karyam prati iti vyapades'ivad bhavati iti ucyate (Kaiyata 1-1-5 sútra 21). Though rahu and siras are identical, yet there is the vyavahara "rahossirah" where mind takes rahu to be a whole and s'iras to be a part. So also tho' vyakarana and sutra are identical, yet in the prayoga 'vyakaranasya sutram' the former is taken to be the whole and the latter a part.
++ नादः may mean Sound or not this
 
-t: may mean Sound or not this ahnika may lead to it, he closes this with the next topic which deals with the Maheśvarasutras as a whole, and which was handled by Vārttikakāra.
+āhnika may lead to it, he closes this with the next topic which deals with the Māheśvarasūtras as a whole, and which was handled by Vārttikakāra.
+
+**IX.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

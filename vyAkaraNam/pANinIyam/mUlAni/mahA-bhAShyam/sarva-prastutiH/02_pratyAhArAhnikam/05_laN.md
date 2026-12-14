@@ -124,21 +124,15 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-Hence it is extremely doubtful whether fear is taken to follow or not.
+लण् अयं णकारो द्विरनुबध्यते पूर्वश्चैव परश्च । तल अण्ग्रहणेषु इण्ग्रहणेषु च सन्देहो भवति, पूर्वेण वा स्युः परेण वा इति
 
-लण्
+This णकार is used twice at the end of the pratyāhāra sūtras one before and the other after. There in the sutras having अण् and इण् arises the doubt whether the pratyāhārā is with the former or with the latter ण्.
 
-अयं णकारो द्विरनुबध्यते पूर्वश्चैव परश्च । तत्र अण्ग्रहणेषु इण्ग्रहणेषु च सन्देहो भवति, पूर्वेण वा स्युः परेण वा इति
+कृतमस्मिस्तावदण्ग्रहणे सन्देहः ?
 
-This is used twice at the end of the pratyāhāra sutras one before and the other after. There in the sutras having a and arises the doubt whether the pratyahard is with the former or with the latter.
+In which sutra mentioning अण् does the doubt arise ?
 
-कतमस्मिंस्तावदणुग्रहणे सन्देहः ?
-
-In which sutra mentioning a does the doubt arise?
-
-ठूलोपे पूर्वस्य दीर्घेणः इति
-
-In the sitra ठूलोपे पूर्वस्य दीर्घोऽणः.
+दूलोपे पूर्वस्य दीर्घोऽणः इति In the sutra दूलोपे पूर्वस्य दीर्घोऽणः.
 
 असन्दिग्धं पूर्वेण, न परेण
 
@@ -150,27 +144,25 @@ How is it so understood?
 
 पराभावात्
 
-On account of the absence of those with the latter r.
+On account of the absence of those with the latter ण्.
 
-न हि ठूलोपे परेऽणः सन्ति
+न हि दूलोपे परेऽणः सन्ति
 
-When there is, there are no letters which are included in the pratyāhāra अणू with the latter ण्.
+When there is दूलोप, there are no letters which are included in the pratyahāra अण् with the latter ण्.
 
 ननु चायमस्ति आतृढ आवृढ इति !
 
-Oh there is आतृढः आवृढः !
+Oh there is आतृढ: आवृढः !
 
-एवं तर्हि सामर्थ्यात् पूर्वेण न परेण । यदि हि परेण स्यात् अण्ग्रहणमनर्थकं स्यात्, ठूलोपे पूर्वस्य दीर्घेऽचः इत्येव ब्रूयात् । अथ वैतदपि न ब्रूयात्, अचो ह्येतद्भवति ह्रस्वो दीर्घः प्लुत इति
+एवं तर्हि सामर्थ्यात् पूर्वेण न परेण । यदि हि परेण स्यात् अण्ग्रहणमनर्थकं स्यात्, दूलोपे पूर्वस्य दीर्घोऽचः इत्येव ब्रूयात् । अथ वैतदपि न ब्रूयात्, अचो श्वेतद्भवति हस्वो दीर्घः प्लुत इति
 
-If so, by it is with the former and not with the latter. Had it been with the latter, the mention of a would have been of no use since he would have read ठूलोपे पूर्वस्य दीर्घोऽचः.
+If so, by सामर्थ्य it is with the former and not with the latter. Had it been with the latter, the mention of अण् would have been of no use since he would have read दूलोपे पूर्वस्य दीर्घोऽचः.
 
-Or he would not have read even अचः since ह्रस्वत्व, दीर्घत्व and प्लुतत्व can belong only to अच्.
+Or he would not have read even अच: since ह्रस्वत्व, दीर्घत्व and प्लुतत्व can belong only to अच्.
 
-अस्मिंस्तर्हि अण्ग्रहणे सन्देहः केष्णः इति
+अस्मिस्तर्हि अणूग्रहणे सन्देहः केऽणः इति
 
-If so, there is doubt in the sutra Sur: where a is found.
-
-अण्
+If so, there is doubt in the sutra केऽण: where अण् is found.
 
 असन्दिग्धं पूर्वेण, न परेण
 
@@ -182,21 +174,19 @@ How is it so understood ?
 
 पराभावात् । न हि के परे अणः सन्ति
 
-On account of the absence of those with the latter. For there are no letters included in the pratyahara latter ण् before the pratyaya lea.'
+On account of the absence of those with the latter ण. For there are no letters included in the pratyāhāra अण् with the latter ण before the pratyaya 'ka.'
 
 ननु चायमस्ति गोका नौका इति !
 
 Oh there is this गोका नौका !
 
-with the
-
 एवं तर्हि सामर्थ्यात् पूर्वेण न परेण । यदि हि परेण स्याद् अण्ग्रहणमनर्थकं स्यात्, केऽच इत्येव ब्रूयात् । अथ वैतदपि न ब्रूयात्, अचो ह्येतद्भवति ह्रस्वो दीर्घः प्लुत इति
 
-If so by it is with the former and not with the latter. Had it been with the latter, the mention of a would serve no purpose since he would have read केऽचः. Or he would not have read even अचः since ह्रस्वत्व, दीर्घत्व and प्लुतत्व can belong only to अन्.
+If so by सामर्थ्य it is with the former and not with the latter. Had it been with the latter, the mention of अण् would serve no purpose since he would have read केऽच:. Or he would not have read even अच: since ह्रस्वत्व, दीर्घत्व and प्लुतत्व can belong only to अच्.
 
-अस्मिंस्तर्हि अण्ग्रहणे सन्देहः अणोऽप्रगृह्यस्यानुनासिकः इति
+अस्मिस्तर्हि अण्ग्रहणे सन्देहः अणोऽग्रह्यस्यानुनासिकः इति
 
-If so, there is doubt in this sutra अणोऽप्रगृह्यस्य अनुनासिकः which contains अण्.
+If so, there is doubt in this sutra अणोऽप्रगृह्यस्य अनुनासिक: which contains अण्.
 
 असन्दिग्धं पूर्वेण, न परेण
 
@@ -208,21 +198,19 @@ How is it so understood ?
 
 पराभावात् । न हि पदान्ताः परेऽणः सन्ति
 
-On account of the absence of those with the latter . There are no letters in the pratyahara finals of padas.
+On account of the absence of those with the latter ण. There are no letters in the pratyahāra अण् with the latter ण् which are finals of padas.
 
 ननु चायमस्ति कर्तृ, हर्तृ !
 
-Oh there is this कर्तृ, हर्तु !
+Oh there is this कर्तृ, हर्तृ !
 
-with the latter which are
+एवं तर्हि सामर्थ्यात्पूर्वेण न परेण । यदि हि परेण स्यात् अण्महणमनर्थकं स्यात् अचोऽप्रगृह्यस्यानुनासिकः इत्येव ब्रूयात् । अथ वैतदपि न ब्रूयात् अच एव हि प्रगृह्या भवन्ति
 
-एवं तर्हि सामर्थ्यात्पूर्वेण न परेण । यदि हि परेण स्यात् अण्ग्रहणमनर्थकं स्यात् अचोऽप्रगृह्यस्यानुनासिकः इत्येव ब्रूयात् । अथ वैतदपि न ब्रूयात् अच एव हि प्रगृह्या भवन्ति
+If so, by सामर्थ्य it is with the former and not with the latter. Had it been with the former, the mention of अण् would serve no purpose since he would have read अचोऽप्रगृह्यस्यानुनासिक:. Or he would not have read even अच: since only vowels can be प्रगृह्यs.
 
-If so, by enf it is with the former and not with the latter. Had it been with the former, the mention of a would serve no purpose since he would have read अचोऽप्रगृह्यस्यानुनासिकः. Or he would not have read even अचः since only vowels can be प्रगृह्यs.
+अस्मिस्तर्हि अण्महणे सन्देहः उरण् रपर इति
 
-अस्मिंस्तर्हि अण्ग्रहणे सन्देहः उरण् रपर इति
-
-If so, there is doubt in this siūtra उरण् रपरः which contains अण्.
+If so, there is doubt in this sutra उरण् रपर: which contains अण्.
 
 असन्दिग्धं पूर्वेण, न परेण
 
@@ -230,29 +218,29 @@ It is, beyond doubt, with the former and not with the latter.
 
 कुत एतत् ?
 
-How is it so understood?
+How is it so understood ?
 
 पराभावात् । न हि उः स्थाने परेऽणः सन्ति
 
-On account of the absence of those with the latter. There are no letters in Tur with the latter of ऋ.
+On account of the absence of those with the latter ण्. There are no letters in अण् with the latter ण् which can come as ādēśas of ऋ.
 
-ननु चायमस्ति कर्त्र हर्त्रर्थम् इति !
+ननु चायमस्ति कर्त्रर्थं हर्त्रर्थम् इति !
 
-Oh there is this कर्त्रर्थ हर्त्रर्थम् !
+Oh there is this कर्त्रर्थं हर्त्रर्थम् !
 
-किं च स्यात्
+किं च स्यात् ?
 
-What if ?
+What if?
 
-which can come as ādēsas
+यद्यत्र रपरत्वं स्याद्द्वयो रेफयोः श्रवणं प्रसज्येत
 
-यद्यत्र रपरत्वं स्याद्वयो रेफयोः श्रवणं प्रसज्येत
-
-If the here is followed by, there is the possibility for two रेफs.
+If the रेफ here is followed by रेफ, there is the possibility for two रेफ8.
 
 हलो यमां यमि लोपः इत्येवमेकस्यात्र लोपो भविष्यतीति
 
-The elision of one of the two will take place by the sūtra हलो यमां यमि लोपः.
+The elision of one of the two will take place by the sutra हलो यमां
+
+यमि लोपः.
 
 विभाषा स लोपः । विभाषा श्रवणं प्रसज्येत
 
@@ -260,85 +248,77 @@ That elision is optional. Hence optionally there is the possibility for two र�
 
 अयं तर्हि नित्यो लोपः रो रि इति
 
-If so, the elision by the sutra ft is nitya.
+If so, the elision by the sutra रो रि is nitya.
 
 पदान्तस्येत्येवं सः
 
 It applies only to that which is at the end of pada.
 
-न शक्यः स पदान्तस्येत्येवं विज्ञातुम्, इह हि लोपो न स्यात् — जर्गृधेर्लङ्
+न शक्यः स पदान्तस्येत्येवं विज्ञातुम्, इह हि लोपो न स्यात् – जगृधेर्लङ् अजर्घा:, पास्पर्द्धेः, अपास्पाः इति
 
-अजर्घाः, पास्पर्द्धेः, अपास्पाः इति
+It is not possible to take it to refer only to the रेफ which is पदान्त, for, otherwise there will be no elision in अजर्घा: (imperfect of जर्गृध्), पास्पर्द्धेः, अपास्पाः इह तर्हि मातॄणां पितॄणाम् इति रपरत्वं प्रसज्येत
 
-It is not possible to take it to refer only to the which is
+If so, there will be रपरत्व in मातॄणाम् and पितॄणाम्.
 
-पदान्त, for, otherwise there will be no elision in अजर्घाः (imperfect of जर्गृधू), पास्पर्धेः, अपास्पाः
+आचार्यप्रवृत्तिर्ज्ञापयति नात्र रपरत्वं भवतीति यदयम् ऋत इद्धातोः इति धातुग्रहणं करोति
 
-इह तर्हि मातृणां पितॄणाम् इति रपरत्वं प्रसज्येत
-
-If so, there will be रपरत्व in मातृणाम् and पितॄणाम्.
-
-आचार्यप्रवृत्तिर्ज्ञापयति नात्र रपरत्वं भवतीति यदयम् ऋत इद्धातोः इति धातु-
-
-ग्रहणं करोति
-
-The use of Acarya suggests that there is no here since he reads the word धातोः in the siūtra ऋत इद्धातोः
+The use of Acarya suggests that there is no रपरत्व here since he reads the word धातो: in the sutra ऋत इद्धातो:
 
 कथं कृत्वा ज्ञापकम् ?
 
 How is it to be interpreted to become a ज्ञापक ?
 
-धातुग्रहणस्यैतत्प्रोजनम्, इह मा भूत् मातृणाम् पितॄणाम् इति; यदि चात्र रपरत्वं स्यात् धातुग्रहणमनर्थकं स्यात् । रपरत्वे कृते अनन्त्यत्वादित्वं न भविष्यति । पश्यति त्वाचार्यो नात्र रपरत्वं भवतीति ततो धातुग्रहणं करोति
+धातुग्रहणस्यैतत्प्रोजनम्, इह मा भूत् मातॄणाम् पितॄणाम् इति; यदि चात्र रपरत्वं स्यात् धातुग्रहणमनर्थकं स्यात् । रपरत्वे कृते अनन्त्यत्वादित्वं न भविष्यति ।
 
-This is the benefit of the mention of धातु that रपरत्व may not happen in मातृणाम् and पितॄणाम् If रपरत्व is here, धातुग्रहण will be of no avail; for after a is brought in, there will be no इत्व since there will be no अन्त्यत्व. Acārya sees that there is no रपरत्व here and hence reads धातु in the sītra.
+पश्यति त्वाचार्यो नात्र रपरत्वं भवतीति ततो धातुग्रहणं करोति
 
-इहापि तर्हि इत्वं न प्राप्नोति — चिकीर्षति जिहीर्षति
+This is the benefit of the mention of धातु that रपरत्व may not happen in मातॄणाम् and पितॄणाम्. If रपरत्व is here, धातुग्रहण will be of no avail; for after रपरत्व is brought in, there will be no इत्व since there will be no अन्त्यत्व. Acarya sees that there is no रपरत्व here and hence reads धातु in the sutra.
 
-If so, there will be no इत्व here also in चिकीर्षति and जिहीर्षति.
+इहापि तर्हि इत्वं न प्रामोति – चिकीर्षति जिहीर्षति
 
-मा भूदेवम्; उपधायाश्चेत्येवं भविष्यति
+If so, there will be no इत्व here also — in चिकीर्षति and जिहीर्षति.
+
+मा भूदेवम् ; उपधायाश्चेत्येवं भविष्यति
 
 Let it not be so; इत्व comes there by the sutra उपधायाश्च.
 
-इहापि तर्हि प्राप्नोति मातॄणां पितॄणाम् इति । तस्मात् तत्र धातुग्रहणं कर्तव्यम्
+इहापि तर्हि प्रामोति मातॄणां पितॄणाम् इति । तस्मात् तत्र धातुग्रहणं कर्तव्यम्
 
-If so, it will come here also in मातृणाम् and पितॄणाम्. Hence there is the need for the mention of ang in the sutra.
+If so, it will come here also in मातृणाम् and पितॄणाम्. Hence there is the need for the mention of धातु in the sutra.
 
-धातु
+एवं तर्हि सामर्थ्यात्पूर्वेण न परेण । यदि परेण स्याद् अणूग्रहणमनर्थकं स्यात्, उरज्जपर इत्येव ब्रूयात्
 
-एवं तर्हि सामर्थ्यात्पूर्वेण न परेण । यदि परेण स्याद् अण्ग्रहणमनर्थकं स्यात्, उरज्रपर इत्येव ब्रूयात्
+If so, by सामर्थ्य, it is with the former and not with the latter. Had it been with the latter, the mention of अणू would be of no avail since he would have read उरज्जपरः.
 
-If so, by सामर्थ्य, it is with the former and not with the latter. Had it been with the latter, the mention of no avail since he would have read उरज्रपरः.
+असिस्तर्हि अणूग्रहणे सन्देहः अणुदित्सवर्णस्य चाप्रत्ययः इति
 
-would be of
+If so, there is doubt in the mention of अण् in the sutra अणुदित्स-
 
-अस्मिंस्तर्हि अण्ग्रहणे सन्देहः अणुदित्सवर्णस्य चाप्रत्ययः इति
-
-If so, there is doubt in the mention of अभ् in the siūtra अणुदित्सवर्णस्य चाप्रत्ययः.
+वर्णस्य चाप्रत्ययः.
 
 असन्दिग्धं परेण न पूर्वेण
 
-It is, beyond doubt, with the latter and not with the former..
+It is, beyond doubt, with the latter and not with the former.
 
 कुत एतत् ?
 
-How is it so understood?
+How is it so understood ?
 
-सवर्णेऽण् तु परं ह्युर्ऋत् *
+सवर्णेऽण् तु परं तुर्कत् *
 
-अण् in the सवर्णग्राहकसूत्र is with the latter since there is ऋत् in the sitra उर्ऋत्.
+अण् in the सवर्णप्राहकसूत्र is with the latter since there is ऋत् in the sutra उर्कत्.
 
-यदयं उर्ऋत् इत्युकारे तपरकरणं करोति तज्ज्ञापयत्याचार्यः परेण न पूर्वेण इति
+यदयं उर्कत् इत्युकारे तपरकरणं + करोति तज्ज्ञापयत्याचार्यः परेण न पूर्वेण इति
 
-Since he reads with at the end, he suggests that अण् here is with the latter and not with the former.
+Since he reads ऋ with त् at the end, he suggests that अण् here is with the latter and not with the former.
 
-* सवर्णेऽण् तपरं त् is another reading.
+* सवर्णेऽण् तपरं तुर्कत् is another reading.
 
 + ऋकारं तपरम् is another reading.
 
 इण्ग्रहणेषु तर्हि सन्देहः
 
-There is, then, doubt in the sītras, having इण्.
+There is, then, doubt in the sutras having इण्.
 
 असन्दिग्धं परेण न पूर्वेण
 
@@ -348,11 +328,13 @@ It is, beyond doubt, with the latter and not with the former.
 
 How is it so understood?
 
-खोरन्यत्र परेणेण् स्यात् is with the latter in all places, on account of the mention of 'खोः.
+खोरन्यत्र परेणेण् स्यात्
+
+इण् is with the latter in all places, on account of the mention of खो:.
 
 यत्रेच्छति पूर्वेण, संमृद्य ग्रहणं तत्र करोति खोः इति । तच्च गुरु भवति
 
-Where he wants it with the former, he combines and 3 and reads :. It becomes heavier.
+Where he wants it with the former, he combines इ and उ and reads खो:. It becomes heavier.
 
 कथं कृत्वा ज्ञापकम् ?
 
@@ -360,19 +342,19 @@ How is it to be understood to serve as ज्ञापक ?
 
 तत्र विभक्तिनिर्देशे संमृद्य ग्रहणे अर्धचतस्रो मात्राः, प्रत्याहारग्रहणे पुनस्तिस्रो मात्राः, सोऽयमेवं लघीयसा न्यासेन सिद्धे सति यद्गरीयांसं यत्नमारभते तज्ज्ञापयत्याचार्यः परेण न पूर्वेण इति
 
-If there is mention of them in combination with case-suffix, there are अर्धचतस्रो मात्राः and if, on the other hand, there is mention through प्रत्याहार, there are only तिस्रो मात्राः. Since Acarya has mentioned so heavily where there is a lighter course, he suggests that or is with the latter and not with the former.
+If there is mention of them in combination with case-suffix, there are अर्धचतस्रो मात्राः and if, on the other hand, there is mention through प्रत्याहार, there are only तिस्रो मात्राः. Since Acarya has mentioned so heavily where there is a lighter course, he suggests that इण is with the latter and not with the former.
 
 किं पुनर्वर्णोत्सत्ताविवायं णकारो द्विरनुबध्यते ?
 
-How is it that ण् is read twice as अनुबन्ध as if there is paucity of letters?
+How is it that ण् is read twice as अनुबन्ध as if there is paucity of letters ?
 
-एतत्ज्ञापयत्याचार्यो भवत्येषा परिभाषा व्याख्यानतो विशेषप्रतिपत्तिर्न हि सन्देहादलक्षणम् इति
+एतज्ज्ञापयत्याचार्यो भवत्येषा परिभाषा व्याख्यानतो विशेषप्रतिपत्तिर्न हि सन्देहादलक्षणम् इति
 
-Acarya suggests from this the q that a sutra has to be clearly understood from the commentary when it is not clear and it should not be thrown out on that score.
+Acarya suggests from this the परिभाषा that a sutra has to be clearly understood from the commentary when it is not clear and it should not be thrown out on that score.
 
-अणुदित्सवर्ण परिहाय पूर्वेणाण्ग्रहणं परेणेण्ग्रहणम् इति व्याख्यास्यामः
+अणुदित्सवर्ण परिहाय पूर्वेणाण्महणं परेणेण्महणम् इति व्याख्यास्यामः
 
-We comment that all अण्'s
+We comment that all अण्'s except in अणुदित्सवर्णस्य चाप्रत्ययः are with the former and (all) इणs are with the latter.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

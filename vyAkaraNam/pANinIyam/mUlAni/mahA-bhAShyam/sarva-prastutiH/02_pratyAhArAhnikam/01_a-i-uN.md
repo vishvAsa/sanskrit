@@ -112,15 +112,13 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अकारस्य विवृतोपदेश आकारग्रहणार्थः
+अकारस्य विवृतोपदेश आकारग्रहणार्थ:
 
-**I.**
+अकारस्य विवृतोपदेशः कर्तव्यः । किं प्रयोजनम् ? आकारग्रहणार्थः – अकारः सवर्णग्रहणेन आकारमपि यथा गृहीयात्
 
-अकारस्य विवृतोपदेशः कर्तव्यः । किं प्रयोजनम् आकारग्रहणार्थ ः– अकारः सवर्णग्रहणेन आकारमपि यथा गृह्णीयात्
+The vivṛtopadeśa of akara is to comprehend ākāra also. The vivṛtopadeśa of akāra is necessary. Why? For the sake of comprehending ākāra-so that akāra may comprehend ākāra by the sutra अणुदित्सवर्णस्य चाप्रत्यय: which enables अण् and उदित् to comprehend savarnas.
 
-The vivṛtopadesa of akara is to comprehend ākāra also. The vivrtopadesa of akara is necessary. Why? For the sake of comprehending akara-so that akara may comprehend ākāra by the sutra अणुदित्सवर्णस्य चाप्रत्ययः which enables अण् and उदित् to comprehend savarnas.
-
-● This sentence may be interpreted in two ways : - (1) The vivrtipadesa suggested by the sutra 'अ अ' is necessary or (2) vivrtópadesa must be enjoined to . In the latter case both vivṛtopades'a and its reason are enjoined and in the former case the reason alone.
+This sentence may be interpreted in two ways :—(1) The vivṛtopadeśa suggested by the sutra 'अअ' is necessary. or (2) vivṛtopadēśa must be enjoined to अ. In the latter case both vivṛtopadēś'a and its reason are enjoined and in the former case the reason alone,
 
 किं च कारणं न गृह्णीयात् ?
 
@@ -130,159 +128,155 @@ Why will it not comprehend?
 
 By the difference in their abhyantara-prayatna.
 
-किमुच्यते विवारभेदादिति न पुनः कालभेदादपि यथैव ह्ययं विवारभिन्नः एवं कालमिन्नोऽपि ?
+किमुच्यते विवारभेदादिति न पुनः कालभेदादपि, यथैव ह्ययं विवारभिन्नः एवं कालमिन्नोऽपि ?
 
-How is it that mention is made of the difference in abhyantaraprayatna alone and not of the difference in matra also, since it (akara) differs from akara in matrā in the same way as it differs from it in abhyantaraprayatna?
+How is it that mention is made of the difference in abhyantaraprayatna alone and not of the difference in mātrā also, since it (akāra) differs from akāra in mātrā in the same way as it differs from it in abhyantaraprayatna?
 
-सत्यमेवमेतत् ; वक्ष्यति “ तुल्यास्यप्रयत्नं सवर्णम्" इत्यत्र आस्यग्रहणस्य प्रयोजनम् 'आस्ये येषां तुल्यो देशः प्रयत्नश्च ते सवर्णसंज्ञा भवन्ति इति ; बाह्यश्च पुनरास्यात्कालः ", तेन स्यादेव कालभिन्नस्य ग्रहणं न पुनर्विवारभिन्नस्य ।
+सत्यमेवमेतत्; वक्ष्यति “तुल्यास्यप्रयत्नं सवर्णम्" इत्यत्र आस्यग्रहणस्य प्रयोजनम् 'आस्ये येषां तुल्यो देशः प्रयत्नश्च ते सवर्णसंज्ञा भवन्ति इति ; बाह्यश्च पुनरास्यात्कालः, तेन स्यादेव कालभिन्नस्य ग्रहणं न पुनर्विवारभिन्नस्य ।
 
-True, so is it; Mahābhāṣyakara is going to say in the bhāsya under the sutra तुल्यास्यप्रयत्नं सवर्णम् that the need for the word are in the sutra is to suggest that only such sounds as have the same place of articulation and the manner of articulation within the mouth become savarnas. Quantity of a sound is determined outside the mouth. Hence one sound can comprehend another having different quantity but not having different abhyantaraprayatna.
+True, so is it; Mahābhāṣyakāra is going to say in the bhāṣya under the sutra तुल्यास्यप्रयत्नं सवर्णम् that the need for the word आस्यम् in the sutra is to suggest that only such sounds as have the same place of articulation and the manner of articulation within the mouth become savarnas. Quantity of a sound is determined outside the mouth. Hence one sound can comprehend another having different quantity but not having different abhyantaraprayatna.
 
-किं पुनरिदं विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायते, आहोस्वित् संवृतस्योपदिश्यमानस्य विवृतोपदेशश्चोद्यते !
+किं पुनरिदं विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायते, आहोस्वित् संवृतस्योपदिश्यमानस्य विवृतोपदेशश्रोद्यते ?
 
-नाभिप्रदेश एवं विशिष्टप्रयत्नारम्भात् दीर्घादिनिष्पत्त्या नाभेव आस्यात् बाह्यत्वात् कालस्य बाह्यत्वम् (Kaiyata). नाभिप्रदेश एव वायोः प्रकारप्रयत्नमारभ्यते इति कालस्य बाह्यत्वम् अस्त्येव (Pradipika)
+* नाभिप्रदेश एव विशिष्टप्रयत्नारम्भात् दीर्घादिनिष्पत्त्या नाभेश्च आस्यात् बाह्यत्वात् कालस्य बाह्यत्वम् (Kaiyata). नाभिप्रदेश एव बायोः प्रकारप्रयत्नमारभ्यते इति कालस्य बाह्यत्वम् अस्त्येव (Pradipikā)
 
-इदम् = अत्र Cf. इदमहमभुमवबाध (शतपथब्राह्मणम् 1. 35.7).
++ इदम् = अत्र (Cf. इदमहममुमवबाध (शतपथब्राह्मणम् 1. 3.5.7).
 
-Is it here that the purpose of vivrtopadesa is enumerated or that vivrtopadesa is enjoined to that which has samurtōpadesa ?
+Is it here that the purpose of vivrtopadēśa is enumerated or that vivṛtopadeśa is enjoined to that which has samvṛtōpadēśa?
 
 विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायते
 
-The purpose of vivrtopadesa is enumerated.
+The purpose of vivṛtopadeśa is enumerated.
 
 कथं ज्ञायते ? How is it so interpreted ?
 
-यदयम् अ अ इत्यकारस्य विवृतस्य संवृतताप्रत्यापत्तिं शास्ति
+यदयम् अ अ इत्यकारस्य विवृतस्य संवृतताप्रत्यापत्ति शास्ति
 
-Since the Sutrakāra enjoins in the sutra & that the vivṛtaakara becomes samvrta by the pratyapatti.
+Since the Sūtrakāra enjoins in the sutra that the vivṛtaakāra becomes samvṛta by the pratyāpatti.
 
-नैतदस्ति ज्ञापकम् अस्ति ह्यन्यदेतस्य वचने प्रयोजनम्
+नैतदस्ति ज्ञापकम्, अस्ति ह्यन्यदेतस्य वचने प्रयोजनम्
 
-This sutra does not suggest it; for another purpose is served by it.
+This sūtra does not suggest it; for another purpose is served by it.
 
-किम् ? What is it?
+किम् ? What is it ?
 
 अतिख : अतिमालः इत्यत्र आन्तर्यतो विवृतस्य विवृतः प्राप्नोति, संवृतः स्यादित्येवमर्था प्रत्यापत्तिः
 
-Vivrta-akāra will replace vivrta-ākara in the words अतिखदवः and अतिमालः on account of similarity; the pratyāpatti is for the sake of samvrta-akara replacing vivrta-ākāra in them.
+Vivṛta-akāra will replace vivṛta-ākāra in the words अतिखट्वः and अतिमाल: on account of similarity; the pratyāpatti is for the sake of samvṛta-akāra replacing vivṛta-ākāra in them.
 
-नैतदस्ति ; नैव लोके न च वेदे अकारो विवृतोऽस्ति
+नैतदस्ति; नैव लोके न च वेदे अकारो विवृतोऽस्ति
 
-No, that cannot be ; there is no vivrta-akāra either in ordinary usage or in Věda.
+No, that cannot be; there is no vivṛta-akāra either in ordinary usage or in Veda.
 
-कस्तर्हि
+कस्तर्हि ?
 
-If so, which is it (that is found in loka or Veda ) ?
+If so, which is it (that is found in loka or Veda)?
 
-It may be interesting to note that a is now pronounced in Southern India only as an open sound and it may be due to the influence of the pronunciation of a in Tamil language.
+* It may be interesting to note that a is now pronounced in Southern India only as an open sound and it may be due to the influence of the pronunciation of a in Tamil language.
 
 संवृतः । योऽस्ति स भविष्यति । तदेतत्प्रत्यापत्तिवचनं ज्ञापकमेव भविष्यति विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायत इति
 
-Sainvrta-akara. That which is, appears there. Hence the statement of pratyapatti suggests that the purpose of vivṛtopadesa is enumerated.
+Samvṛta-akāra. That which is, appears there. Hence the statement of pratyāpatti suggests that the purpose of vivrtopadēśa is enumerated.
 
 कः पुनरत्र विशेषः विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायेत, संवृतस्योपदिश्यमानस्य वा विवृतोपदेशः चोद्येत इति ?
 
-What is the speciality here whether it is taken that the purpose of vivṛtopadesa is enumerated or that vivrtopadesa is enjoined to that which has samvrtopadesa?
+What is the speciality here whether it is taken that the purpose of vivrtopadeśa is enumerated or that vivrtopadeśa is enjoined to that which has samvṛtopadeśa?
 
-न खलु कश्चिद्विशेषः; आहोपुरुषिकामात्रं तु भवानाह संवृतस्योपदिश्यमानस्य विवृतोपदेशश्चोद्यते इति, वयं तु ब्रूमः विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायत इति No speciality whatsoever; it is only conceit; you say that vivṛtopadesa is enjoined to that which has samvṛtopadesa and we say that the purpose of vivṛtopadesa is enumerated.
+न खलु कश्चिद्विशेषः; आहोपुरुषिकामात्रं तु; भवानाह संवृतस्योपदिश्यमानस्य विवृतोपदेशश्चोद्यते इति, वयं तु ब्रूमः विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायत इति
+
+No speciality whatsoever; it is only conceit; you say that vivrtopadeśa is enjoined to that which has samvṛtopadeśa and we say that the purpose of vivrtopadēśa is enumerated.
 
 **II.**
 
-तस्य विवृतोपदेशादन्यत्रापि विवृतोपदेशः सवर्णग्रहणार्थः
+तस्य विवृतोपदेशादन्यत्रापि विवृतोपदेशः सवर्णग्रहणार्थः तस्यैतस्याक्षरसमाम्नायिकस्य विवृतोपदेशादन्यत्रापि विवृतोपदेशः कर्तव्यः
 
-तस्यैतस्याक्षरसमाम्न्नायिकस्य विवृतोपदेशादन्यत्रापि विवृतोपदेशः कर्तव्यः
+On account of its vivṛtōpadeśa, there is need for vivṛtopadēśa elsewhere to comprehend like sounds. Since there has been vivṛtōpadeśa in the akāra of अङ्ग of the Mahēśvarasūtras, there is need to declare vivṛtōpadēśa elsewhere also. कान्यत्र ? Which does elsewhere refer to ?
 
-On account of its vivrtopadesa, there is need for vivrtopadesa elsewhere to comprehend like sounds. Since there has been vivṛtopudesa in the akara of age of the Maheśvarasutras, there is need to declare vivrtopadesa elsewhere also.
-
-कान्यत्र ? Which does elsewhere refer to ?
-
-प्रत्यापत्तिः = Reversion to original state.
+* प्रत्यापत्तिः = Reversion to original state.
 
 स्वरूपे अवस्थानं प्रत्यापत्तिः (Uddyotana).
 
-Cf. स्वरूपाद्धि प्रच्युतस्य पुनः
+Cf. स्वरूपादि प्रच्युतस्य पुनः
+
+PRATYAHARANIKA-अदृश्य्
 
 धातुप्रातिपदिकप्रत्ययनिपातस्थस्य
 
-The akāra in dhatu, prātipadika, pratyaya and nipāta.
+The akāra in dhātu, pratipadika, pratyaya and nipāta.
 
 किं प्रयोजनम् ? Why ?
 
 सवर्णग्रहणार्थः, आक्षरसमाम्नायिकेनास्य ग्रहणं यथा स्यात्
 
-So that it may comprehend like sounds. So that this may be comprehended by the akara of Maheśvarasutras.
+So that it may comprehend like sounds. So that this may be comprehended by the akāra of Māhēśvarasūtras.
 
 किं च कारणं न स्यात् ?
 
-Why will it not be comprehended
+Why will it not be comprehended ?
 
-विवार भेदादेव
+विवारभेदादेव
 
 Evidently through the difference in the abhyantaraprayatna.
 
 आचार्यप्रवृत्तिर्ज्ञापयति भवत्याक्षरसमाम्नायिकेन धात्वादिस्थस्य ग्रहणमिति, यदयम् अकः सवर्णे दीर्घः इति प्रत्याहारे अको ग्रहणं करोति
 
-Acarya's usage suggests that the akara of dhātu, etc., is comprehended by that in Māheśvarasutras since he uses the word akah in the sutra अकः सवर्णे दीर्घः
+Acarya's usage suggests that the akara of dhātu, etc., is comprehended by that in Mahēśvarasūtras since he uses the word akaḥ in the sutra अकः सवर्णे दीर्घः
 
 कथं कृत्वा ज्ञापकम् ?
 
 How is it to be interpreted so that it may become a jñāpaka?
 
-न हि द्वयोराक्षरसमाम्न्नायिकयोर्युगपत्समवस्थानमस्ति
+न हि द्वयोराक्षरसमाम्नायिकयोर्युगपत्समवस्थानमस्ति
 
-For two akuras do not exist simultaneously in Māheśvarasutras.
+For two akāras do not exist simultaneously in Mahēśvarasūtras.
 
-नैतदस्ति ज्ञापकम् अस्ति ह्यन्यदेतस्य वचने प्रयोजनम्
+नैतदस्ति ज्ञापकम्, अस्ति अन्यदेतस्य वचने प्रयोजनम्
 
-This cannot become a jñāpaka, for there is another purpose served by the use of this akah.
+This cannot become a jñāpaka, for there is another purpose served by the use of this akaḥ.
 
 किम् ? What is it ?
 
-यस्याक्षरसमाम्नायिकेन ग्रहणमस्ति तदर्थमेतत्स्यात् खट्वाढकं, मालाढकम् इति
+यस्याक्षरसमान्नायिकेन ग्रहणमस्ति तदर्थमेतत्स्यात् खट्वाढकं, मालाढकम् इति
 
-It is used where it can be applied to the akaras comprehended by a in the Māheśvarasutras viz., खद्वाढकम्, मालाढकम्."
+It is used where it can be applied to the akāras comprehended by a in the Mahesvarasūtras-viz., खट्वाढकम्, मालाढकम्.
 
 सति प्रयोजने न ज्ञापकं भवति, तस्मात् विवृतोपदेशः कर्तव्यः
 
-If there is a prayojana, it does not become a jñāpaka and hence there is need for vivṛtopadesa.
+If there is a prayojana, it does not become a jñāpaka and hence there is need for vivrtopadeśa.
 
-कि एष यलश्धोद्यते विवृतोपदेशो नाम, विवृतो वा उपदिश्येत संवृतो वा, को न्वत्र विशेषः ?
+क एष यलश्चोद्यते विवृतोपदेशो नाम, विवृतो वा उपदिश्येत संवृतो वा, को न्वत्र विशेष: ?
 
-What for is this attempt about vivrtopadesa? Let vivṛtopadesa be made or samvṛtopadesa; what is the difference?
+What for is this attempt about vivṛtōpadēśa? Let vivṛtōpadēśa be made or samvṛtōpadeśa; what is the difference?
 
-स एष सर्व एवमर्थो यत्नः क्रियते, यान्येतानि प्रातिपदिकान्यग्रहणानि तेषामेतेनाभ्युपायेन उपदेशश्चोद्यते, तद् गुरु भवति । तस्माद्वक्तव्यं धात्वादिस्थच विवृत इति
+स एष सर्व एवमर्थो यलः क्रियते, यान्येतानि प्रतिपदिकान्यग्रहणानि, तेषामेतेनाभ्युपायेन उपदेशश्चोद्यते, तद् गुरु भवति । तस्माद्वक्तव्यं धात्वादिस्थश्च विवृत इति
 
-All this attempt is made for the sake of non-derivable stems. If this vivṛtopadesa is not made, all such stems will have to be read and it will be a stupendous task. Hence the akara of dhatu etc., should have vivrtopadesa.
+All this attempt is made for the sake of non-derivable stems. If this vivṛtōpadēśa is not made, all such stems will have to be read and it will be a stupendous task. Hence the akāra of dhātu etc., should have vivṛtōpadeśa.
 
-दीर्घप्लुतवचने च संवृतनिवृत्यर्थः
+दीर्घप्लुतवचने च संवृतनिवृत्त्यर्थः दीर्घप्लुतवचने च संवृतनिवृत्त्यर्थो विवृतोपदेशः कर्तव्यः, दीर्घप्लुतौ संवृतौ मा भूताम् इति वृक्षाभ्यां, देवदत्ता ३ इति
 
-दीर्घप्लुतवचने च संवृतनिवृत्त्यर्थो विवृतोपदेशः कर्तव्यः, दीर्घप्लुतौ संवृतौ मा भूताम् इति वृक्षाभ्यां देवदत्ता ३ इति
+To ward off samvṛtatva in the long and pluta sounds. There is need for vivṛtōpadeśa to ward off samvṛtatva in long and
 
-To ward off samvṛtatva in the long and pluta sounds. There is need for vivrtopadesa to ward off samvrtatva in long and
+* It may be applied where a and d coalesce, since a is comprehended by the a of अइउण् on the strength of the sūtra अणुदित्सवर्णस्य चाप्रत्ययः
 
-It may be applied where & and d coalesce, since a is comprehended by the a of अइउण् on the strength of the sūtra अणुदित्सवर्णस्य चाप्रत्ययः
++ This question is based upon the assumption that the akāra in dhātu etc., is read with viertaprayatna.
 
-This question is based upon the assumption that the akara in dhatu etc., is read with vivrtaprayatna.
-
-pluta sounds (i.e.) that long and pluta sounds in words like वृक्षाभ्यां देवदत्ता ३ may not become sanvrta.
+pluta sounds (i.e.) that long and pluta sounds in words like वृक्षाभ्यां, देवदत्ता ३ may not become samvṛta.
 
 नैव लोके न च वेदे दीर्घप्लुतौ संवृतौ स्तः
 
 Neither in usage nor in Veda are long and pluta sounds closed ones.
 
-कौ तर्हि ? What then?
+कौ तर्हि ? What then ?
 
-विवृतौ यौ स्तः तौ भविष्यतः
+विवृतौ, यौ स्तः तौ भविष्यतः
 
 Open ones; those that are will certainly appear.
 
-स्थानी प्रकल्पयेदेतावनुस्वारो यथा यणम्
+स्थानी प्रकल्पयेदेतावनुस्वारो यथा यणम् संवृतः स्थानी संवृतौ दीर्घप्लुतौ प्रकल्पयेत्, अनुस्वारः यथा यणम्, तद्यथा सर्व्यन्ता सर्व्वेसरः, यल्लोकं, तल्लोकम् इति; अनुस्वारः स्थानी यणमनुनासिकं प्रकल्पयति ।
 
-संवृतः स्थानी संवृतौ दीर्घप्लुतौ प्रकल्पयेत्, अनुस्वारः यथा यणम्, तद्यथा सय्यन्ता सव्र्व्वत्सरः, यल्लोकं, तल्लोकम् इति; अनुस्वारः स्थानी यणमनुनासिकं प्रकल्पयति ।
+Sthanin will produce these two as anusvāra brings in nasalised semivowels. The closed sthānin will bring in closed long and pluta sounds as anusvāra brings in nasalised semivowels. viz., सर्व्यन्ता, सर्व्वेत्सरः, यल्लोकम्, तल्लोकम्. The sthānin which is anusvāra brings in nasalised semivowels.
 
-Sthanin will produce these two as anusvara brings in nasalised semivowels. The closed sthanin will bring in closed long and pluta sounds as anusvāra brings in nasalised semivowels. viz, सय्यन्ता, सव्र्व्वत्सरः, यलोकम्, तल्लोकम्. The sthānin which is anusvāra brings in nasalised semivowels.
-
-विषम उपन्यासः, युक्तं यत्सतस्तत्र प्रक्लप्तिर्भवति; सन्ति हि यणः सानुनासिका निरनुनासिकाश्च; दीर्घप्लुतौ पुननैव लोके न च वेदे संवृतौ स्तः
+विषम उपन्यासः, युक्तं यत्सतस्तत्र प्रकल्प्तिर्भवति; सन्ति हि यण: सानुनासिका निरनुनासिकाश्च; दीर्घप्लुतौ पुनर्नैव लोके न च वेदे संवृतौ स्तः
 
 The reasoning is not sound. It is but just to bring in what exists; there are semivowels both nasalised and non-nasalised; but the long and pluta sounds are closed ones neither in usage nor in Veda.
 
@@ -292,13 +286,13 @@ The reasoning is not sound. It is but just to bring in what exists; there are se
 
 Open sounds. Those that are will appear.
 
-एवमपि कुत एतत् तुल्यस्थानौ प्रयत्नभिन्नौ भविष्यतः, न पुनस्तुल्यप्रयत्नौ स्थानभिन्नौ स्याताम् ईकार ऊकारो वेति.
+एवमपि कुत एतत् तुल्यस्थानौ प्रयलभिन्नौ भविष्यतः, न पुनस्तुल्यप्रयलौ स्थानभिन्नौ स्याताम् ईकार ऊकारो वेति.
 
 Granting this, how is it that only those that have the same organ of articulation but different prayatnas are taken to be like sounds and not those who have the same prayatna but different organs of articulation, like i and u?
 
 वक्ष्यति स्थानेन्तरतमः इत्यत्र स्थान इत्यनुवर्तमाने पुनः स्थानेग्रहणस्य प्रयोजनं यत्र अनेकविधमान्तर्य तत्र स्थानतः आन्तर्य बलीयो भवतीति ।
 
-He is going to say in the bhāsya under the sūtra स्थानेऽन्तरतमः that, though the word स्थाने can be taken there to follow from the sūtra पष्ठी स्थानेयोगा, the mention of स्थाने there suggests that, of the many kinds of relationships, that from the organ of articulation predominates.
+He is going to say in the bhasya under the sutra स्थानेऽन्तर- तमः that, though the word स्थाने can be taken there to follow from the sutra पष्ठी स्थानेयोगा, the mention of स्थाने there suggests that, of the many kinds of relationships, that from the organ of articulation predominates.
 
 **III.**
 </details>
@@ -754,149 +748,125 @@ He is going to say in the bhāsya under the sūtra स्थानेऽन्�
 
 <details><summary>Subrahmanya Sastri</summary>
 
-तत्रानुवृत्तिनिर्देशे सवर्णाग्रहणमनत्वात
+तत्रानुवृत्तिनिर्देशे सवर्णाग्रहणमनप्स्वात् तत्र अनुवृत्तिनिर्देशे सवर्णानां ग्रहणं न प्राप्नोति-अस्य च्चौ, यस्येति च ।
 
-तत्र अनुवृत्तिनिर्देशे सवर्णानां ग्रहणं न प्राप्नोति अस्य च्चौ यस्येति च । किं कारणम् ? अनत्वात् न ह्येते अणः येऽनुवृत्तौ
+किं कारणम् ? अनप्स्वात्, न ह्येते अणः येऽनुवृत्तौ
 
-There in the akara as in as there cannot be savarnagrahana since it is not an an. There in the sutras अस्य च्वी, यत्येति च where there is the mention of akāra as in अइउण् of the Mahesvarasutras, it cannot comprehend like sounds. Why? Since it does not come under the pratyāhāra an Those which are in anuvṛtti are not anah.
+There in the akara as in अइउण् there cannot be savarnagrahaṇa since it is not an an. There in the sutras अस्य च्चौ, यस्येति च where there is the mention of akāra as in अइउण् of the Mahesvarasutras, it cannot comprehend like sounds. Why? Since it does not come under the pratyāhāra an Those which are in anuvrtti are not anah.
 
-स्थानत एवान्तर्य बलीयो यथा स्यात् is another reading.
+* स्थानत एवान्तर्य बलीयो यथा स्यात् is another reading.
 
-↑ अनुवृत्तिनिर्देशः वृतिं वर्णसमाम्नायम् अनुगतः तत्सदृशः अनुवृत्तिः अकारादिः, तस्य निर्देशः स्वरूपेण उच्चारणम् इत्यर्थः (उद्योत under अणुदित्सवर्णस्य चाप्रत्ययः )
++ अनुवृत्तिनिर्देश:- वृत्ति वर्णसमानायम् अनुगतः तत्सदृशः अनुवृत्तिः अकारादिः, तस्य निर्देश: स्वरूपेण उच्चारणम् इत्यर्थः (उद्योत under अणुदित्सवर्णस्य चाप्रत्ययः)
+
+PRATYAHARANIKA-अइउण्
 
 के तर्हि ?
 
-If so, which are anah ?
+If so, which are anah?
 
-येऽक्षरसमाम्नाये उपदिश्यन्ते
+येऽक्षरसमान्नाये उपदिश्यन्ते
 
 Those that are read in Mahesvarasutras.
 
-एकत्वादकारस्य सिद्धम्
+एकत्वादकारस्य सिद्धम् एकोऽयमकारो यश्चाक्षरसमान्नाये यथानुवृत्तौ यश्च धात्वादिस्थः
 
-एकोऽयमकारो यश्चाक्षरसमाम्नाये यश्चानुवृत्तौ यश्च धात्वादिस्थः
+The point is achieved on account of oneness of akara. This akāra is one whether it is in अइउण, अत्य च्यौ etc., or in dhātu etc.
 
-The point is achieved on account of oneness of akara. This akara is one whether it is in अड्डण, अस्य च्वौ etc., or in dhātu etc.
+अनुबन्धसंकरस्तु अनुबन्धसंकरस्तु प्रामोति कर्मण्यण्, आतोऽनुपसर्गे कः इति, केऽपि णितं प्राप्नोति
 
-अनुबन्धसंकरस्तु
+Confusion in the effect of anubandhas. There will arise confusion in the effect of the different anubandhas. For instance, the operation of the sutras कर्मण्यण् and आतोऽनुपसर्गे कः will be so confused that the effect of णित् will be found in
 
-अनुबन्धसंकरस्तु प्राप्नोति कर्मण्यण, आतोऽनुपसर्गे कः इति, केऽपि णित्कृतं प्राप्नोति Confusion in the effect of anubandhas. There will arise confusion in the effect of the different anubandhas. For instance, the operation of the sūtras कर्मण्यण् and आतोऽनुपसर्गे कः will be so confused that the effect of for will be found in कित्.
+कित्.
 
-एकाजनेकाज्ग्रहणेषु चानुपपत्तिः
+एकाजनेकाज्ग्रहणेषु चानुपपत्तिः एकाजनेकाज्ग्रहणेषु चानुपपत्तिर्भवति*
 
-एकाजनेकाज्ग्रहणेषु चानुपपत्तिर्भवति
+Also the inapplicability of the sutras dealing with ekāc and anekāc. There will arise inapplicability of the sutras dealing with words having one vowel and those having many vowels.
 
-Also the inapplicability of the sutras dealing with ekac and anekāc. There will arise inapplicability of the sutras dealing with words having one vowel and those having many vowels.
-
-तत्र को दोषः ? What will be the harm there?
+तत्र को दोष: ? What will be the harm there ?
 
 भविष्यति is another reading. The word एकाच् generally means a syllable, but here it means a vowel.
 
-किरिणा गिरिणा इत्येकाज्लक्षणमन्तोदात्तत्वं प्राप्नोति, इह च घटेन तरति घटिक इति व्यलक्षणः ष्ठन् न प्राप्नोति
+किरिणा गिरिणा इत्येकाज्लक्षणमन्तोदात्तत्वं प्राप्नोति, इह च घटेन तरति घटिक इति व्यञ्जक्षणः छन् न प्राप्नोति
 
-In the words किरिणा and गिरिणा the final syllable will be accented since there is only one vowel i in both. So also the pratyaya ika (sthan) which is enjoined after a word having two vowels cannot appear after the word a so that the word af used in the sense of one who crosses with the help of a pot cannot be formed.
+In the words किरिणा and गिरिणा the final syllable will be accented since there is only one vowel i in both. So also the pratyaya ika (sthan) which is enjoined after a word having two vowels cannot appear after the word so that the word घटिक used in the sense of one who crosses with the help of a pot cannot be formed.
 
-द्रव्यवच्चोपचाराः
-
-द्रव्यवच्चोपचाराः प्राप्नुवन्ति । तद्यथा - द्रव्येषु नैकेन घटेन अनेको युगपत्कार्य करोति; एवम् इममकारं नानेको युगपदुच्चारयेत्
+द्रव्यवच्चोपचाराः द्रव्यवच्चोपचाराः प्राप्नुवन्ति । तद्यथा-द्रव्येषु नैकेन घटेन अनेको युगपत्कर्य करोति; एवम् इममकारं नानेको युगपदुच्चारयेत्
 
 Applications as in dravyas. Applications have to be done as in the case of dravyas. As many cannot simultaneously make use of one pot among dravyas, so also many cannot pronounce this akara simultaneously.
 
-The three objections raised against the statement एकत्वादकारस्य सिद्धम् are answered as follows:--
+The three objections raised against the statement एकत्वा- दकारस्य सिद्धम् are answered as follows :-
 
-विषयेण तु नानालिङ्गकरणात्सिद्धम्
+विषयेण तु नानालिङ्गकरणात्सिद्धम् यदयं विषये विषये नानालिङ्गमकारं करोति – कर्मण्यण्, आतोऽनुपसर्गे कः इति तेन ज्ञायते नानुबन्धसङ्करोऽस्तीति । यदि हि स्यात् नानालिङ्गकरणमनर्थकं स्यात्, एकमेवायं सर्वगुणमुच्चारयेत्
 
-यदयं विषये विषये नानालिङ्गमकारं करोति — कर्मण्यण, आतोऽनुपसर्गे कः इति तेन ज्ञायते नानुबन्धसङ्करोऽस्तीति । यदि हि स्यात् नानालिङ्गकरणमनर्थकं स्यात्, एकमेवायं सर्वगुणमुच्चारयेत्
+The point is achieved on account of the different indications in each place. Since the Acarya makes different indications in each place like 'ण' in कर्मण्यण् and क् in आतोऽनुपसर्गे कः, it is learnt that there is no confusion in the effect of anubandhas. Had there been any confusion, the reading of different indications will be of no avail; he would have read only one akāra with all anubandhas.
 
-The point is achieved on account of the different indications in each place. Since the Acarya makes different indications in each place like 'ण्' in कर्मण्यण् and क् in आतोऽनुपसर्गे कः, it is learnt that there is no confusion in the effect of anubandhas. Had there been any confusion, the reading of different indications will be of no avail; he would have read only one akara with all anubandhas.
+नैतदस्ति ज्ञापकम्, इत्संज्ञाप्रकल्प्यर्थमेतत्स्यात्; न ह्ययमनुबन्धैः शल्यकवच्छक्य उपचेतुम्, इत्संज्ञायां हि दोषः स्यात्, आयम्म हि द्वयोरित्संज्ञा स्यात् ।
 
-नैतदस्ति ज्ञापकम् इत्संज्ञाप्रक्लृप्त्यर्थमेतत्स्यात् ; न ह्ययमनुबन्धैः शल्यकवच्छक्य उपचेतुम् इत्संज्ञायां हि दोषः स्यात्, आयम्य हि द्वयोरित्संज्ञा स्यात् । कयोः ! आद्यन्तयोः
+कयो: ? आद्यन्तयोः
 
-This is not a jñāpaka since it is intended to enable them get the designation of ; for it is not possible to heap anubandhas like porcupine (its quills), since in such a case there will be difficulty in getting the designation of ; all being put together, the designation of is possible only for two. For which two ? For the initial and the final sounds.
+This is not a jñāpaka since it is intended to enable them get the designation of इत्; for it is not possible to heap anubandhas like porcupine (its quills), since in such a case there will be difficulty in getting the designation of इत्; all being put together, the designation of इत् is possible only for two. For which two? For the initial and the final sounds.
 
-एवं तर्हि,
+एवं तर्हि, विषयेण तु पुनर्लिङ्गकरणात्सिद्धम् यदयं विषये विषये पुनर्लिङ्गमकारं करोति - प्राग्दीव्यतोऽण्, शिवादिभ्योऽण् इति । तेन ज्ञायते नानुबन्धसङ्करोऽस्तीति । यदि हि स्यात्पुनर्लिङ्गकरणमनर्थकं स्यात् ।
 
-विषयेण तु पुनर्लिङ्गकरणात्सिद्धम्
+If so, the point is achieved on account of the repetition of the same indicator in different places, like अण् in प्रग्दीव्यतोऽण्, शिवादिभ्योऽण्. Hence it is understood that there is no anubandha-sankara. If it were, the repetition of the same anubandha will be of no avail.
 
-यदयं विषये विषये पुनर्लिङ्गमकारं करोति — प्राग्दीव्यतोऽणू, शिवादिभ्योऽण इति । तेन ज्ञायते नानुबन्धसङ्करोऽस्तीति । यदि हि स्यात्पुनर्लिङ्गकरणमनर्थकं स्यात् ।
-
-If so, the point is achieved on account of the repetition of the same indicator in different places, like अन् in प्रग्दीव्यतोऽथ् शिवादिभ्योऽण्. Hence it is understood that there is no anubandha-saikara. If it were, the repetition of the same anubandha will be of no avail.
-
-* अथवा पुनरस्तु
-
-विषयेण तु नानालिङ्गकरणात्सिद्धम्
-
-इत्येव
+* अथवा पुनरस्तु विषयेण तु नानालिङ्गकरणात्सिद्धम् इत्येव
 
 Or let it be that the point is achieved on account of the different indicators in each place.
 
-* This argument is perhaps Mahābhāsyakāra's own.
+* This argument is perhaps Mahābhāṣyakāra's own.
 
-13LECTURES. ON PATANJALI'S MAHĀBHĀSYA
-
-ननु चोक्तम् — इत्संज्ञाप्रक्लृप्त्यर्थमेतत् स्यात् इति ?
+ननु चोक्तम् – इत्संज्ञाप्रकल्प्यर्थमेतत् स्यात् इति ?
 
 Has it not been said that it is intended to enable them get the designation of इत् ?
 
-नैष दोषः । लोकत एतत्सिद्धम् । तद्यथा लोके कश्चिदेवं देवदत्तमाह-दह मुण्डो भव, इह जटिलो भव, इह शिखी भव, इति यल्लिङ्गो यत्रोच्यते तल्लिङ्गस्तत्रोपतिष्ठते । एवमयमकारो यलिङ्गो यत्रोच्यते तल्लिङ्गस्तत्रोपस्थास्यते ।
+नैष दोपः । लोकत एतस्तिद्धम् । तद्यथा लोके कश्चिदेवं देवदत्तमाह - इह मुण्डो भव, इह जटिलो भव, इह शिखी भव, इति यलिङ्गो यत्रोच्यते तलिङ्गस्तत्रोपतिष्ठते । एवमयमकारो यलिङ्गो यत्रोच्यते तलिङ्गस्तत्रोपस्थास्यते ।
 
-No, that objection cannot stand. The purpose is achieved as it is in the world. For instance we see in the world one telling Devadatta, "Appear here with a shaven head, appear here with matted hair, appear here with a tuft" and Devadatta coming there with that particular mark. So also it is only that akara having the mentioned indicator appears on the scene.
+No, that objection cannot stand. The purpose is achieved as it is in the world. For instance we see in the world one telling Dēvadatta, "Appear here with a shaven head, appear here with matted hair, appear here with a tuft" and Dēvadatta coming there with that particular mark. So also it is only that akāra having the mentioned indicator appears on the scene.
 
-यदप्युच्यते ' एकाजनेकाज्ग्रहणेषु चानुपपत्तिः' इति,
+यदप्युच्यते 'एकाजनेकाज्ग्रहणेषु चानुपपत्तिः' इति, एकाजनेकाज्ग्रहणेषु चावृत्तिसंख्यानात् एकाजनेकाज्ग्रहणेषु चावृत्तेः संख्यानादनेकाच्चं भविष्यति । तद्यथा 'सप्तदश सामिधेन्यो भवन्ति' इति, 'त्रिः प्रथमामन्वाह त्रिरुत्तमाम्' इत्यावृत्तितः सप्तदशत्वं भवति । एवमिहाप्यावृत्तितोऽनेकाच्चं भविष्यति
 
-एकाजनेकाज्ग्रहणेषु चावृत्तिसंख्यानात्
+The objection that was raised about the inapplicability of the sūtras dealing with ekāc and anēkāc is met thus by counting the repeated sound in the sutras dealing with ekāc and anēkāc. Anēkāctva is accomplished in the sūtras dealing with ekāc and anēkāc by counting the repeated sounds. For instance sāmidhēni rks are counted as seventeen (though they are only thirteen in number) by reading the first and the last rks thrice each. So also anēkāctva is accomplished here by the repetition of the same sound.
 
-एकाजनेकाज्ग्रहणेषु चावृत्तेः संख्यानादनेकाच्त्वं भविष्यति । तद्यथा 'सप्तदश सामिधेन्यो भवन्ति' इति, 'त्रिः प्रथमामन्वाह त्रिरुत्तमाम्' इत्यावृत्तितः सप्तदशत्वं भवति । एवमिहाप्यावृत्तितोऽनेकाच्त्वं भविष्यति
+भवेदावृत्तितः कार्य परिहृतम् । इह तु खलु किरिणा गिरिणा इत्येकाज्झक्षणमन्तोदात्तत्वं प्राप्नोति
 
-The objection that was raised about the inapplicability of the sutras dealing with ekac and anekac is met thus-by counting the repeated sound in the sutras dealing with ēkāc and anekāc. Anekactva is accomplished in the sutras dealing with ekac and anekac by counting the repeated sounds. For instance samidheni rks are counted as seventeen (though they are only thirteen in number) by reading the first and the last rks thrice each. So also anekactva is accomplished here by the repetition of the same sound.
-
-भवेदावृत्तितः कार्य परिहृतम् । इह तु खलु किरिणा गिरिणा इत्येकाज्लक्षणमन्तोदात्तत्वं प्राप्नोति
-
-The objection was met with by saying that the desired object is achieved by the repetition. But here in the words किरिणा and गिरिणा, only the final syllable will be accented since there is only one vowel in both.
+The objection was met with by saying that the desired object is achieved by the repetition. But here in the words किरिणा and गिरिणा, only the final syllable will be accented since there is only one vowel इ in both.
 
 एतदपि सिद्धम्
 
 Here too the desired object is achieved.
 
-कथम्? How ?
+कथम् ? How ?
 
-लोकतः तद्यथा ऋषिसहस्रमेकां कपिलामेकैकशः सहस्रकृत्वों दत्त्वा तया सर्वे ते सहस्रदक्षिणाः संपन्नाः । एवमिहापि अनेकाच्त्वं भविष्यति
+लोकतः – तद्यथा ऋषिसहस्रमेकां कपिलामेकैकशः सहस्रकृत्वो दत्त्वा तया सर्वे ते सहस्रदक्षिणाः संपन्नाः । एवमिहापि अनेकाच्त्वं भविष्यति
 
-From the world. A thousand of seers get the fruit of having given away in charity thousand cows though there is only one brown cow, each giving her thousand times (by purchasing it back every time from the recipient). So also anekactva is accomplished here.
+From the world. A thousand of seers get the fruit of having given away in charity thousand cows though there is only one brown cow, each giving her thousand times (by purchasing it back every time from the recipient). So also anekāctva is accomplished here.
 
-* यदप्युच्यते 'द्रव्यवच्चोपचाराः प्राप्नुवन्तीति' भवेद् यदसंभवि कार्य तन्नानेको युगपत्कुर्यात् यत्तु खलु संभवि कार्य अनेकोऽपि तद्युगपत्करोति । तद्यथा घटस्य दर्शनं स्पर्शनं वा । संभवि चेदं कार्यमकारस्योच्चारणं नाम; अनेकोऽपि तद्युगपत् करिष्यति
+* यदप्युच्यते 'द्रव्यवचोपचाराः प्राप्नुवन्तीति' भवेद् यदसंभवि कार्य तन्नानेको युगपत्कुर्यात्; यत्तु खलु संभवि कार्य अनेकोऽपि तद्युगपत्करोति । तद्यथा घटस्य दर्शनं स्पर्शनं वा । संभवि चेदं कार्यमकारस्योच्चारणं नाम; अनेकोऽपि तद्युगपत् करिष्यति
 
-The objection that was raised that the applications are as in the case of dravyas is met thus:-it is true in the case of that
+The objection that was raised that the applications are as in the case of dravyas is met thus:-it is true in the case of that It deserves to be noted that there is no vārttika answering the objection raised by द्रव्यवचोपचाराः. Perhaps the same vārttika was read here also and was interpreted by Mahābhāṣyakāra in a different way, but was omitted by the scribe.
 
-It deserves to be noted that there is no varttika answering the objection raised by द्रव्यवचोपचाराः. Perhaps the same vārttika was read here also and was interpreted by Mahābhāṣyakāra in a different way, but was omitted by the scribe.
-
-which is not possible for many to handle simultaneously, but in cases where many can handle the same thing at the same time it is not true. For instance the seeing of a pot or the touching of it. The pronouncing of akāra is thus possible ; many pronounce it at the same time.
+which is not possible for many to handle simultaneously, but in cases where many can handle the same thing at the same time it is not true. For instance the seeing of a pot or the touching of it. The pronouncing of akara is thus possible; many pronounce it at the same time.
 
 From the above it is clear that all the objections raised against the statement एकत्वादकारस्य सिद्धम् have been satisfactorily answered. Henceforth another set of objections is thrown against the same statement.
 
-आन्यभाव्यं तु कालशब्दव्यवायात्
+आन्यभाव्यं तु कालशब्दव्यवायात् आन्यभाव्यं त्वकारस्य, कुतः? कालशब्दव्यवायात् - कालव्यवायात् शब्दव्यवायाच्च ; कालव्यवायात् दण्ड - अग्रम् ; शब्दव्यवायात् - दण्डः । न चैकस्यात्मनो व्यवायेन भवितव्यम् ; भवति चेद्भवत्यान्यभाव्यमकारस्य
 
-आन्यभाव्यं त्वकारस्य, कुतः : कालशब्दव्यवायात्— कालव्यवायात् शब्दव्यवायाच्च ; कालव्यवायात् दण्डअग्रम् ; शब्दव्यवायात् दण्डः । न चैकस्यात्मनो व्यवायेन भवितव्यम् ; भवति चेद्भवत्यान्यभाव्यमकारस्य
+No, there is the state of being different on account of the intervention of time and sound. There is the state of being different in akara. Why? On account of the intervention of time and sound — on account of the intervention of time and on account of the intervention of sound- viz. दण्ड-अग्रम्, दण्डः There is no intervention for the same sound. If there is intervention, they are different.
 
-No, there is the state of being different on account of the intervention of time and sound. There is the state of being different in akara. Why? On account of the intervention of time and sound-on account of the intervention of time and on account of the intervention of sound-viz. दण्ड-अग्रम्, दण्डः There is no intervention for the same sound. If there is intervention, they are different.
+युगपच देशपृथक्त्वदर्शनात् युगपच देशपृथक्त्वदर्शनान्मत्यामहे आन्यभाव्यमकारस्य इति, यदयं युगपद्देशपृथक्त्वेषूपलभ्यते अथः अर्कः अर्थ इति । न ह्येको देवदत्तो युगपत्सुप्ते च भवति मथुरायां च ॥
 
-युगपञ्च देशपृथक्त्वदर्शनात्
+On account of its being found simultaneously in different places. Since the akara is found in different places at the same time, we think they are different. It is found in different places at the same time in the words अश्वः, अर्कः, अर्थ: The same Dêvadatta cannot remain at the same time at Srughna and at Mathura.
 
-युगपच्च देशपृथक्त्वदर्शनान्मन्यामहे आन्यभाव्यमकारस्य इति यदयं युगपद्देशपृथक्त्वेषूपलभ्यते अश्वः अर्कः अर्थ इति । न ह्येको देवदत्तो युगपत्स्तुन्ने च भवति मथुरायां च ॥
+यदि पुनरिमे वर्णाः शकुनिवत्स्युः *
 
-On account of its being found simultaneously in different places. Since the akára is found in different places at the same time, we think they are different. It is found in different places at the same time in the words अभ्वः, अर्कः, अर्थः, The same Dēvadatta cannot remain at the same time at Srughna and at Mathurā.
+तद्यथा शकुनय आशुगामित्वात्पुरस्तादुत्पतिताः पश्चाहूश्यन्ते, एवमयमकारो द इत्यत्र दृष्टो ण्ड इत्यत्र दृश्यते
 
-यदि पुनरिमे वर्णाः
+If these sounds are like birds. Just as the birds that seat themselves first in a row quickly fly from their places and seat themselves last, so also the akara is first found after 'द' and then after 'ण्ड्'
 
-शकुनिवत्स्युः *
+नैवं शक्यम्, अनित्यत्वमेवं स्यात् । नित्याश्च शब्दाः, नित्येषु च शब्देषु कूटस्थैरविचालिभिर्वर्णैर्भवितव्यमनपायोपजनविकारिभिः । यदि चायं द् इत्यल दृष्टो ण्ड इत्यल दृश्येत नायं कूटस्थः स्यत्
 
-तद्यथा शकुनय आशुगामित्वात्पुरस्तादुत्पतिताः पश्चादृश्यन्ते, एवमयमकारो द इत्यत्र दृष्टो ण्ड इत्यत्र दृश्यते
-
-If these sounds are like birds. Just as the birds that seat themselves first in a row quickly fly from their places and seat themselves last, so also the akāra is first found after 'द्' and then after 'ण्डू'
-
-नैवं शक्यम्, अनित्यत्वमेवं स्यात् । नित्याश्च शब्दाः, नित्येषु च शब्देषु कूटस्थैरविचालिभिर्वर्णैर्भवितव्यमनपायोपजनविकारिभिः । यदि चायं द इत्यत्र दृष्टो ण्ड इत्यत्र दृश्येत नायं कूटस्थः स्यात्
-
-No, this is not possible, for in that case words will become anitya. They are, on the other hand, nitya and so words should have sounds which do not move, change and which are neither replaced nor augmented. If the 'a' which is seen after‘d' is afterwards seen after 'nd', it cannot be considered Tecūtastha.
+No, this is not possible, for in that case words will become anitya. They are, on the other hand, nitya and so words should have sounds which do not move, change and which are neither replaced nor augmented. If the 'a' which is seen after 'd' is afterwards seen after 'nd', it cannot be considered kūṭastha.
 
 यदि पुनरिमे वर्णाः
 
@@ -904,127 +874,69 @@ No, this is not possible, for in that case words will become anitya. They are, o
 
 आदित्यवत्स्युः *
 
-तद्यथा एक आदित्योऽनेकाधिकरणस्थो युगपद्देशपृथक्त्वेषूपलभ्यते
+तद्यथा एक आदित्योऽनेकाधिकरणस्थो युगपद्देशपृथक्त्वेपूपलभ्यते
 
 If these sounds are taken to be like the sun. The one sun in different places is seen simultaneously.
 
-विषम उपन्यासः, नैको द्रष्टा आदित्यमनेकाधिकरणस्थं युगपद्देशपृथक्त्वेषूपलभते, अकारं पुनरुपलभते ॥
+विषम उपन्यासः, नैको द्रष्टा आदित्यमनेकाधिकरणस्थं युगपद्देशपृथक्त्वेपूपलभते, अकारं पुनरुपलभते ॥
 
 The reasoning is not sound. The same observer does not see the sun in different places at the same time; but he sees so akāra, on the other hand.
 
 अकारमपि नोपलभते
 
-He does not see akāra also.
+He does not see akara also.
 
 किं कारणम् ? Why ?
 
-श्रोत्रोपलब्धिर्बुद्धिनिर्ब्राह्यः प्रयोगेणाभिज्वलित आकाशदेशः शब्दः, एकं च
-
-पुनराकाशम्
+श्रोत्रोपलब्धिर्बुद्धिनिर्ग्राह्यः प्रयोगेणाभिज्वलित आकाशदेश: शब्दः, एकं च पुनराकाशम्
 
 Sabda which is heard by the ear, understood by the mind and exhibited by the sound has for its place only ākāśa and ākāśa is one.
 
 आकाशदेशा अपि बहवः, यावता बहवः तस्मादान्यभाव्यमकारस्य
 
-The ākāśadesas also are many. Since they are many, the many-ness of akāra should be conceded.
+The ākāsadeśas also are many. Since they are many, the many-ness of akāra should be conceded.
 
-● This is in answer to the objection युगपच कालपृथक्त्वदर्शनात् CJ. आदित्यवयौगपद्यम् (Jaiminiya aitra 1-1-15); अस्ति चैकमनेकाधिकरणस्थं युगपत्आदित्यः (Vārttikas under सरूपाणामेकशेष एकविभक्तौ 1-2-64)
+* This is in answer to the objection युगपच कालपृथक्त्वदर्शनात्
+
+Cf. आदित्यवद्यौगपद्यम् (Jāmininiya sutra 1–1–15); अस्ति चैकमनेकाधिकरणस्थं युगपत्आदित्य: (Vārttikas under सरूपाणामेकशेष एकविभक्तौ 1-2-64)
 
 आकृतिग्रहणात्सिद्धम् *
 
-अवर्णाकृतिरुपदिष्टा सर्वमवर्णकुलं ग्रहीष्यति, तथैवर्णाकृतिः, तथोवर्णाकृतिः
+अवर्णाकृतिरुपदिष्टा सर्वमवर्णकुलं ग्रहीष्यति, तथेवर्णाकृतिः, तथोवर्णाकृतिः
 
 The object is achieved by taking it to refer to genus. The genus a when pronounced comprehends the whole family of the individuality a. So is the genus of i and so is the genus of u.
 
-तद्वच्च तपरकरणम्
+तद्वच्च तपरकरणम् एवं च कृत्वा तपराः क्रियन्ते आकृतिग्रहणेनातिप्रसक्तमिति
 
-एवं च कृत्वा तपराः क्रियन्ते आकृतिग्रहणेनातिप्रसक्तमिति
-
-The association of the anubandha तू has it (आकृतिपक्ष) in view.
+The association of the anubandha has it (आकृतिपक्ष) in view.
 
 ननु च सवर्णग्रहणेनातिप्रसक्तमिति कृत्वा तपराः क्रियेरन्
 
-Are they not associated with a to avoid the comprehension of like sounds ?
+Are they not associated with to avoid the comprehension of like sounds?
 
-प्रत्याख्यायते तत् सवर्णेऽण्ग्रह्णमपरिभाष्यमाकृतिग्रह्णादनन्यत्वाच्च
+प्रत्याख्यायते तत् सवर्णेऽण्ग्रहणमपरिभाष्यमाकृतिग्रहणादनन्यत्वाच्च It is refuted thus सवर्णेऽण्ग्रहणमपरिभाष्यमाकृतिग्रहणादनन्यत्वाच्च (in the sutra (अणुदित्सवर्णस्य चाप्रत्ययः) हल्ग्रहणेषु च
 
-It is refuted thus सवर्णेऽण्ग्रहणमपरिभाष्यमाकृतिग्रहणादनन्यत्वाच्च (in the sūtra (अणुदित्सवर्णस्य चाप्रत्ययः)
+In the sūtras dealing with consonants.
 
-हल्ग्रहणेषु च
+किम् ? What ?
 
-In the sutras dealing with consonants.
+आकृतिग्रहणात्सिद्धमित्येव । झलो झलि अवात्तम्, अवात्तम्, अवात्त, यत्रैतनास्ति अण्सवर्णान् गृह्णाति इति ॥
 
-किम् ? What?
+The object is achieved by taking them refer to genus. The words अवात्ताम् अवात्तम् अवात्त will be formed from अवास् - स्-ताम्,
 
-आकृतिग्रहणात्सिद्धमित्येव । शलो झलि अवात्ताम्, अवात्तम्, अवात,
+Cf. आकृत्याभिधानाद्वैकं विभक्तौ बाजप्यायन: (Vārttika under सरूपाणामेकशेष एकविभक्तौ 1–2–64.)
 
-नास्ति अणसवर्णान् गृह्णाति इति ॥
+अवास्-स्-तम्, अवास्-स्-त by the application of झलो झलि where there is no room for the principle अण् सवर्णान् गृह्णाति to operate.
 
-यत्रैत-
-
-The object is achieved by taking them refer to genus. The words अवात्ताम् अवात्तम् अवात्त will be formed from अवास्स्-ताम्,
-
-'CJ. आकृत्याभिधानाद्वैकं विभक्तौ वाजप्यायनः (Vārttika under सरूपाणामेकशेष
-
-एकविभक्तौ 1-2-64.)
-
-अवास्स्-तम्, अवास् ल्-त by the application of झलो झलि where there is no room for the principle अण् सवर्णान् गृह्णाति to operate.
-
-रूपसामान्याद्वा
-
-रूपसामान्याद्वा सिद्धमेतत् । तद्यथा 'तानेव शाटकानाच्छादयामः ये मथुरायाम् ' ' तानेव शालीन् भुञ्ज्महे ये मगधेषु', 'तदेवेदं भवतः कार्षापणं यन्मधुरायां गृहीतम्', अन्यस्मिश्चान्यस्मिन् रूपसामान्यात्तदेवेदमिति भवति । एवमिहापि रूपसामान्यात् सिद्धम् ||
+रूपसामान्याद्वा रूपसामान्याद्वा सिद्धमेतत् । तद्यथा 'तानेव शाटकानाच्छादयामः ये मथुरायाम्' 'तानेव शालीन् भुञ्जमहे ये मगधेषु', 'तदेवेदं भवतः कार्पापणं यन्मथुरायां गृहीतम्', अन्यस्मिश्चान्यस्मिन् रूपसामान्यात्तदेवेदमिति भवति । एवमिहापि रूपसामान्यात् सिद्धम् ||
 
 Or by the similarity of shape.
 
-This is achieved even by the similarity of shape. For ins-tance even though objects are different, they are taken to be one from similarity of shape and hence we see the following usage :We dress ourselves with the same dress as at Mathura; we eat the same rice as at Magadha; this is the same coin as was received at Mathura. So also our object is achieved here by taking the akaras to be one from similarity of shape.
+This is achieved even by the similarity of shape. For instance even though objects are different, they are taken to be one from similarity of shape and hence we see the following usage :- We dress ourselves with the same dress as at Mathura; we eat the same rice as at Magadha; this is the same coin as was received at Mathura. So also our object is achieved here by taking the akāras to be one from similarity of shape. The topics II and III are based on व्यक्तिपक्ष. The objections raised in the third topic were finally answered by first taking recourse to जातिपक्ष in the statement आकृतिग्रहणात्सिद्धम् and then to व्यक्तिपक्ष in the satement रूपसामान्याद्वा.
 
-The topics II and III are based on व्यक्तिपक्ष. The objections raised in the third topic were finally answered by first taking recourse to जातिपक्ष in the statement आकृतिग्रहणात्सिद्धम् and then to व्यक्तिपक्ष in the satement रूपसामान्याहा.
+Nāgojibhatta says 'अकारव्यक्तीनामानन्त्यमाश्रित्य चार्तिककृता वर्णसमाम्नायस्थस्य विवृतत्वेऽपि घात्वादिस्थस्यापि विवृतोपदेशो नोदितः; भाष्यकृता तु प्रयोगस्थानां प्रत्याहारस्थैः ग्रहणाय तत्र जातिनिर्देशे आवश्यके जातेविवृतत्वप्रतिमानेनैव सर्वसिद्धेः स दोषो चारितः | But on looking at the vārttika "सवर्णेऽण् ग्रहणमपरिभाष्यमाकृतिग्रहणात्" under the sutra
 
-Nágojibhatta says 'अकारव्यक्तीनामानन्त्यमाश्रित्य वार्तिककृता वर्णसमाम्नायस्थस्य विवृतत्वेऽपि धात्वादिस्थस्यापि विवृतोपदेशो नोदितः ; भाष्यकृता तु प्रयोगस्थानां प्रत्याहारस्थैः ग्रहणाय तत्र जातिनिर्देशे आवश्यके जातेविवृतत्वप्रतिज्ञानेनैव सर्वसिद्धेः स दोषो वारितः । But on looking at the vārttika "सवर्णे ऽण् ग्रहणमपरिभाष्यमाकृतिग्रहणात् " under the sūtra 'अणुदित्सवर्णस्य चाप्रत्ययः' it seems that Vārttikakāra himself has given expression to जातिपक्ष. Perhaps the statement रूपसामान्याद्वा may be Mahabhāṣyakāra's own, since, wherever he deals with the interpretation of the word आकृति, he takes it in both the senses of jāti and shape.
-
-ॠलक्
-
-अथ ऌकारोपदेशः किमर्थः :
-
-What for is the mention of ऌ (in लुक् ) ?
-
-किं विशेषेण लकारोपदेशश्चोद्यते न पुनरन्येषामपि वर्णानामुपदेशश्चोद्यते ! यदि किंचिदन्येषामपि वर्णानामुपदेशे प्रयोजनमस्ति ऌकोरापदेशस्यापि तद्भवितुमर्हति । को वा विशेषः ?
-
-Why is the mention of the letter alone specially discussed and not that of other letters ? If there is any use in the mention of other letters, the same may be for that of the speciality ?
-
-What is
-
-अयमस्ति विशेषः । अस्य हि लकारस्य अल्पीयांश्चैव प्रयोगविषयः । यश्चापि प्रयोगविषयः सोऽपि क्लपिस्थस्यैव कृपेश्च लत्वमसिद्धं तस्य असिद्धत्वात् ऋकारस्यैव अच्कार्याणि भविष्यन्ति । नार्थ लकारोपदेशेन
-
-There is this speciality. There is but a little use of this in words. The only place where it is found is in the formations having the element क्लृप्. The latra in कृप् is nonexistent and hence the ackarya will happen to. Hence there is no use in the mention of ल.
-
-अत उत्तरं पठति-
-
-Thus does he read the answer.
-
-लकारोपदेशो यदृच्छाशक्तिजानुकरणप्लुत्याद्यर्थः
-
-Mention of ऌ is for the sake of यदृच्छाशब्द, अशक्तिजानुकरणशब्द and प्लुत्यादि.
-
-* लुकारस्य उपदेशः is another reading.
-
-। कृपो से सः 8-2-18
-
-लकारोपदेशः क्रियते यदृच्छाशब्दार्थः अशक्तिजानुकरणार्थः प्लुत्याद्यर्थश्च । यदृच्छाशब्दार्थस्तावत् – यदृच्छया कश्चित् लतको नाम, तस्मिन्नच्कार्याणि यथा स्युः दध्य्लुतकाय देहि, मध्ऌतकाय देहि, उदङ्ङ्ग्लृतकोऽगमत् प्रत्यङ्ङ्लृतकोऽगमत् । चतुष्टयी शब्दानां प्रवृत्तिः, जातिशब्दाः गुणशब्दाः क्रियाशब्दाः यदृच्छाशब्दाश्चतुर्थाः
-
-Mention is made of ऌ for the sake of यदृच्छाशब्द, अशक्तिजानुकरणशब्द and प्लुत्यादि. First for the sake of यद्दच्छाशब्द (i.e.) word coined at random to name a person or object without its being formed from any root. One is named . When that word is used, the vowel-laws have to operate, viz. दध्यूऌतकाय (दधि +ऌतकाय) देहि, मध्लुतकाय (मधु लतकाय) देहि, उदङ्ऌतकः
-
-| ( उदङ् +ऌतक) अगमत् प्रत्यङ्क्तकः (प्रत्यङ् लुतकः) अगमत्. The
-
-• flow of words is fourfold - जातिशब्दाः (words denoting genus), गुणशब्दाः (words denoting quality), क्रियाशब्दाः (words denoting action) and यदच्छाशब्दाः
-
-अशक्तिजानुकरणार्थ ः— अशक्त्या कयाचित् ब्राह्मण्या ऋतक इति प्रयोक्तव्ये लतक इति प्रयुक्तं, तस्यानुकरणं ब्राह्मण्य्तक इत्याह कुमार्यऌतक इत्याह इति
-
-For the sake of imitating the word mispronounced on account of incapacity. On account of incapacity was mispronounced as a by a brahman women and it was quoted thus ब्राह्मण्य्लुतक इत्याह, कुमाऌतक इत्याह-
-
-प्लुत्याद्यर्थश्व के पुनः प्लुत्यादयः : प्लुतिद्विर्वचनस्वरिताः - क्ल३प्तशिख, क्लृप्तः, प्रक्लृप्तः ; प्लुत्यादिषु कार्येषु कृपेर्लत्वं सिद्धं, तस्य सिद्धत्वादच्कार्याणि न सिध्यन्ति । तस्मात् लकारोपदेशः क्रियते
-
-For the sake of प्लुत्यादि. What are प्लुत्यादि ? प्लुतिः, द्विर्वचनम् and स्वरितः viz. क्ल३प्तशिख, क्लृप्तः प्रक्लृप्तः In the operations प्लुति etc. the ऌ inकुप् is siddha and hence the vowel-rules will not operate. Hence the letter should be read in the sutra.
+'अणुदित्सवर्णस्य चाप्रत्ययः' it seems that Vārttikakāra himself has given expression to जातिपक्ष. Perhaps the statement रूपसामान्याद्वा may be Mahābhāṣyakāra's own, since, wherever he deals with the interpretation of the word आकृति, he takes it in both the senses of jāti and shape.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

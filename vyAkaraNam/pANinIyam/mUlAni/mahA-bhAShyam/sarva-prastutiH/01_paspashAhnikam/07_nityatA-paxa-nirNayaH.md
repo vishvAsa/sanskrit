@@ -15,13 +15,13 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-Having thus discussed the meaning of the word fea, the author begins to deal with the statement शब्दे अर्थ सम्बन्धे and discusses whether the word artha denotes genus or individaality.
+अथ कं पुनः पदार्थ मत्वा एष विग्रहः क्रियते 'सिद्धे शब्दे अर्थे सम्बन्धे च ' इति ? आकृतिमित्याह । कुत एतत् ? आकृतिर्हि नित्या द्रव्यमनित्यम् ।
 
-अथ कं पुनः पदार्थ मत्वा एष विग्रहः क्रियते ' सिद्धे शब्दे अर्थ सम्बन्धे च ' इति ? आकृतिमित्याह । कुत एतत् आक्रुतिर्हि नित्या द्रव्यमनित्यम् ।
+With what meaning (genus or individuality) in mind is the compound split thus शब्दे अर्थे सम्बन्धे ? 'Akṛti' (genus), says he. Why so? For akṛti is nitya and dravya is anitya.
 
-With what meaning (genus or individuality) in mind is the compound split thus शब्दे अर्थ सम्बन्धे ? 'Akrti' (genus), says he. Why so? For ākrti is nityā and dravya is anitya.
+अथ द्रव्ये पदार्थे कथं विग्रहः कर्तव्यः ? सिद्धे शब्दे अर्थसम्बन्धे च इति ।
 
-अथ द्रव्ये पदार्थों कथं विग्रहः कर्तव्यः सिद्धे शब्दे अर्थसम्बन्धे च इति । नित्यो हि अथवतामर्थैरभिसम्बन्धः ||
+नित्यो हि अथवतामर्थैरभिसम्बन्धः ॥
 
 If dravya is padartha, how is the compound split? It is split thus शब्दे अर्थसम्बन्धे; for, the relation of the word to its meaning is nitya, (though the meaning in the form of dravya is anitya).
 
@@ -103,37 +103,47 @@ clay, endowed with a certain generic form, becomes a lump;
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अथवा द्रव्य एव पदार्थों एष विग्रहो न्याय्यः सिद्धे शब्दे अर्थे सम्बन्धे चेति ; द्रव्यं हि नित्यम्, आकृतिरनित्या । कथं ज्ञायते ? एवं हि दृश्यते लोके मृत् कयाचिदाकृत्या युक्ता पिण्डो भवति, पिण्डाकृतिमुपमृद्य घटिकाः क्रियन्ते, घटिकाकृतिमुपमृद्य कुण्डिकाः क्रियन्ते; तथा सुवर्ण कयाचिदाकुत्या युक्तं पिण्डो भवति, पिण्डाकृतिमुपमृद्य रुचकाः
+अथवा द्रव्य एव पदार्थे एष विग्रहो न्याय्यः - सिद्धे शब्दे अर्थे सम्बन्धे चेति ; द्रव्यं हि नित्यम्, आकृतिरनित्या | कथं ज्ञायते ? एवं हि दृश्यते लोके मृत् कयाचिदाकृत्या युक्ता पिण्डो भवति, पिण्डाकृतिमुपमृद्य घटिकाः क्रियन्ते, घटिकाकृतिमुपमृद्य कुण्डिकाः क्रियन्ते; तथा सुवर्ण कयाचिदाकृत्या युक्तं पिण्डो भवति, पिण्डाकृतिमुपमृद्य रुचकाः
 
-क्रियन्ते, रुचकाकृतिमुपमृद्य कटकाः क्रियन्ते, कटका कृतिमुपमृद्य स्वस्तिकाः क्रियन्ते । पुनरावृत्तः सुवर्णपिण्डः पुनरपरयाकृत्या युक्तः खदिराङ्गारसवर्णे कुण्डले भवतः । आकृतिरन्या चान्या च भवति, द्रव्यं पुनस्तदेव । आहृत्युपमर्देन द्रव्यमेवावशिष्यते ॥
+क्रियन्ते, रुचकाकृतिमुपमृद्य कटका: क्रियन्ते, कटकाकृतिमुपमृद्य स्वस्तिकाः क्रियन्ते ।
 
-Or the compound is split thus even when the meaning of the word is dravya; for the dravya always remains the same, while the shape is changing. How is it? Thus it is seen in the world-Mud in one shape becomes a clod; it is broken and it is converted into small pots; that shape is destroyed and the same mud is made into jars. So also is gold. In one shape it is a ball; it is destroyed and the gold is converted into rings; they are destroyed and it is made into bracelets; that shape is destroyed and it is made into a kind of amulets; that being destroyed, it is made into ear-rings as bright as red-hot charcoal of ebony wood. The shape changes from one to another, but the material remains the same. Though the shape is destroyed, the material remains.
+पुनरावृत्तः सुवर्णपिण्डः पुनरपरयाकृत्या युक्तः खदिराङ्गारसवर्णे कुण्डले भवतः । आकृतिरन्या चान्या च भवति, द्रव्यं पुनस्तदेव । आकृत्युपमर्देन द्रव्यमेवावशिष्यते ॥
 
-आकृतावपि पदार्थ एष विग्रहो न्याय्यः सिद्धे शब्दे अर्थ सम्बन्धे चेति । ननु चोक्तम् 'आकृतिरनित्या' इति । नैतदस्ति । नित्या आकृतिः । कथम् ? न कचिदुपरतेति कृत्वा सर्वत्रोपरता भवति, द्रव्यान्तरस्था तु उपलभ्यते ।।
+Or the compound is split thus — शब्दे अर्थे सम्बन्धे even when the meaning of the word is dravya; for the dravya always remains the same, while the shape is changing. How is it ?
 
-Even accepting ākṛti to be padartha, it is but proper to split the compound thus शब्दे अर्थ सम्बन्धे. akrti is anitya? No, it is nitya. seen at one place, it does not fail found in other objects (of the same genus).
+Thus it is seen in the world-Mud in one shape becomes a clod; it is broken and it is converted into small pots; that shape is destroyed and the same mud is made into jars. So also is gold. In one shape it is a ball; it is destroyed and the gold is converted into rings; they are destroyed and it is made into bracelets; that shape is destroyed and it is made into a kind of amulets; that being destroyed, it is made into ear-rings as bright as red-hot charcoal of ebony wood. The shape changes from one to another, but the material remains the same. Though the shape is destroyed, the material remains.
 
-Has it not been said that How? Though it is not to exist in all places; it is
+आकृतावपि पदार्थ एष विग्रहो न्याय्यः – सिद्धे शब्दे अर्थे सम्बन्धे चेति ।
 
-NOTE. Here it should be borne in mind that akrti when it is considered to be nitya, means genus and when it is considered to be anityā, it means shape.
+ननु चोक्तम् 'आकृतिरनित्या' इति । नैतदस्ति । नित्या आकृतिः । कथम् ?
 
-अथवा नेदमेव नित्यलक्षणम्ध्रुवं कूटस्थम् अविचालि अनपायोपजनविकारि अनुत्पत्त्यवृद्धयव्यययोगि यत् तन्नित्यमिति । तदपि नित्यं यस्मिंस्तत्त्वं न विहन्यते । किं पुनस्तत्त्वम् तद्भावस्तत्त्वम् । आकृतावपि तत्त्वं न विहन्यते ।
+न कचिदुपरतेति कृत्वा सर्वत्रोपरता भवति, द्रव्यान्तरस्था तु उपलभ्यते ॥
 
-Or this is not the definition of nitya:-that which is free from संसर्गानित्यता, परिणामानित्यता and प्रध्वंसानित्यता; but that from which its inherent property is never severed is nitya. What is tattva? It-ness is tattva. The tattva is never separated from ākrti.
+Even accepting akrti to be padārtha, it is but proper to split the compound thus शब्दे अर्थे सम्बन्धे. Has it not been said that akrti is unityā? No, it is nityā. How? Though it is not seen at one place, it does not fail to exist in all places; it is found in other objects (of the same genus).
 
-NOTE. संसर्गानित्यता is seen from the apparent red crystal in the proximity of red-flower. The relation of redness and crystal is anitya, since it disappears at the disappearance of the red flower. परिणामानित्यता is seen in the process of a fruit becoming a ripe fruit. The relation with its colour when it is not ripe disappears when it becomes ripe and hence the colour is anitya. प्रध्वंसानित्यता is complete destruction.
+NOTE. Here it should be borne in mind that akrti when it is considered to be nityā, means genus and when it is considered to be anityā, it means shape.
 
-* Cf. ध्रुवं कूटस्थमिति संसर्गानित्यता परिहता; अविचालीति परिणामानित्यता; अनपायेत्यादिना प्रध्वंसानित्यता (Pradipa).
+अथवा नेदमेव नित्यलक्षणम् – ध्रुवं कूटस्थम् अविचालि अनपायोपजनविकारि अनुत्पत्त्यवृद्धयव्यययोगि यत् तन्नित्यमिति । तदपि नित्यं यस्मिस्तत्त्वं न विहन्यते ।
 
-ध्रुवं स्वाभाविकवस्त्वन्तरसंसर्गरहितम् कूटस्थम् = आगन्तुकेन संसर्गरहितम् अविचालि अपरिणामि । अपायोपजनविकाररहितमित्यस्यैव व्याख्यानम् - अनुत्पत्त्यवृदयव्यययोगीति षड्भावविकारराहित्यं बानेन भाष्येणोच्यते तत्र, अपायः नाशः, उपजनः सत्तासम्बन्धोऽस्तित्वम्, विकारः
+किं पुनस्तत्त्वम् ? तद्भावस्तत्त्वम् । आकृतावपि तत्त्वं न विहन्यते ।
 
-= परिणामः, उत्पत्तिवृद्धी प्रसिद्धे, व्ययः अपक्षयः इति (Uddyotana).
+Or this is not the definition of nitya :-that which is free from संसर्गानित्यता, परिणामानित्यता and प्रध्वंसानित्यता*; but that from which its inherent property is never severed is nitya. What is tattva? It-ness is tattva. The tattva is never separated from akrti.
 
-ध्रुवपदस्यैव व्याख्यानं कूटस्थमिति ; रूपान्तरापत्तिर्विचालः, यथा पयसो दध्यादिरूपता, अनेन परिणामानित्यता परास्ता ; उत्पत्तेः सत्तापर्यन्तत्वात् अनुत्पत्तीत्यनेन जन्मसत्तारूपौ भावविकारौ निरस्तौ अवृद्धीत्यनेन तृतीयो वृद्धिलक्षणः; अनुपजनेति चतुर्थः परिणामः अनपायेति पञ्चमः अपचयः; अव्ययेति षष्ठो विनाश (Uddyöta).
+NOTE. संसर्गानित्यता is seen from the apparent red-crystal in the proximity of red-flower. The relation of redness and crystal is anitya, since it disappears at the disappearance of the red flower. परिणामानित्यता is seen in the process of a fruit becoming a ripe fruit. The relation with its colour when it is not ripe disappears when it becomes ripe and hence the colour is anitya. प्रध्वंसानित्यता is complete destruction.
 
-It deserves to be noted that Nagōjibhatta has not given the meaning of अविकारि both he and Annambhatta differ in the meanings of the words अपाय, उपजन and व्यय.
+* C/. ध्रुवं कूटस्थमिति संसर्गानित्यता परिहृता ; अविचालीति परिणामानित्यता ; अनपायेत्यादिना प्रध्वंसानित्यता (Pradipa).
 
-उत्पत्तिः = Birth ; उपजनः = Existence or stability; वृद्धिः = Growth; विकारः = Transformation; व्ययः - Reduction; अपायः = Destruction.
+ध्रुवं = स्वाभाविकवस्त्वन्तरसंसर्गरहितम् : कूटस्थम् = आगन्तुकेन संसर्गरहितम्; अविचालि = अपरिणामि । अपायोपजनविकाररहितमित्यस्यैव व्याख्यानम् – अनुत्पत्त्यवृद्धयव्यययोगीति; पद्भगवविकारराहित्यं बानेन भाष्येणोच्यते – तन्न, अपायः = नाशः, उपजनः = सत्तासम्बन्धोऽस्तित्वम्, विकार:
+
+= परिणामः, उत्पत्तिवृद्धी प्रसिद्धे, व्ययः = अपक्षयः इति (Uddyotana).
+
+ध्रुवपदस्यैव व्याख्यानं कूटस्थमिति; रूपान्तरापत्तिर्विचालः, यथा पयसो दध्यादिरूपता, अनेन परिणामानित्यता परास्ता; उत्पत्तेः सत्तापर्यन्तत्वात् अनुत्पत्तीत्यनेन जन्मसत्तारूपौ भावविकारौ निरस्तौ ; अवृद्धीत्यनेन तृतीयो वृद्धिलक्षणः; अनुपजनेति चतुर्थ: परिणामः; अनपायेति पञ्चमः अपचयः; अव्ययेति
+
+पष्ठो विनाश: (Uddyota).
+
+It deserves to be noted that Nagojibhatta has not given the meaning of अविकारि; both he and Annambhatta differ in the meanings of the words अपाय, उपजन and व्यय.
+
+उत्पत्तिः = Birth; उपजनः = Existence or stability; वृद्धिः = Growth; विकार: = Transformation; व्ययः = Reduction; अपायः = Destruction.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -264,17 +274,13 @@ Its very being (tadbhāva) is essential nature.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अथवा किं न एतेन इदं नित्यं इदम् अनित्यम् इति । यन्नित्यं तं पदार्थ मत्वैष विग्रहः क्रियते — सिद्धे शब्दे अर्थे सम्बन्धे चेति ॥
+अथवा किं न एतेन इदं नित्यं इदम् अनित्यम् इति । यन्नित्यं तं पदार्थ मत्वैप विग्रहः क्रियते – सिद्धे शब्दे अर्थे सम्बन्धे चेति ॥
 
-Or what is the use of this discussion that one is nitya and the other anitya? When we take the meaning to be nitya, we split the compound thus : शब्दे अर्थ सम्बन्धे.
+Or what is the use of this discussion that one is nitya and the other anitya? When we take the meaning to be nitya, we split the compound thus: शब्दे अर्थे सम्बन्धे.
 
-कथं पुनर्ज्ञायते सिद्धः शब्दोऽर्थः सम्बन्धश्चेति ? 'लोकतः । यल्लोके अर्थमर्थमुपादाय शब्दान्प्रयुञ्जते, नैषां निर्वृत्तौ यत्नं कुर्वन्ति । ये पुनः कार्या भावाः निर्वृत्तौ
+कथं पुनर्ज्ञायते सिद्धः शब्दोऽर्थः सम्बन्धश्चेति ? 'लोकतः' । यल्लोके अर्थमर्थमुपादाय शब्दान्प्रयुञ्जते, नैषां निर्वृत्तौ यलं कुर्वन्ति । ये पुनः कार्या भावाः निर्वृत्तौ तावत्तेषां यत्नः क्रियते, तद्यथा घटेन कार्य करिष्यन् कुम्भकारकुलं गत्वाह-कुरु घटं, कार्यमनेन करिष्यामीति । न तद्वच्छन्दान् प्रयुयुक्षमाणो वैयाकरणकुलं गत्वा आह कुरु शब्दान् प्रयोक्ष्ये इति । तावत्येव अर्थमुपादाय शब्दान् प्रयुञ्जते ।
 
-। तावत्तेषां यत्नः क्रियते, तद्यथा घटेन कार्यं करिष्यन् कुम्भकारकुलं गत्वाह – कुरु घटं, कार्यमनेन करिष्यामीति । न तद्वच्छब्दान् प्रयुयुक्षमाणो वैयाकरणकुलं गत्वा आह कुरु शब्दान् प्रयोक्ष्ये इति । तावत्येव अर्थमुपादाय शब्दान् प्रयुञ्जते ।
-
-How is it understood that sabda, artha and sambandha are nitya? From the world. For words are used to denote objects and no effort is made to Coin them. Effort is taken in creating such things as are karya. For instance he who has the use of a pot goes to the potter's house and says,
-
-• Make a pot; I have to use it. But no one similarly goes to the house of a grammarian and says, 'Coin words; I shall make use of them.' He thinks of the object and makes use of words denoting them.
+How is it understood that sabda, artha and sambandha are nitya? From the world. For words are used to denote objects and no effort is made to coin them. Effort is taken in creating such things as are karya. For instance he who has the use of a pot goes to the potter's house and says, ' Make a pot; I have to use it.' But no one similarly goes to the house of a grammarian and says, 'Coin words; I shall make use of them.' He thinks of the object and makes use of words denoting them.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

@@ -7,13 +7,17 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri - अवतारिका</summary>
 
-Having dealt with the use of the fourteen Māheśvarasutras in toto at the end of the previous ahnika, Mahābhāṣyakāra deals with the following eight sutras in detail in this āhnika:अइउण्, ऋलक्, एओड़ ऐआँच, हयवरट्, लण्, ञमङणनम् and झभञ्. Hence this āhnika is called प्रत्याहाराह्निकम्.
+Having dealt with the use of the fourteen Māhēśvarasūtras in toto at the end of the previous āhnika, Mahābhāṣyakāra deals with the following eight sutras in detail in this āhnika :-
 
-अ इ उ ण्
+अइउण्, ऋलक्, एओड् ऐऔच्, हयवरट्, लण्, अमङणनम् and झभञ्. Hence this āhnika is called प्रत्याहाराह्निकम्.
 
-There are three topics in this sutra. There should be vivṛtōpadeśa (1) in अ of अइउण्, (2) in अ of roots, stems etc. and (3) in अ of the sutras like अस्य च्वौ, यस्येति च.
+अइउण्
 
-अकारस्य विवृतोपदेश आकारग्रहणार्थः
+There are three topics in this sūtra. There should be vivṛtōpadēśa (1) in अ of अइउण्, (2) in अ of roots, stems etc. and
+
+(3) in अ of the sutras like अस्य च्वौः यस्येति च.
+
+**I.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री - अवतारिका</summary>

@@ -5,14 +5,6 @@ unicode_script = "devanagari"
 
 ## सन्ध्यक्षरेष्व् अतपर-पाठ-निर्णयः
 
-<details><summary>सर्वा अवतारिकाः</summary>
-
-<details><summary>Subrahmanya Sastri - अवतारिका</summary>
-
-There are only three topics that are dealt with here:-(1) whether the purpose is served by reading the sutras as q, and ऐऔच् or whether they have to be read as पत् ओत् ₹ and पेत् औत् च् (2) whether the word दीर्घ is to be read in sutrus which enjoin as ēkādēsa and (3) whether such sounds as form part of diphthongs, long vowels, r and !, and as are similar to others are to be taken as their limbs or not.
-</details>
-</details>
-
 <details open><summary>विश्वास-प्रस्तुतिः - 0.s3-4.1 एओङ् ऐऔच् इदं</summary>
 
 एओङ् ।। 3 ।। ऐऔच् ।। 4 ।। इदं विचार्यते- इमानि सन्ध्यक्षराणि तपराणि वोपदिश्येरन् एत् ओत्ङ् ऐत् औत् च् इति, अतपराणि वा यथा-न्यासम् इति। कश्चात्र विशेषः? सन्ध्य्-अक्षरेषु तपरोपदेशश् चेत्तपरोच्चारणम् -
@@ -32,139 +24,119 @@ There are only three topics that are dealt with here:-(1) whether the purpose is
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**I.**
-
 इदं विचार्यते इमानि सन्ध्यक्षराणि तपराणि वा उपदिश्येरन् एत् ओत् ङ्, ऐत् औत् च् इति, अतपराणि वा यथान्यासम् इति
 
-This is discussed whether these diphthongs have to be read with तू following each as पत् ओत् ङ्, ऐत् औत् च् or without as they are now.
+This is discussed whether these diphthongs have to be read with following each as एत् ओत् ङ्, ऐत् औत् च् or without as they are now.
 
 कश्चात्र विशेषः ?
 
-What is here the difference?
+What is here the difference ?
 
-सन्ध्यक्षरेषु तपरोपदेशश्चेत् तपरोच्चारणम्
+सन्ध्यक्षरेषु तपरोपदेशश्चेत् तपरोचारणम्
 
-Need for reading at the end if the diphthongs have to be followed by त्.
+Need for reading at the end if the diphthongs have to be followed by तू.
 
-सन्ध्यक्षरेषु तपरोपदेशश्चेत् तंपरोच्चारणं कर्तव्यम्
+सन्ध्यक्षरेषु तपरोपदेशश्चेत् तंपरोचारणं कर्तव्यम्
 
-If the diphthongs have to be followed by a, a has to be read at the end.
+If the diphthongs have to be followed by तू, तू has to be read at the end.
 
 प्लुत्यादिष्वज्विधिः
 
-Rules relating to (will not apply) to pluta and others.
+Rules relating to अच् (will not apply) to pluta and others.
 
-प्लुत्यादिषु अजाश्रयो विधिर्न सिध्यति, गो३त्रात नौश्त्रात इत्यत्र अनचि च इति अच उत्तरस्य यरो द्वे भवत इति द्विर्वचनं न प्राप्नोति, इह च प्रत्यङ्डे३तिकायन उदङ्कौ ३५गव इति अचि इति ङमुडागमो न प्राप्नोति
+प्लुत्यादिषु अजाश्रयो विधिर्न सिध्यति, गो३त्रात तौ३त्रात इत्यत्र अनचि च इति अच उत्तरस्य यरो द्वे भवत इति द्विर्वचनं न प्राप्नोति, इह च प्रत्यङ्डै३ तिकायन उदङ्डौ ३ पगव इति अचि इति ङमुडागमो न प्रामोति
 
-त्
-
-In the case of pluta and others the rules relating to a will not operate. For instance the doubling of in and
-
-गोरेत्रात नौरत्रात by the application of the rule अंनचि च cannot take place; so also the doubling of ङ् in प्रत्यङ्ङ्के ३तिकायन and उदड्डौ ३पगव cannot take place since should be followed by an .
+In the case of pluta and others the rules relating to अच् will not operate. For instance the doubling of तू in गोत्रात and तौ३त्रात by the application of the rule अनचि च cannot take place; * so also the doubling of ङ् in प्रत्यङ्डै३ तिकायन and उदङ्डौ ३ पगव cannot take place since should be followed by an अच्.
 
 प्लुतसंज्ञा च
 
 Even the symbol प्लुत.
 
-प्लुतसंज्ञा च न सिध्यति, ऐ३तिकायन, औ३पगव, उकालोऽज्झस्वदीर्घप्लुतः इति प्लुतसंज्ञा न प्राप्नोति
+प्लुतसंज्ञा च न सिध्यति, ऐ३तिकायन, औ३पगव, ऊकालोऽज्झस्वदीर्घप्लुतः इति प्लुतसंज्ञा न प्रामोति
 
-Even the symbol pluta cannot operate. For instance in ऐशतिकायन and औ३पगव, पै३ and और cannot get the designation
+Even the symbol pluta cannot operate. For instance in ऐ३तिकायन and ओ३पगव, ऐ३ and औ३ cannot get the designation The reason is that ओ३ and औ३ are not comprehended by the pratyāhāra अच्.
 
-⚫ The reason is that and are not comprehended by the pratyāhāra अच्.
+pluta since plutasamjña is enjoined only to an in the sutra
 
-pluta since plutasamjña is enjoined only to an in the sutra उकालोऽज्झस्वदीर्घप्लुतः.
+ऊकालोऽज्ञस्वदीर्घप्लुतः.
 
 सन्तु तर्हि अतपराणि
 
 If so, let them be not followed by तू.
 
-अतपर एच इग्घ्रस्वादेशे
+अतपर एच इग्धस्वादेशे
 
-If they are not followed by, there is the need for the sutra एच इस्वादेशे.
+If they are not followed by तू, there is the need for the sūtra
 
-यद्यतपराणि एच इस्वादेशे इति वक्तव्यम्
+एच इग्धस्वादेशे.
 
-If they are not तपर, the siitra एच इास्वादेशे has to be read.
+यद्यतपराणि एच इग्धस्वादेशे इति वक्तव्यम्
+
+If they are not तपर, the sutra एच इग्धस्वादेशे has to be read.
 
 किं प्रयोजनम् ? Why ?
 
-एचो ह्रस्वादेशशासनेष्वर्ध एकारोऽर्ध ओकारो वा मा भूत् इति
+एचो हस्वादेशशासनेष्वर्ध एकारोऽर्ध ओकारो वा मा भूत् इति
 
-So that half e' and 'half o' may not be used when the rules relating to the shortening of long vowels operate.
+So that 'half e' and 'half o' may not be used when the rules relating to the shortening of long vowels operate.
 
-ननु च यस्यापि तपराणि तेनाप्येतद्वक्तव्यम्; इमावैचौ समाहारवर्णो मात्रावर्णस्य मात्रेवर्णोवर्णयोः । तयोर्हस्वादेशशासनेषु कदाचिदवर्णः स्यात् कदाचिदिवर्णोवर्णी, मा कदाचित् अवर्ण भूत् इति
+ननु च यस्यापि तपराणि तेनाप्येतद्वक्तव्यम्; इमावैचौ समाहारवर्णौ मात्रावर्णस्य मात्रेयणोवर्णयोः । तयोर्हस्वादेशशासनेषु कदाचिदवर्णः स्यात् कदाचिद्विवर्णोवर्णो, मा कदाचित् अवर्ण भूत् इति
 
-Oh! this has to be read even when one reads the diphthongs with at the end. The two letters which come under the pratyahara are diphthongs having one matrā for a and another matra for i or u. Hence when rules relating to shortening operate, sometimes a may be substituted and sometimes i or a. They have to avoid the substitution of a.
+Oh! this has to be read even when one reads the diphthongs with at the end. The two letters which come under the pratyahāru ऐड़ are diphthongs having one mātrā for a and another mātrā for i or u. Hence when rules relating to shortening operate, sometimes a may be substituted and sometimes i or u. They have to avoid the substitution of a.
 
-प्रत्याख्यायत एतत् ऐचोचोत्तरभूयस्त्वात् इति
+प्रत्याख्यायत एतत् ऐचोश्चोत्तरभूयस्त्वात् इति
 
 This will be set aside by the vārttika ऐचोश्चोत्तरभूयस्त्वात् *
 
-यदि प्रत्याख्यानपक्षः, इदमपि प्रत्याख्यायते सिद्धमेङः सस्थानत्वात् इति
+यदि प्रत्याख्यानपक्षः, इदमपि प्रत्याख्यायते सिद्धमेड: सस्थानत्वात् इति
 
-If the view that it may be rejected is held, this too is rejected by the vārttika सिद्धमेङः सस्थानत्वात्
+If the view that it may be rejected is held, this too is rejected by the vārttika सिद्धमेङः सस्थानत्वात् + ननु चैडः सस्थानतरावर्ध एकारोऽर्ध ओकारश्च ?
 
-ननु चैङः संस्थानतरावर्ध एकारोऽर्ध. ओकारच !
-
-Is it not that half e' and 'half o' have their organ of articulation closer to that of 7 and ō than i and u?
+Is it not that 'half e' and 'half o' have their organ of articulation closer to that of and than i and u?
 
 न तौ स्तः, यदि हि तौ स्यातां तावेवायमुपदिशेत्
 
 They two do not exist. If they were to exist, he would have read them alone.
 
-ननु च भोः छन्दोगानां सात्यमुत्रिराणायनीया अर्धमेकारमर्धमोकारं चाधीयतेसुजाते ए अश्वसूनृते, अध्वर्यो ओ अद्रिभिः सुतम्, शुक्रं ते ए अन्यत्, यजतं ते ए अन्यत् इति
+ननु च मोः छन्दोगानां सात्यमुमिराणायनीया अर्धमेकारमर्धमोकारं चाधीयतेसुजाते ए अश्वसूनृते, अध्वर्यो ओ अद्रिभिः सुतम्, शुक्रं ते ए अन्यत्, यजतं ते ए अन्यत् इति
 
-Oh Sir, those who belong to सात्यमुग्रिशाखा and राणायनीयशाखा among Sāmavidins read half e' and half o viz. सुजाते से अश्व सुनुते, अध्वर्यो ओ अद्विभिः सुतम्, शुक्रं ते ए अन्यत्, यजतं ते ए अन्यत्
+Oh Sir, those who belong to सात्यमुमिशाखा and राणायनीयशाखा among Samavedins read 'half e' and half o viz. सुजाते ऐ अश्व
 
-This varttika means this:-when ai or du is shortened, only i and u will be substituted since only those two elements predominate in them.
+सूनृते, अध्वर्यो ओ अद्रिभिः सुतम्, शुक्रं ते ए अन्यत्, यजतं ते ए अन्यत्
 
-† This means thus:-The desired object is achieved since 2 and 6 have the same organ of articulation as i and a and hence if they are shortened, only i and u will take their place.
+* This vārttika means this:-when ai or au is shortened, only i and u will be substituted since only those two elements predominate in them.
 
-पार्षद कृतिरेषा तत्रभवताम् । नैव हि लोके नान्यस्मिन् वेदेऽर्ध एकारोऽर्ध ओकारो वास्ति
+† This means thus :-The desired object is achieved since ē and d have the same organ of articulation as i and u and hence if they are shortened, only i and u will take their place:
 
-It is the work of a class of revered people. Neither in ordinary usage nor in any other veda do we find half e' or 'half o'.
+पार्षदकृतिरेपा तत्रभवताम् । नैव हि लोके नान्यस्मिन् वेदेऽर्थ एकारोऽर्थ ओकारो वास्ति
 
-From this it is evident that there are three defects if the siitras एओ and ऐऔच are read with तू at their end and there is no defect if they are read as एओङ् and ऐऔच in both the cases, whether the sutra एच इग्घ्रस्वादेशे is pratyākhyāta or not,
+It is the work of a class of revered people. Neither in ordinary usage nor in any other veda do we find 'half e' or 'half o'. From this it is evident that there are three defects if the sūtras एओड़ and ऐऔच् are read with त् at their end and there is no defect if they are read as एओड़ and ऐऔच् in both the cases whether the sutra एच इग्ध्रस्वादेशे is pratyākhyāta or not.*
 
-There are tiro points of view regarding the organ of articulation and three points of view regarding the composition of and 3.
+There are two points of view regarding the organ of articulation and three points of view regarding the composition of ऐ and औ. Katyayana Pratisākhya and Taittiriya Pratisākhya take to be a palatal vowel like ई and ओ n labial vowel like उ.
 
-Katyayana Pratiśakhya and Taittiriya Prātisakhya take to be a palatal vowel like and a labial vowel like 3.
-
-CJ. इचशेयास्तालौ (का. प्रा. 1. 66) उबोपोपमा ओष्ठे (ibid 1, 70).
-
-तालौ जिह्वामध्यभिवर्णे (तै, प्रा. II 22 ) ;
-
-एकारे च (ibid. IT 93) ओष्टोपसंहार उबर्णे (ibid. II 24.)
-
-ओकारे च, ओष्ठौ तूपसंहृततरी (ibid, II. 13 & 14.)
+Cf. इचशेमास्ताली (का. प्रा. 1, 66) उवोपेफमा ओष्ठे (ibid 1, 70) तालौ जिह्वानध्यभिवर्णे (तै. प्रा. II 22); एकारे च (ibid. II 23) ओष्ठोपसंहार उवर्गे (ibid. II 24.) ओकारे च, औष्ठौ तूपसंहततरौ (ibid. II. 13 & 14.)
 
 Katyayana seems to favour this view.
 
-Cf. the rūrttika - एडःसस्थानत्वात्.
+Cf. the varttika - एङः सस्थानत्वात्.
 
-But Paniniya siksa takes and 3 as gutturo-palatal vowel and guttura-labial vowel respectively.
+But Paniniya siksā takes ए and ओ as gutturo-palatal vowel and gutturo-labial vowel respectively.
 
-OJ. ए ऐ तु, कण्ठतालव्या ओ औ कण्ठोष्ठजी स्वतौ
+Cf. ए ऐ नु, कण्ठतालव्या ओ औ कण्ठोष्ठजौ स्मृतौ.
 
-As regards and at some consider that the a element is one matrā and i or element is also one mātrā.
+As regards ऐ and औ some consider that the a element is one mātrā and for u element is also one mātrā.
 
-Cf. मात्रा अवर्णस्य मात्रा इवर्णोवर्णयोः The grammarian वाडव seems to take [M. B. under प्लुतावैच इदुतौ (VIII-2-106) ] Some consider that element is balfa mātrā and i or u element is 13 mātrīs. Taittiriya-, pratisakhya and Katyayana favour this view.
+Cf. मात्रा अवर्णस्य मात्रा इवर्णोवर्णयो: The grammarian वाडव seems to take this view. [M. B. under 'छतावैच इदुतौ (VIII-2-106.)] Some consider that the a element is half a mātrā and i or u element is 14 mātrās. Taittiriyapratiśākhiya, and Katyayana favour this view.
 
-this view. the
+Cf. अकारार्थम् एकारीकारयोरादिः (तै. प्रा. II. 26.) इकारोऽध्यर्थः पूर्वस्य शेष: (ibid II. 28); उकारस्तृत्तरस्य (ibid II. 29):
 
-Cf. अकारार्धम् ऐकारौकारयोरादिः (तै. प्रा. II. 26.)
-
-इकारोऽप्यर्थः पूर्वस्य शेषः (ibid II. 28) ;
-
-उकारस्तु तरस्य (ibid I1. 29) :
-
-ऐचोथोत्तरभ्यस्त्वात् [(Vārttika under एच इग्घ्रस्वादेशे (I. 1.48)].
-
-एकादेशे दीर्घग्रहणम्
+ऐचोश्चोत्तरभूयस्त्वात् [(Vārttika under एच इग्ध्रस्वादेशे (L 1-48)].
 
 **II.**
 
-Mention of the word दीर्घः in एकादेश.
+एकादेशे दीर्घग्रहणम्
+
+Mention of the word दीर्घ: in एकादेश.
 
 एकादेशे दीर्घग्रहणं कर्तव्यम्, आद्गुणो दीर्घः, वृद्धिरेचि दीर्घ इति
 
@@ -172,57 +144,45 @@ In the sutras enjoining the substitution of one letter for two, the word दी�
 
 किं प्रयोजनम् ? Why ?
 
-आन्तर्यतस्त्रिमात्रचतुर्मात्राणां स्थानिनां त्रिमात्रचतुर्मात्रा आदेशा मा भूवन्निति, खट्वा+इन्द्रः= खट्वेन्द्रः, खट्वा + उदकम् = खट्वोदकम्, खट्वा + ईषा - खट्वेषा, खट्वा+ ऊढा=खट्वोढा, खट्वा+एलका= खट्वैलका, खट्वा+ओदनः-खट्वौदनः, खट्वा+ ऐतिकायनः=खट्वैतिकायनः, खट्वा+औपगवः = खट्वौपगवः इति
+आन्तर्यतस्मिमात्रचतुर्मात्राणां स्थानिनां त्रिमात्रचतुर्मात्रा आदेशा मा भूवन्निति, खट्वा+इन्द्रः = खट्वेन्द्रः, खट्वा + उदकम् = खट्वोदकम्, खट्वा + ईपा = खट्वेषा, खट्वा + उठा=खट्वोढा, खट्वा+एलका=खट्वैलका, खट्वा+ओदनः = खट्वौदनः, खट्वा+ ऐतिकायनः = खट्वैतिकायनः, खट्वा + औपगवः = खट्वौपगवः इति The sūtra ऐकारौकारयोः कण्ठ्या पूर्वा मात्रां ताल्वोष्ठयोरुत्तरा (का. प्रा. 1, 73) seems to mean that अ in ऐ and औ is one mātrā and or is one mātrā. But the commentator has commented upon it in different ways. Some consider that the a element is 14 mātrās and i or u element is half a mātrā.
 
-The sūtra ऐकारौकारयोः कण्ट्या पूर्वा मात्रां ताल्वोष्ठयोरुत्तरा (का. प्रा. 1, 73) seems to mean that in and it is one matra and or is one matrā. But the commentator has commented upon it in different ways. Some consider that the a element is 1f mātrās and i or u element is half a mātrā.
+Cf. अध्यर्धमात्रा अवर्णस्य अर्धमात्रा इवर्णोवर्णयोः [M. B. under प्लुतावैच इदुतौ
 
-Cf. अध्यर्धमात्रा अवर्णस्य अर्धमात्रा इवर्णोवर्णयोः [M. B. under प्लुतावैच इदुतौ (VIII. 2-106.)]
+(VIII. 2–106.)] Philologists favour this view since ऐ and औ are represented by the symbols टि and ड्व. That this should have been the original pronunciation is seen by the fact that they change to āy and āv in sandhi. The modern pronunciation with a having one mātrā and i or u also having one mātrā may have been due to the influence of Dravidian Languages.
 
-Philologists favour this view since and aft are represented by the symbols ai and an. That this should have been the original pronunciation. is seen by the fact that they change to ay and av in sandhi. The modern pronunciation with a having one matra andi or u also having one matrā may have been due to the influence of Dravidian Languages.
+Cf. Akara ikara m-aikāra m-ākum. (Tolkāppiyam I. 54.) Akara ukara m-aukāra m-ākum (ibid. I. 55.) Dr. A. A: MacDonell says that ऐ and औ were pronounced as at and au even at the time of Pratisākhyās (M. V.G. 15-4.) But the Pratiśākhyās which have been published till now do not seem to express this definitely.
 
-Cf. Akara ikara m-aikara m-akum. (Tolkāppiyam I. 54.)
+According to the second view favoured by Katyayana the sutra. एच इग्रस्वादेशे is unnecessary.
 
-Akara ukara m-aukāra m-akum (ibid. I. 55.)
+Adēśas of three and four mātrās may not, by the principle of similarity, replace sthānin with three or four mātrās in the following:-खद्वा+इन्द्रः... खद्वौपगवः तत्तर्हि दीर्घग्रहणं कर्तव्यम्
 
-Dr. A. A. MacDonell says that and were pronounced as ai and u even at the time of Pratisākhyās (M. V.G. 15-4.) But the Prātisakhyas which have been published till now do not seem to express this definitely.
-
-According to the second view favoured by Katyayana the sutra. एच इग्घ्रस्वादेशे is unnecessary.
-
-Adesas of three and four matras may not, by the principle of similarity, replace sthānin with three or four matras in the following :खवा+इन्द्रः
-
-तत्तर्हि दीर्घग्रहणं कर्तव्यम्
-
-खट्वौपगवः
-
-Then the word should be read.
+Then the word दीर्घ should be read.
 
 न कर्तव्यम् । उपरिष्टाद् योगविभाग करिष्यते-अकः सवर्णे, एको भवति, ततो दीर्घः, दीर्घश्च स भवति यः स एकः पूर्वपरयोरित्येवं निर्दिष्ट इति
 
-It need not be read; for the sītra अकः सवर्णे दीर्घः which comes later on is split into two sfitras अकः सवर्णे and दीर्घः. The former means that when ak is followed by a like letter, it is replaced by one letter; and the latter means that the letter which has replaced two letters is the long letter.
+It need not be read; for the sutra अकः सवर्णे दीर्घ: which comes later on is split into two sūtras अकः सवर्णे and दीर्घ:. The former means that when ak is followed by a like letter, it is replaced by one letter; and the latter means that the letter which has replaced two letters is the long letter.
 
-इहापि तर्हि प्राप्नोति, पशुम् विद्धम् पचन्ति इति
+इहापि तर्हि प्रामोति, पशुम् विद्धम् पचन्ति इति
 
 If so, the same will happen in the words पशुम्, विद्धम् and पचन्ति.
 
-नैष दोषः ; इह तावत्पशुमिति — अम्येकः इतीयता सिद्धम्, सोऽयमेवं सिद्धे सति यत्पूर्वग्रहणं करोति तस्यैतत्प्रयोजनं यथा जातीयकः पूर्वस्तथाजातीयक उभयोयथा स्यात् इति; विद्धमिति पूर्व इत्येवानुवर्तते अथवा आचार्यप्रवृत्तिर्ज्ञापयति नानेन संप्रसारणस्य दीर्घो भवतीति, यदयं हल उत्तरस्य संप्रसारणस्य दीर्घत्वं शास्ति; पचन्ति इति — अतो गुणे पर इतीयता सिद्धम्, सोऽयमेवं सिद्धे सति यद्रूपग्रहणं करोति तस्यैतत्प्रयोजनं यथाजातीयकं परस्य रूपं तथाजातीयकमुभयोर्यथा स्यात् इति
+नैष दोषः; इह तावत्पशुमिति – अम्येकः इतीयता सिद्धम्, सोऽयमेवं सिद्धे सति यत्पूर्वग्रहणं करोति तस्यैतत्प्रयोजनं यथाजातीयकः पूर्वस्तथाजातीयक उभयोर्यथा स्यात् इति; विद्धमिति - पूर्व इत्येवानुवर्तते; अथवा आचार्यप्रवृत्तिर्ज्ञापयति नानेन संप्रसारणस्य दीर्घो भवतीति, यदयं हल उत्तरस्य संप्रसारणस्य दीर्घत्वं शास्ति; पचन्ति इति — अतो गुणे पर इतीयता सिद्धम्, सोऽयमेवं सिद्धे सति यद्ग्रहणं करोति तस्यैतत्प्रयोजनं यथाजातीयकं परस्य रूपं तथाजातीयकमुभयोर्यथा स्यात् इति
 
-No, here is no harm First we shall take पशुम् the result will be achieved by reading the sītra अमि पूर्वः (61–107) as अमि एकः That being so, the Sūtrakāra has read the word पूर्वः, which suggests that the ādāsa of both the letters will be of the same type as the former of the two. We shall then take विद्धम् – The word पूर्व is taken here [in the sutra संप्रसारणाच्च
+No, here is no harm. First we shall take पशुम् - the result will be achieved by reading the sutra अमि पूर्व: (6–1–107) as अमि एकः. That being so, the Sūtrakāra has "read the word पूर्व:, which suggests that the ādēśa of both the letters will be of the same type as the former of the two. We shall then take विद्धम् – The word पूर्व is taken here [in the sutra संप्रसारणाच
 
-(6-1-108)]. Or the mention of the sutra: (6-4-2) by the Sutrakāra enjoining the lengthening of the samprasarana after a consonant suggests that the lengthening does not operate upon the samprasarana resulting from this sutra. Then shall we take पचन्ति The object is achieved by taking in the siūtra अतो गुणे (6-1-97 ) the word पर alone. When such is the case, the word पररूपम् is taken here [from the siūtra एडि पररूपम् (6-1-94)] which suggests that the adesa of both the letters will be of the same type as the latter of the two.
+(6–1–108)]. Or the mention of the sutra हल: (6–4–2) by the Sūtrakāra enjoining the lengthening of the samprasāraṇa after a consonant suggests that the lengthening does not operate upon the samprasāraṇa resulting from this sutra. Then shall we take पचन्ति. The object is achieved by taking in the sutra अतो गुणे (6–1–97) the word पर alone. When such is the case, the word पररूपम् is taken here [from the sutra एडि पररूपम् (6–1–94)] which suggests that the ādēśa of both the letters will be of the same type as the latter of the two.
 
-इह तर्हि खट्वय माल इति दीर्घवचनादकारो न, अनान्तर्यादेकारौकारौ न
-
-Here then in खवर्ण्यः (खवा+ऋश्यः), मालर्यः (माला+ऋश्यः), a cannot be the adesa since it has been said that a long letter should come there and and ō cannot be the adesa since they are not similar.
+इह तर्हि खट्वश्यों मालश्यं इति दीर्घवचनादकारो न, अनान्तर्यादेकारौकारौ न Here then in खदवश्यः (खद्वा+ऋश्यः), मालश्यं: (माला+ऋश्यः), a cannot be the ādēśa since it has been said that a long letter should come there and and cannot be the ādēśa since they are not similar.
 
 तत्र को दोषः ?
 
-What will be the harm there?
+What will be the harm there ?
 
 विगृहीतस्य श्रवणं प्रसज्येत
 
 There will be the possibility for the absence of sandhi.
 
-न ब्रूमो वयं यत्र क्रियमाणे दोषः तत्र कर्तव्यम् इति
+न ब्रूमो वयं यत् क्रियमाणे दोषः तत्र कर्तव्यम् इति
 
 We do not say that we shall take recourse to it where we meet with difficulty.
 
@@ -232,45 +192,37 @@ We do not say that we shall take recourse to it where we meet with difficulty.
 
 We should take recourse to it where we meet with no difficulty by it.
 
-क्व च क्रियमाणे न दोषः ?
+क च क्रियमाणे न दोषः ?
 
 Where do we not meet with difficulty by taking recourse to it?
 
-संज्ञाविधौ, वृद्धिरादैच् दीर्घः, अदेङ् गुणो दीर्घः इति
+संज्ञाविधौ, बुद्धिरादेच् दीर्घः, अदेङ् गुणो दीर्घः इति In samjñāvidhi like बुद्धिरादैच् दीर्घः, अदेङ् गुणो दीर्घः तत्तर्हि दीर्घग्रहणं कर्तव्यम्
 
-In sañjñāvidhi like वृद्धिरादैच् दीर्घः, अदेङ् गुणो दीर्घः
-
-तत्तर्हि दीर्घग्रहणं कर्तव्यम्
-
-Then the word at should be read,
+Then the word दीर्घ should be read.
 
 न कर्तव्यम्
 
 No, it need not.
 
-भवन्ति
+कस्मादेव आन्तर्यतः त्रिमात्रचतुर्मात्राणां स्थानिनां त्रिमात्रचतुर्मात्रा आदेशा न भवन्ति ?
 
-कस्मादेव आन्तर्यतः त्रिमात्रचतुर्मात्राणां स्थानिनां त्रिमात्रचतुर्मात्रा आदेशा न
-
-How will not the adesas of three or four matras replace the sthanin with three or four matras by adopting the principle of similarity ?
+How will not the ādēśas of three or four mātrās replace the sthānin with three or four mātrās by adopting the principle of similarity ?
 
 तपरे गुणवृद्धी
 
-The guna and vṛddhi letters are associated with a
+The guņa and vrddhi letters are associated with त्
 
 ननु च तः परः यस्मात्सोऽयं तपरः ?
 
-Is not are a bahuvrihi compound?
+Is not तपर a bahuvrihi compound ?
 
 नेत्याह, तादपि परस्तपर इति
 
-No, says he. It is also a tatpurusa compound.
+No, says he. It is also a tatpuruṣa compound.
 
-यदि तादपि परस्तपरः, ऋदोरप् इतीहैव स्यात् यवः, स्तवः ; लवः, पवः
+यदि तादपि परस्तपरः, ऋदोरप् इतीहैव स्यात् यवः, स्तवः; लवः, पवः इत्यत्र न स्यात्
 
-इत्यत्र न स्यात्
-
-If it is taken as a talpuruṣa compound, the sutra aq will operate only with respect to यवः and स्तवः and not with respect to लवः and पवः
+If it is taken as a tatpurușa compound, the sutra will operate only with respect to and : and not with respect to लव: and पव:
 
 नैष तकारः
 
@@ -278,17 +230,19 @@ This is not takāra.
 
 कस्तर्हि ?
 
-What then ?
+What then?
 
-दकारः Dakāra.
+दकार: Dakāra.
 
 किं दकारे प्रयोजनम् ?
 
 What is the use of reading दकार ?
 
-अथ किं तकारे ? यद्यसन्देहार्थस्तकारः दकारोऽपि, अथ मुखसुखार्थस्तकारः -दकारोऽपि इति
+अथ किं तकारे ? यद्यसन्देहार्थस्तकारः दकारोऽपि, अथ मुखमुखार्थस्तकारः दकारोऽपि इति
 
-What is the use of reading takara? If it is to avoid doubt, dakara also serves the same purpose; if it is for euphony, dakara also is for the same.
+What is the use of reading takāra? If it is to avoid doubt, dakāra also serves the same purpose; if it is for euphony, dakāra also is for the same.
+
+**III.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -505,133 +459,121 @@ If the letter t is for ease of pronunciation, the letter d is also [for that pur
 
 <details><summary>Subrahmanya Sastri</summary>
 
-इदं विचार्यते – य एतेषु वर्णेषु वर्णैकदेशा वर्णान्तरसमानाकृतय एतेषामवयवग्रहणेन ग्रहणं स्याद्वा न वा इति
+इदं विचार्यते – य एतेषु वर्णेषु वर्णैकदेशा वर्णान्तरसमानाकृतय एतेषामवयवग्रहणेन ग्रहणं स्याद्वा न वा - इति
 
-This is discussed whether in these letters (आ, ई, ऊ, ऋ, ल, ए, ऐ, and a) their parts which resemble other letters operate like the latter (in sandhi etc.) or not.
+This is discussed whether in these letters (आ, ई, ऊ, ऋ, ऌ, ए, ऐ, औ and औ) their parts which resemble other letters operate like the latter (in sandhi etc.) or not.
 
 कुतः पुनरियं विचारणा ?
 
-Wherefrom does this discussion arise?
+Wherefrom does this discussion arise ?
 
-इह हि समुदाया अप्युपदिश्यन्ते अवयवा अपि । अभ्यन्तरश्च समुदायेऽवयवः, तद्यथा-वृक्षः प्रचलन् सहावयवैः प्रचलति ; तत्र समुदायस्थावयवस्य अवयवग्रहणेन ग्रहणं स्याद्वा न वेति जायते विचारणा ।
+इह हि समुदाया अप्युपदिश्यन्ते अवयवा अपि । अभ्यन्तरश्च समुदायेऽवयवः, तद्यथा-वृक्षः प्रचलन् सहावयवैः प्रचलति; तत्र समुदायस्थावयवस्य अवयवग्रहणेन ग्रहणं स्याद्वा न वेति जायते विचारणा |
 
-Here (in the MāhiSvara sutras) are read both wholes (like ऐ, औ, ॠ, etc.) and parts (like अ, इ, र्, etc) Part is evidently within the whole. viz. A tree, when it moves, moves with its parts. Now the need for the discussion whether the parts of the whole operate or not like those which they resemble, arises.
+Here (in the Mahesvara sutras) are read both wholes (like ऐ, औ, ऋ, etc.) and parts (like अ, इ, र, etc). Part is evidently within the whole. viz. A tree, when it moves, moves with its parts. Now the need for the discussion whether the parts of the whole operate or not like those which they resemble, arises.
 
-कश्चात्र विशेषः ?
+कश्चात्र विशेष: ?
 
 What is the difference here?
 
-वर्णैकदेशा वर्णग्रहणेन चेत् सन्ध्यक्षरे समानाक्षराश्रयो विधिः प्राप्नोति, स प्रतिपेध्यः-अग्ने+इन्द्र, बायो+उदकम् अकः सवर्णे दीर्घ इति दीर्घत्वं प्राप्नोति
+वर्णैकदेशा वर्णग्रहणेन चेत् सन्ध्यक्षरे समानाक्षराश्रयो विधिः प्राप्नोति, स प्रतिपेध्य:-अग्रे+इन्द्र, वायो+उदकम् अकः सवर्णे दीर्घ इति दीर्घत्वं प्रामोति
 
-If the parts of letters operate like those which they resemble, the rules relating to a, a, i, 7, u, u, will operate with diphthongs. For example in the sandhi of अने+इन्द्र and वायो+उदकम्, the sutra अकः सवर्णे दीर्घः will operate,
+If the parts of letters operate like those which they resemble, the rules relating to a, a, i, t, u, û, will operate with diphthongs. For example in the sandhi of अग्रे+इन्द्र and वायो+उदकम्, the sūtra अकः सवर्णे दीर्घ: will operate.
 
-दीर्घे ह्रस्वविधिप्रतिषेधः
+दीर्घे हस्वविधिप्रतिषेधः
 
 Prohibition of rules relating to short letters with long ones.
 
-दीर्घे ह्रस्वाश्रयो विधिः प्राप्नोति, स प्रतिषेध्यःआलूय, प्रलय, ह्रस्वस्य पिति
+दीर्घे हस्वाश्रयो विधिः प्राप्नोति, स प्रतिषेध्यः - आलय, प्रलय, हस्वस्य पिति कृति तुक् भवतीति तुक् प्राप्नोति
 
-भवतीति तुक् प्राप्नोति
+Rules relating to short letters will have chance to operate with reference to the corresponding long ones and it is to be prohibited. For example in the words आलूय and प्रलूय the sutra हस्वस्य पिति कृति तुक् will chance to operate and तुक् will appear there.
 
-कृति तुक्
-
-Rules relating to short letters will have chance to operate with reference to the corresponding long ones and it is to be prohibited. For example in the words and the sutra हस्वस्य पिति कृति तुक् will chance to operate and
-
-तुक् will appear there.
-
-नैष दोषः, आचार्यप्रवृत्तिर्ज्ञापयति न दीर्घे ह्रस्वाश्रयो विधिर्भवतीति यदयं दीर्घाच्छे तुकं शास्ति
+नैप दोषः, आचार्यप्रवृत्तिर्ज्ञापयति न दीर्घे हस्वाश्रयो विधिर्भवतीति, यदयं दीर्घाच्छे तुकं शास्ति
 
 It is no harm, for the acarya's procedure suggests that the long letters are not to be affected by the rules relating to short ones since he reads the sutra दीर्घात् which enjoins तुक् after a long letter.
 
-नैतदस्ति ज्ञापकम् अस्ति ह्यन्यदेतस्य वचने प्रयोजनम्
+नैतदस्ति ज्ञापकम्, अस्ति अन्यदेतस्य वचने प्रयोजनम्
 
-This is not a jnapaka, for there is another use of this sutra.
-
-किम् ? What ?
+This is not a jñāpaka, for there is another use of this sutra. किम् ? What ?
 
 पदान्ताद्वा इति विभाषां वक्ष्यामि इति
 
-To introduce the reader to his sūtra पदान्ताद्वा where he enjoins the optional use of तुक्.
+To introduce the reader to his sutra पदान्ताद्वा where he enjoins the optional use of तुक्.
 
 यत्तर्हि योगविभागं करोति, इतरथा हि दीर्घात्पदान्ताद्वा इत्येव ब्रूयात्
 
-Since he has read them as two sutras, (we have to take the former to be a jñāpaka); for, otherwise he would have read दीर्घात्पदान्ताद्वा as one sūtra.
+Since he has read them as two sūtras, (we have to take the former to be a jñāpaka); for, otherwise he would have read
 
-इह तर्हि खट्वाभिः, मालाभिः, अतो भिस ऐस इत्यैस्भावः प्राप्नोति
+दीर्घात्पदान्ताद्वा as one sutra.
 
-If so, in the words खवाभिः and मालाभिः, the case-suffix āis will come on the operation of the sītra अतो भिस पेस् .
+इह तर्हि खट्वाभिः, मालाभिः, अतो भिस ऐस् इत्यैस्मावः प्रामोति
+
+If so, in the words खट्वाभिः and मालाभिः, the case-suffix ais will come on the operation of the sutra अतो भिस ऐस्.
 
 तपरकरणसामर्थ्यान्न भविष्यति
 
 It does not come on account of तपरकरण.
 
-तर्हि याता वाता. अतो लोप आर्धधातुके इत्यकारलोपः प्राप्नोति
+तर्हि याता वाता, अतो लोप आर्धधातुके इत्यकारलोपः प्रामोति
 
 If so, in the words याता and वाता, the elision of अकार will take place on the operation of the sutra अतो लोप आर्धधातुके.
 
 ननु चात्रापि तपरकरणसामर्थ्यादेव न भविष्यति
 
-Oh! even here it does not come on account of aor itself.
+Oh! even here it does not come on account of तपरकरण itself.
 
 अस्ति ह्यन्यत्तपरकरणे प्रयोजनम्
 
-No. for there is another benefit accruing from तपरकरण..
-
-किम् ? What ?
+No, for there is another benefit accruing from तपरकरण.. किम् ? What ?
 
 सर्वस्य लोपो मा भूदिति
 
 So that the elision of the whole may not take place.
 
-अथ क्रियमाणेऽपि तपरे परस्य लोपे कृते पूर्वस्य कस्मान्न भवति ?
+अथ क्रियमाणेऽपि तपरे परस्य लोपे कृते पूर्वस्य कल्मान्न भवति ?
 
-Even if there is तपस्करण, why is not the preceding letter dropped after the elision of the succeeding letter?
+Even if there is तपरकरण, why is not the preceding letter dropped after the elision of the succeeding letter?
 
-परलोपस्य स्थानिवद्भावादसिद्धत्वाच
+परलोपस्य स्थानिवद्भावादसिद्धत्वाच्च
 
 On account of the स्थानिवद्भाव of the elision of the succeeding element and its being असिद्ध.
 
-एवं तहिं आचार्यप्रवृत्तिर्ज्ञापयति न आकारस्थस्याकारस्य लोपो भवतीति यदयम् आतोऽनुपसर्गे कः इति ककारमनुबन्धं करोति
+एवं तर्हि आचार्यप्रवृत्तिर्ज्ञापयति न आकारस्थस्याकारस्य लोपो भवतीति, यदयम् आतोऽनुपसर्गे कः इति ककारमनुबन्धं करोति
 
-If so, acarya's procedure suggests that a in a is not elided since he reads the anubandha क् in the sītra आतोऽनुपसर्गे कः
+If so, acarya's procedure suggests that a in a is not elided since he reads the anubandha क्रू in the sutra आतोऽनुपसर्गे कः..
 
-कथं कृत्वा ज्ञापकम्
+कथं कृत्वा ज्ञापकम् ?
 
 In what manner should it be understood so that it may be taken as a jñāpaka ?
 
-कित्करणे एतत्प्रयोजनम् कितीत्याकारलोपो यथा स्यात् इति । यद्याकारस्थस्याकारस्य लोपः स्यात् कित्करणमनर्थकं स्यात् परस्य अकारस्य लोपे कृते द्वयोरकारयोः पररूपे हि सिद्धं रूपं स्याद् गोदः कम्बलदः इति । पश्यति त्वाचार्यो नाकारस्थस्याकारस्य लोपः स्यादिति; अतः ककारमनुबन्धं करोति
+कित्करणे एतत्प्रयोजनम् कितीत्याकारलोपो यथा स्यात् इति । यद्याकारस्थस्याकारस्य लोप: स्यात् कित्करणमनर्थकं स्यात् – परस्य अकारस्य लोपे कृते द्वयोरकारयोः पररूपे हि सिद्धं रूपं स्याद् गोदः कम्बलदः इति — । पश्यति त्वाचार्यो नाकारस्थस्याकारस्य लोपः स्यादिति; अतः ककारमनुबन्धं करोति
 
-This is the benefit of fer that the elision of a may take place on account of the mention of fafa. If the a in a can be elided, for will be of no use when the succeeding a is elided, and when there is q with respect to the two a's the forms गोद्रः and कम्बलदः are formed. The ācārya sees that a in a is not elided and hence uses the anubandha .
+This is the benefit of कित्करण that the elision of a may take place on account of the mention of किति. If the a in a can be elided, कित्करण will be of no use when the succeeding a is elided, and when there is पररूप with respect to the two a's the forms गोद: and कम्बलद: are formed. The acarya sees that a in a is not elided and hence uses the anubandha कृ.
 
 नैतदस्ति ज्ञापकम् । उत्तरार्थमेतत् स्यात् तुन्दशोकयोः परिमृजापनुदोः इति
 
-This is not a jnapaka. This is for the sake of the following sītra तुन्दशोकयोः परिमृजापनुदोः .
+This is not a jñāpaka. This is for the sake of the following sūtra तुन्दशोकयोः परिमृजापनुदोः .
 
-यत्तर्हि गापोष्टक् इत्यनन्यार्थे ककारमनुबन्धं करोति
+यत्तर्हि गापोष्टकृ इत्यनन्यार्थ ककारमनुबन्धं करोति
 
-If so, he reads the are with the anubandha in the sutra. गापोष्टक् which serves no other purpose.
+If so, he reads the अकार with the anubandha कृ in the sutra गापोष्टकृ which serves no other purpose.
 
-एकवर्णवच्च
+एकवर्णवच
 
 As one letter too.
 
-एकवर्णवच्च दीर्घो भवतीति वक्तव्यम्
+एकवर्णवच दीर्घो भवतीति वक्तव्यम्
 
 It should also be said that long letter is taken as one letter.
 
 किं प्रयोजनम् ? Why ?
 
-वाचा तरतीति द्व्यज्लक्षणष्ठन्मा भूदिति इह च वाचो निमित्तं तस्य निमित्तं संयोगोत्पातौ इत्यनुवर्तमाने गो व्यचः ...
+वाचा तरतीति यज्लक्षणष्ठन्मा भूदिति; इह च वाचो निमित्तं तस्य निमित्तं संयोगोत्पातौ इत्यनुवर्तमाने गो यचः . . . इति यज्लक्षणो यन्मा भूदिति
 
-इति व्यज्लक्षणो यन्मा भूदिति
+So that the suffix than which takes place after a dissyllable by the sūtra नौद्यचष्ठन् may not appear in the word वाचिक which means वाचा तरति and so that यत् which comes after a dissyllable by the sūtra गो यचः . . . in the sense of निमित्त of संयोग or उत्पात which is taken there from the sutra तस्य निमित्तं संयोगोत्पातौ may not come after the word वाच् when the meaning वाचो निमित्तम् has to be conveyed.
 
-So that the suffix than which takes place after a dissyllable by the siitra नौह्यचष्ठन् may not appear in the word वाचिक which means वाचा तरति and so that यत् which comes after & dissyllable by the sutra गो द्यचः .
+अत्रापि गोनौग्रहणं ज्ञापकं, दीर्घाद् द्वयज्लक्षणो विधिर्न भवति इति
 
-in the sense of निमित्त of संयोग or उत्पात which is taken there from the sutra तस्य निमित्तं संयोगोत्पातौ may not come after the word वाच् when the meaning वाचो निमित्तम् has to be conveyed.
-
-अत्रापि गोनौग्रहणं ज्ञापकं, दीर्घाद् द्र्यलक्षणो विधिर्न भवति इति
-
-Even here the mention of the two words and suggests that the sutras dealing with dissylables do not operate in a long vowel.
+Even here the mention of the two words गो and नौ suggests that the sutras dealing with dissylables do not operate in a long vowel.
 
 अयं तु सर्वेषामेव परिहारः
 
@@ -641,31 +583,31 @@ This will serve as an answer to meet all the points raised against.
 
 Their rules do not operate in the case of those which resemble them and form part of other letters but are not taken cognisance of as separate from the whole, as in dravyas.
 
-नाव्यपवृक्तस्यावयवस्य अवयवाश्रयो विधिर्भवति यथा द्रव्येषु । तद्यथा— द्रव्येषु सप्तदश सामिधेन्यो भवन्तीति न सप्तदशारनिमात्रं काष्ठमनादभ्याधीयते
+नाव्यपवृक्तस्यावयवस्य अवयवाश्रयो विधिर्भवति यथा द्रव्येषु । तद्यथा – द्रव्येषु सप्तदश सामिधेन्यो भवन्तीति न सप्तदशागलिमात्रं काष्ठममावभ्याधीयते
 
 The rules of those letters do not operate in the case of those which resemble them and form part of other letters, but are not taken cognisance of as such, as in dravyas. For instance in the case of dravyas, the purpose of the rule सप्तदश सामिधेन्यो भवन्ति is not satisfied when a wood seventeen cubits long is thrown on fire.
 
-विषम उपन्यासः, प्रत्यृचं चैव हि तत्कर्म चोद्यते, असम्भवश्चाग्नौ वेद्यां च
+विषम उपन्यासः, प्रत्यृचं चैव हि तत्कर्म चोद्यते, असम्भवश्चामौ वेद्यां च
 
 The argument is not sound. The karma is enjoined with reference to every rk and it is impossible either for the fire or for the altar to hold it.
 
-यथा तर्हि सप्तदश प्रादेशमात्रीराश्वत्थीः समिधो ऽम्यादधीत इति न सप्तदशप्रादेशमात्रं काष्ठमनावभ्याधीयते
+यथा तर्हि सप्तदश प्रादेशमात्रीराश्वत्थी: समिधोऽभ्यादधीत इति न सप्तदशप्रादेशमात्रं काष्ठममावभ्याधीयते
 
-If so, the purpose of the rule सप्तदश प्रादेशमात्रीराश्वत्थीः समिधोऽ भ्यादधीत is not satisfied when a wood seventeen spans long is thrown into the fire.
+If so, the purpose of the rule सप्तदश प्रादेशमात्रीराश्वत्थी: समिधोऽ भ्यादधीत is not satisfied when a wood seventeen spans long is thrown into the fire.
 
-अत्रापि प्रतिप्रणवं चैतत्कर्म चोद्यते, तुल्यश्चासंभवोऽमौ वेद्यां च
+अत्रापि प्रतिप्रणवं चैतत्कर्म चोद्यते, तुल्यश्वासंभवोऽमौ वेद्यां च
 
 Even here the karma is enjoined with reference to the recital of pranava each time and it is impossible for the fire or the altar to hold it.
 
-यथा तर्हि तैलं न विक्रेतव्यं, मांसं न विक्रेतव्यम् इति व्यपवृक्तं च न विक्रीयते अव्यपवृक्तं गावः सर्षपाश्च विक्रीयन्ते तथा लोमनखं स्पृष्ट्वा शौचं कर्तव्यमिति व्यपवृक्तं स्पृष्ट्वा नियोगतः कर्तव्यम्, अव्यपवृक्ते कामचारः
+यथा तर्हि तैलं न विक्रेतव्यं, मांसं न विक्रेतव्यम् इति व्यपवृक्तं च न विक्रीयते अव्यपवृक्तं गाव: सर्षपाश्च विक्रीयन्ते; तथा लोमनखं स्पृष्ट्वा शौचं कर्तव्यमिति व्यपवृक्तं स्पृष्ट्वा नियोगतः कर्तव्यम्, अव्यपवृत्तो कामचारः
 
-If so, as, when it is said that oil should not be sold and that meat should not be sold, they are not sold when they are separated from the whole, but the cows and mustard wherein they are not separated are sold, and as, when it is said that one should purify himself on touching hair and nail, it is obligatory to do it on touching them when they are separated from the body and it does not matter whether one touches them or not when they are not separated from the body, (so is here also).
+If so, as, when it is said that oil should not be sold and that meat should not be sold, they are not sold when they are separated from the whole, but the cows und mustard wherein they are not separated are sold, and as, when it is said that one should purify himself on touching hair and nail, it is obligatory to do it on touching them when they are separated from the body and it does not matter whether one touches them or not when they are not separated from the body, (so is here also).
 
-यत्र तर्हि व्यपवर्गेऽस्ति ?
+यत्र तर्हि व्यपवर्गोऽस्ति ?
 
-What will be the case where there is व्यपवर्ग १
+What will be the case where there is व्यपवर्ग ?
 
-कच व्यपवर्गोऽस्ति ?
+क च व्यपवर्गोऽस्ति ?
 
 Where is व्यपवर्ग ?
 
@@ -675,97 +617,89 @@ In diphthongs.
 
 सन्ध्यक्षरेषु विवृतत्त्वात्
 
-(Not) in dipthongs, on account of openness.
+(Not) in diphthongs, on account of openness.
 
-यदत्र अवर्णं विवृततरं तदन्यस्मात् अवर्णात्, ये अपि इवर्णोवर्णे विवृततरे ते अन्याभ्यामिवर्णोवर्णाभ्याम्
+यदत्र अवर्ण विवृततरं तदन्यस्मात् अवर्णात्, ये अपि इवर्णोवर्णे विवृततरे ते अन्याभ्यामिवर्णोवर्णाभ्याम्
 
-No, there is no व्यपवर्ग in diphthongs on account of विवृतत्व. The a here is more open than a elsewhere and the i and u here are more open than i and u elsewhere.
+No, there is no व्यपचर्ग in diphthongs on account of विवृतत्व. The a here is more open than a elsewhere and the i and u here are more open than i and u elsewhere.
 
 अथवा पुनर्न गृह्यन्ते
 
 Or वर्णैकदेशs are not considered to be those which they resemble.
 
-अग्रहणं चेत् नुविधिलादेशविनामेषु ऋकारग्रहणम्
+अग्रहणं चेत् नुइविधिलादेशविनामेषु ऋकारग्रहणम्
 
-If it is not taken so, the reading of the letter r after the siitras enjoining नुट्, लादेश and णत्व.
+If it is not taken so, the reading of the letter after the sūtras enjoining नुद, लादेश and णत्व.
 
 अग्रहणं चेत् नुइविधिलादेशविनामेषु ऋकारस्य ग्रहणं कर्तव्यम् । तस्मान्नुड् द्विहलः ऋकारे चेति वक्तव्यम्, इहापि यथा स्यात् आनृधतुः आनृधुः इति । यस्य पुनर्गृह्यन्ते द्विहल इत्येव तस्य सिद्धम्
 
-If वर्णैकदेशs are not considered to be those which they resemble, the letter ? should be read after the sitras enjoining नुद, लादेश and णत्व. After the sutra तस्मान्नुइ द्विहलः, ऋकारे च should be read, so that the forms आनृधतुः and आनृधुः may be got. By him who holds the वर्णैकदेशग्रहणपक्ष, it is achieved by the word fage: itself.
+If वर्णैकदेशs are not considered to be those which they resemble, the letter should be read after the sutras enjoining नुद,
 
-यस्यापि न गृह्यन्ते, तस्याप्येष न दोषः । द्विहल्ग्रहणं न करिष्यते, तस्मान्नुड् भवतीत्येव
+लादेश and णत्व. After the sūtra तस्मान्नुड् द्विहलः, ऋकारे च should be read, so that the forms आनृधतु: and आनृधुः may be got. By him who holds the वर्णैकदेशग्रहणपक्ष, it is achieved by the word द्विहल: itself.
 
-It is no harm even to him who holds the अग्रहणपक्ष. The word द्विहल : is not read and the siūtra becomes तस्मान्नुद.
+यस्यापि न गृह्यन्ते, तस्याप्येष न दोषः । द्विहलग्रहणं न करिष्यते, तस्मान्नुड् भवतीत्येव
+
+It is no harm even to him who holds the अग्रहणपक्ष. The word द्विहल: is not read and the sutra becomes तस्मान्नुद.
 
 यदि न क्रियते आटतुः आटुः इत्यत्रापि प्राप्नोति
 
-If it is not read, नुद् will appear in
+If it is not read, नुद् will appear in आटतु: and आटुः
 
-आटतुः and
+अन्नोतिग्रहणं नियमार्थं भविष्यति, अन्नोतेरेव अवर्णोपधस्य नान्यस्य अवर्णोपधस्येति
 
-आदुः
+The mention of अश्नोति (in the sutra अश्नोतेश्च 7-4-72) is to restrict its application that नुद् occurs only to अश् which has अ as its penultimate and not to similar roots which have अ as their penultimate.
 
-अश्नोतिग्रहणं नियमार्थं भविष्यति, अश्नोतेरेव अवर्णोपधस्य नान्यस्य अवर्णो-
+लादेशे च ऋकारग्रहणं कर्तव्यम् – कृपो रो लः, ऋकारस्य च इति वक्तव्यम्इहापि यथा स्यात् क्लृप्तः क्लृप्तवान् इति । यस्य पुनर्गृह्यन्ते र इत्येव तस्य सिद्धम्
 
-पवस्येति
-
-The mention of अश्नोति (in the sūtra अश्नोतेश्च 7-4-72) is to restrict its application that नुट् occurs only to अश् which has अ as its penultimate and not to similar roots which have their penultimate.
-
-as
-
-लादेशे च ऋकारग्रहणं कर्तव्यम् कृपो रो लः, ऋकारस्य च इति वक्तव्यम्इहापि यथा स्यात् क्लृप्तः क्लृप्तवान् इति । यस्य पुनर्गृह्यन्ते र इत्येव तस्य सिद्धम्
-
-R should be read after sītras dealing with लादेश thus - कृपो रो लः, ऋकारस्य च so that लादेश may take place here also-in क्लुप्तः and कलुप्तवान् . By him who holds the ग्रहणपक्ष, it is achieved by the word रः itself.
+R should be read after sutras dealing with लादेश thus— कृपो रो लः, ऋकारस्य च so that लादेश may take place here also-in क्लृप्तः and क्लृप्तवान्. By him who holds the ग्रहणपक्ष, it is achieved by the word र: itself.
 
 यस्यापि न गृह्यन्ते तस्याप्येष न दोषः । ऋकारोऽप्यत्र निर्दिश्यते
 
-It is no harm even to him who holds अग्रहणपक्ष. The word ऋकार also is read here..
+It is no harm even to him who holds अग्रहणपक्ष. The word ऋकार also is read here.
 
 कथम्? How?
 
 अविभक्तिको निर्देशः, कृप उः रः लः कृपो रो ल इति
 
-Mention without case suffix thus कृप उः रः लः
+Mention without case-suffix thus — कृप उः रः लः
 
-अथवा उभयतः स्फोटमात्रं निर्दिश्यते-रश्रुतेर्लश्रुतिर्भवति इति
+अथवा उभयतः स्फोटमालं निर्दिश्यते रश्रुतेर्लश्रुतिर्भवति इति.
 
-Or the genus is denoted in both-r becomes ! *
+Or the genus is denoted in both-r becomes I *
 
-विनामे ऋकारग्रहणं कर्तव्यम् रपाभ्यां नो णः समानपदे ऋकाराच इति वक्तव्यम्-इहापि यथा स्यात् मातॄणां पितॄणाम् इति । यस्य पुनर्गृह्यन्ते रषाभ्याम् इत्येव तस्य सिद्धम्
+विनामे ऋकारग्रहणं कर्तव्यम् – रपाभ्यां नो णः समानपदे ऋकाराच इति वक्तव्यम् - इहापि यथा स्यात् मातॄणां पितॄणाम् इति । यस्य पुनर्गृह्यन्ते रपाभ्याम् इत्येव तस्य सिद्धम्
 
-* in of becomes found in so that FH is formed from कृप् and र् becomes ॡ 80 that कल्पित is formed from कृप्.
+* र् in ऋ of कृप् becomes ल् found in लृ so that क्लृप्त is formed from कृप् and र् becomes लृ so that कल्पित is formed from कृप्.
 
-ऋ should be read after the sutra dealing with णत्व thus—रपाभ्यां नो णः समानपदे, ऋकाराच्च so that णत्व may occur even here—in मातृणाम्, पितॄणाम्. To him who holds the
+ऋ should be read after the sutra dealing with णत्व thus-रपाभ्यां नोणः समानपदे, ऋकाराच so that णत्व may occur even here-in मातॄणाम्, पितॄणाम्. To him who holds the ग्रहणपक्ष, the object is achieved by the word रपाभ्याम्.
 
-To him who holds the ग्रहणपक्ष, the object is achieved by the word रपाभ्याम् .
+न सिध्यति, यत्तद्देफात्परं भक्तेः, तेन व्यवहितत्वान्न प्राप्नोति
 
-न सिध्यति, यत्तद्रेफात्परं भक्तेः तेन व्यवहितत्वान्न प्राप्नोति
-
-No, it is not achieved since न् (in separated from the former part of
+No, it is not achieved since न् (in मातॄणां and पितॄणाम्) is separated from र् the former part of ऋ by its latter part.
 
 मा भूदेवम्, अद्व्यवाय इत्येव सिद्धम्
 
-मातॄणां and पितॄणाम्) is by its latter part.
+Let it not be so; it is achieved by the sutra अट्कुप्वाङ्नुम्
 
-Let it not be so ; it is achieved by the sītra अकुप्वाङ्नुम् व्यवायेऽपि.
+व्यवायेऽपि.
 
-a ferfa No, it is not.
+न सिध्यति No, it is not.
 
-वर्णैकदेशाः के वर्णग्रहणेन गृह्यन्ते !
+वर्णैकदेशाः के वर्णग्रहणेन गृह्यन्ते ?
 
 Which वर्णैकदेशs are taken like वर्णs ?
 
 ये व्यपवृक्ता अपि वर्णा भवन्ति
 
-Those which exist as quis even outside them.
+Those which exist as वर्णs even outside them.
 
-यच्चापि रेफात्परं भक्तेः, न तत्कचिदपि व्यपवृक्तं दृश्यते
+यच्चापि श्लेफात्परं भक्तेः, न तत्क्वचिदपि व्यपवृक्तं दृश्यते
 
-That element which is after in is not found anywhere as a separate letter.
+That element which is after र् in ऋ is not found anywhere as a separate letter.
 
-एवं तर्हि योगविभागः करिष्यतेरषाभ्यां नो णः समानपदे ततो व्यवाये व्यवाये च रपाभ्यां नो णो भवतीति, ततः अकुप्वाङ्नुम्भिः इति
+एवं तर्हि योगविभागः करिष्यते - रपाभ्यां नो णः समानपदे ततो व्यवाये व्यवाये च रपाभ्यां नो णो भवतीति, ततः अट्कुप्वाङ्नुम्भिः इति
 
-If so the sūtra is split thus—रपाभ्यां नो णः समानपदे and then व्यवाये (even when separated by others n becomes after र and प् in a single word ) — and then अकुप्वाङ्नुम्भिः.
+If so the sutra is split thus-रपाभ्यां नो णः समानपदे and then व्यवाये (even when separated by others n becomes n after र् and ष् in a single word)-and then अट्कुप्वाङ्नुम्भिः.
 
 इदमिदानीं किमर्थम् ?
 
@@ -773,81 +707,83 @@ What is this for now ?
 
 नियमार्थम् । एतैरेवाक्षरसमाम्नायिकैर्व्यवाये नान्यैरिति
 
-For the sake of niyama, so that (it may take place) only when they are separated by only these letters of वर्णसमाम्नाय and none else.
+For the sake of niyama, so that (it may take place) only when they are separated by only these letters of वर्णसमाम्नाय and none else,
 
-यस्यापि न गृह्यन्ते तस्याप्येष न दोषः । आचार्यप्रवृत्तिर्ज्ञापयति भवति ऋकारानो णत्वमिति, यदयं क्षुम्नादिषु नृनमनशब्दं पठति
+यस्यापि न गृह्यन्ते तस्याप्येष न दोषः । आचार्यप्रवृत्तिर्ज्ञापयति भवति ऋकारान्नो णत्वमिति, यदयं क्षुभादिषु नूनमनशब्दं पठति
 
-It is no harm even to him who holds the अग्रहणपक्ष. The use of acārya suggests that n becomes n after since he reads the word नृनमन in अनादिगण
+It is no harm even to him who holds the अग्रहणपक्ष. The use of ācārya suggests that n becomes n after since he reads the word नूनमन in श्रुभादिगण.
 
 नैतदस्ति ज्ञापकम्, वृद्ध्यर्थमेतत्स्यात् नार्नमनिः-
 
-No, this is not a jñapaka. It is there for the sake of orddhi in नार्नमनिः
+No, this is not a jñāpaka. It is there for the sake of vrddhi in
 
-यत्तर्हि तृप्नोतिशब्दं पठति
+नार्नमनिः यत्तर्हि तृप्तोतिशब्दं पठति
 
-If so, he reads तृमोति *.
+If so, he reads तृप्तोति *.
 
-यच्चापि नृनमनशब्दं पठति
+यच्चापि नूनमनशब्दं पठति
 
 Or as he reads नूनमन.
 
-ननु चोक्तं वृद्ध्यर्थमेतत्स्यात् ।
+ननु चोक्तं वृद्ध्यर्थमेतत्स्यात् ?
 
-Has it not been said that it is for the sake of vrddhi?
+Has it not been said that it is for the sake of vrddhi ?
 
-बहिरङ्गा वृद्धिः, अन्तरङ्गं णत्वम्, असिद्धं बहिरङ्गम् अन्तरने
+बहिरङ्गा वृद्धिः, अन्तरङ्गं णत्वम्, असिद्धं बहिरङ्गम् अन्तरङ्गे
 
-'तृप्नोति is found only in पाठान्तर.
+* तृप्तोति is found only in पाठान्तर.
 
-Vrddhi is बहिरङ्ग and yatva is अन्तरङ्ग and बहिरङ्ग is asiddha when अन्तरङ्गकार्य is to be done.
+Vrddhi is and natva is and is asiddha when अन्तरङ्गकार्य is to be done.
 
-अथवा उपरिष्टाद्योगविभागः करिष्यते— ऋतः नो णो भवति, ततः छन्दस्यवग्रहात् ऋत इत्येव
+अथवा उपरिष्टाद्योगविभागः करिष्यते – ऋतः – नो णो भवति, ततः - छन्दस्यवग्रहात् — ऋत इत्येव
 
-Or the siitra छन्दस्यृदंवग्रहात् which comes later on is split into ऋतः and छन्दस्यवग्रहात् ; the former is taken to mean ऋतो नो णो भवति and the word ऋतः is taken to follow in the succeeding stitra also.
+Or the sutra which comes later on is split into ऋत: and छन्दस्यवग्रहात्; the former is taken to mean ऋतो नो णो भवति and the word : is taken to follow in the succeeding sūtra also.
 
-फ्लुतावैच इदुती
+प्लुतावैच इदुतौ
 
-The siitra प्लुतावैच इदुतौ (is necessary).
+The sutra प्लुतावैच इदुतौ (is necessary).
 
-एतच्च वक्तव्यम् । यस्य पुनर्गृह्यन्ते गुरोष्टेः इत्येव प्लुत्या तस्य सिद्धम्
+एतच्च वक्तव्यम् । यस्य पुनर्गृह्यन्ते गुरोष्ठे: इत्येव प्लुत्या तस्य सिद्धम्
 
-The sutra gardag has also to be read. For him who holds ग्रहणपक्ष, its purpose is served by गुरोष्टेः.
+The sutra has also to be read. For him who holds प्रहणपक्ष, its purpose is served by गुरोष्टेः.
 
 यस्यापि न गृह्यन्ते तस्याप्येष न दोषः, क्रियते न्यास एव *
 
-It is no harm even to him who holds अग्रहणपक्ष since the stūtra itself is read (by the Sūtrakāra).
+It is no harm even to him who holds अग्रहणपक्ष since the sutra itself is read (by the Sūtrakāra).
 
 तुल्यरूपे संयोगे द्विव्यञ्जनविधिः
 
 Rules relating to two consonants in the case of one consonant followed by the same.
 
-तुल्यरूपे संयोगे द्विव्यञ्जनाश्रयो विधिर्न सिध्यति — कुक्कुटः, पिप्पली, पित्तम् इति । यस्य पुनर्गृह्यन्ते तस्य द्वौ ककारो, द्वौ पकारौ, द्वौ तकारौ
+तुल्यरूपे संयोगे द्विव्यञ्जनाश्रयो विधिर्न सिध्यति – कुक्कुटः, पिप्पली, पित्तम् इति । यस्य पुनर्गृह्यन्ते तस्य द्वौ ककारो, द्वौ पकारौ, द्वौ तकारौ
 
-Rules relating to two consonants in the case of one consonant followed by the same will not take place, as in कुक्कुट,
+Rules relating to two consonants in the case of one consonant followed by the same will not take place, as in कुक्कुटः,
 
-* क्रियते एतन्न्यास एवं is another reading.
+* क्रियते एतन्न्यास एव is another reading.
 
-पिप्पली and पित्तम्. For him who holds the ग्रहणपक्ष there are two ककारs, two पकारs and two तकारs.
+पिप्पली and पित्तम् For him who holds the ग्रहणपक्ष there are two ककारs, two पकारs and two तकारs.
 
 यस्यापि न गृह्यन्ते तस्यापि द्वौ ककारौ द्वौ पकारौ द्वौ तकारौ
 
-Even for him who holds अग्रहणपक्ष, there are two ककारs, two
+Even for him who holds अग्रहणपक्ष, there are two ककारs, two पकारs and two तकारs.
 
-पकारs and two तकारs.
+कथम्? How?
 
-कथम् ! How ?
+मालाकालोऽत्र गम्यते, न च मात्रिकं व्यञ्जनमस्ति । अनुपदिष्टं सत्कथं शक्यं विज्ञातुम्, असच्च कथं शक्यं प्रतिपत्तुम् ?
 
-मात्राकालोऽत्र गम्यते, न च मात्रिकं व्यञ्जनमस्ति । अनुपदिष्टं सत्कथं शक्यं विज्ञातुम्, असच्च कथं शक्यं प्रतिपत्तुम् ?
+The time taken by matrās is here taken into account. There is no consonant which has one mātrā. How is it possible for one to take cognisance of a thing which has not been read and to know a thing which does not exist ?
 
-The time taken by mātrās is here taken into account. There is no consonant which has one mātrā. How is it possible for one to take cognisance of a thing which has not been read and to know a thing which does not exist?
+यद्यपि तावदत्रैतच्छक्यते वक्तुं यत्रेतन्नास्ति अण् सवर्णान् गृह्णाति इति, इह तु कथं सर्यूयन्ता, सर्वूवत्सरः, यल्लोकम्, तल्लोकम्, इति यत्रेतत् अस्त्यण् सवर्णान् गृह्णाति इति ?
 
-यद्यपि तावदत्रैतच्छक्यते वक्तुं यत्रैतन्नास्ति अण् सवर्णान् गृह्णाति इति, इह तु कथं सय्यन्ता, सव्वत्सरः, यइँलोकम्, तइँलोकम् इति यत्रैतत् अस्त्यण् सवर्णान् गृह्णाति इति ?
+Even though it is possible to say so where the principle अण् सवर्णान् गृह्णाति does not operate, how can it be here in
 
-Even though it is possible to say so where the principle ar सवर्णान् गृह्णाति does not operate, how can it be here in सय्यन्ता, सव्वत्सरः, यलोकम्, तल्लोकम् where the same principle operates?
+सर्यूयन्ता, सर्वूवत्सरः, यल्लोकम्, तल्लोकम् where the same principle operates ?
 
-अत्रापि मात्राकालो गृह्यते, न च मात्रिकं व्यञ्जनमस्ति । अनुपदिष्टं सत्कथं शक्यं विज्ञातुम्, असच्च कथं शक्यं प्रतिपत्तुम् ?
+अत्रापि मालाकालो गृह्यते, न च मात्रिकं व्यञ्जनमस्ति । अनुपदिष्टं सत्कथं शक्यं विज्ञातुम्, असच्च कथं शक्यं प्रतिपत्तुम् ?
 
-Even here the time taken by matrās is taken into account. There is no consonant which has one mātrā. How is it possible for one to take cognisance of a thing which has not been read and to know a thing which does not exist?
+Even here the time taken by matrās is taken into account. There is no consonant which has one mātrā. How is it possible for one to take cognisance of a thing which has not been read and to know a thing which does not exist ?
+
+हयवरद्
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

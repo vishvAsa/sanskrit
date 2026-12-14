@@ -48,79 +48,67 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-except in अणुदित्सवर्णस्य चाप्रत्ययः are with the former and (all) as are with the latter.
+अमडणनम् - झभव् किमर्थमिमौ मुखनासिकावचनावुभावनुबध्येते, न अकार एवानुबध्यते ?
 
-ञमङणनम् - झभव्
+What for are these two nasals (म् and झ्) used as अनुबन्धः ?
 
-किमर्थमिमौ मुखनासिकावचनावुभावनुबध्येते, न ञकार एवानुबध्यते ?
+Will not अकार alone do ?
 
-What for are these two nasals (म् and ज्ञ्) used as अनुबन्धः ? Will not ञकार alone do ?
+कथं यानि मकारेण प्रत्याहारग्रहणानि हलो यमां यमि लोपः इति ?
 
-कथं यानि मकारेण प्रत्याहारग्रहणानि हलो यमां यमि लोपः इति !
+How will then be formed the pratyāhāras with म् at the end as in हलो यमां यमि लोपः ?
 
-How will then be formed the pratyahāras with at the end as in हलो यमां यमि लोपः ?
+सन्तु अकारेण हलो यजां यनि लोपः इति
 
-सन्तु ञकारेण हलो यत्रां यत्रि लोपः इति
-
-Let them be with ञकार thus―हलो यत्रां यञि लोपः.
+Let them be with अकार thus - हलो यजां यनि लोपः..
 
 नैवं शक्यम्, झकारभकारपरयोरपि झकारभकारयोर्लोपः प्रसज्येत
 
-This is not possible since the possibility will arise for the elision of and when they are followed by and .
+This is not possible since the possibility will arise for the elision of झ and भ् when they are followed by झ and भू.
 
-भू.
+न झकारभकारौ झकारभकारपरौ स्तः
 
-न झकारभकारौ. झकारभकारपरौ स्तः
-
-झू and भू are not followed by झ् and भू.
+झ् and भू are not followed by झ and भू.
 
 कथं पुमः खय्यम्परे इति !
 
-How will then the siitra पुमः खय्यम्परे be ?
+How will then the sutra पुमः खय्यम्परे be ?
 
-एतदप्यस्तु ञकारेण पुमः खय्यपरे इति ।
+एतदप्यस्तु अकारेण पुमः खय्यञ्परे इति ।
 
-Let this also be with the anubandha झू thus — पुमः खय्यपरे
+Let this also be with the anubandha झ thus – पुमः खय्यञ्परे
 
 नैवं शक्यम् । झकारभकारपरेऽपि हि खयि रुः प्रसज्येत
 
-This is not possible since the possibility of will arise even when खय् is followed by झू and भू.
+This is not possible since the possibility of रु will arise even when खय् is followed by झू and भू.
 
 न झकारभकारपरः खय् अस्ति
 
-There is no which is followed by and .
+There is no खय् which is followed by झू and भू.
 
-कथं ङमो हस्वादचिङमुन्नित्यम् इति ?
+कथं उमो हस्वादाचि डमुणित्यम् इति ?
 
-How will then the sutra ङमो ह्रस्वादचि ङमुनित्यम् boy?
+How will then the sutra डमो हस्वादाचि डमुणित्यम् be?
 
-एतदप्यस्तु अकारेण ङजो हस्वादचि ङजुण्नित्यम् इति
+एतदप्यस्तु अकारेण डमो हस्वादाचि डमुणित्यम् इति
 
-Let this be with the anubandha thus —ङञो हस्वादचि नित्यम्
+Let this be with the anubandha झ thus — डमो हस्वादाचि डमुणित्यम्
 
 नैवं शक्यम्; झकारभकारयोरपि हि पदान्तयोः झकारभकारावागमौ स्याताम्
 
-This is not possible since the final and will get and as s भू
-
-झ् भू augments.
+This is not possible since the final झू and भू will get झू and भू as augments.
 
 न झकारभकारौ पदान्तौ स्तः
 
-There are no final and .
+There are no final झू and भू.
 
-झ्
+एवमपि पञ्चागमाः त्रय आगमिनः वैषम्यात्सङ्ख्यातानुदेशो न प्राप्नोतिः
 
-भू.
+Even then, there are five आगमs and three आगमिनs and so there will be difficulty in the operation of यथासंख्यशास्त्र.
 
-एवमपि पञ्चागमाः त्रय आगमिनः वैषम्यात्सङ्ख्यातानुदेशो न प्रामोतिः
+सन्तु तावद्येषामागमानामागमिनः सन्ति; झकारभकारी पदान्तौ न स्त इति कृत्वा आगमावपि न भविष्यतः
 
-Even then, there are five आगमs and three आगमिन्s and so there will be difficulty in the operation of यथासंख्यशास्त्र.
-
-सन्तु तावद्येषामागमानामागमिनः सन्ति ; झकारभकारी पदान्तौ न स्त इति
-
-कृत्वा आगमावपि न भविष्यतः
-
-Let such be the आगमs which have आगमिन्s. Since झ and भू are not final, they do not get आगमs.
+Let such be the आगमs which have आगमिनs. Since झ and भू are not final, they do not get आगमs.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -235,27 +223,29 @@ Now what is meant here by अक्षरम् ?
 
 अक्षरं न क्षरं विद्यात्
 
-अक्षरं should be taken to mean न क्षरम्
+अक्षरं should be taken to mean न क्षरम्.
 
 न क्षीयते न क्षरतीति वा अक्षरम्
 
-It should be derived in either of the two ways-न क्षीयते and न क्षरति.
+It should be derived in either of the two ways - न क्षीयते and
 
-अश्नोतेर्वा सरोऽक्षरम्
+न क्षरति.
+
+अक्षोतेर्वा सरोऽक्षरम्
 
 Or it may be derived from the root अश with the suffix सर.
 
-अश्नोतेर्वा पुनरयमौणादिकः सरन् प्रत्ययः । अद्भुते इत्यक्षरम्
+अक्षोतेर्वा पुनरयमौणादिकः सरन् प्रत्ययः । अक्षुते इत्यक्षरम्
 
-The root अश is followed by the suffix सरन्. अक्षरम् is derived from the root अश्.
+The root अश is followed by the suffix सरन्. अक्षरम् is derived from the root अश् .
+
+* Since the 14 sutras are called अक्षरसमानाय: he gives the meaning of
 
 अक्षर.
 
-Since the 14 sutras are called अक्षरसमाम्नायः, he gives the meaning of
-
 वर्ण वाहुः पूर्वसूत्रे *
 
-In earlier works art was explained as letter.
+In earlier works अक्षर was explained as letter.
 
 अथवा पूर्वसूत्रे वर्णस्य अक्षरमिति संज्ञा क्रियते
 
@@ -324,33 +314,37 @@ Or, in an earlier sūtra, the technical term "akṣara" is assigned to a phoneme
 
 किमर्थमुपदिश्यते ?
 
-What for are those read?
+What for are those read ?
 
 अथ किमर्थमुपदेशः क्रियते ?
 
-Then what for is their mention made?
+Then what for is their mention made ?
 
-वर्णज्ञानं वाग्विषयो यत्र च ब्रह्म वर्तते । तदर्थमिष्टबुद्धधर्थं लघ्वर्थं चोपदिश्यते ।।
+वर्णज्ञानं वाग्विषयो यत्र च ब्रह्म वर्तते ।
 
-This suggests that there was a Vyakarana in the form of sutras before Aṣttadhyayi. There are many places where Mahabhaṣyakara makes mention of पूर्वसूत्र Cf. पूर्वसूत्रेषु च येऽनुबन्धाः न तैरिहेत्कार्याणि क्रियन्ते (VII, 1, 18) etc.
+तदर्थमिष्टबुद्धयर्थं लघ्वर्थं चोपदिश्यते ॥
 
-+ यदेवोक्तं वार्त्तिककारेण वृत्तिसमवायार्थ उपदेश इति, तदेव श्लोकवार्त्तिककारोऽप्याह (Pradipika.) From this it is clear that the two verses--
+This suggests that there was a Vyakarana in the form of sutras before Asttādhyayi. There are many places where Mahabhasyakara makes mention of पूर्वसूत्र C/. पूर्वसूत्रेषु च येऽनुबन्धाः न तैरिहेत्कार्याणि क्रियन्ते (VII, 1, 18) etc.
 
-अक्षरं न क्षरं विद्यादश्नोतेर्वा सरोऽक्षरम् । वर्ण वाहुः पूर्वसूत्रे किमर्थमुपदिश्यते ॥
++ यदेवोक्तं वार्तिककारेण वृत्तिसमवायार्थ उपदेश इति, तदेव लोकवार्तिककारोऽप्याह
+
+(Pradipika.) From this it is clear that the two verses-
+
+अक्षरं न क्षरं विद्यादक्षोतेर्वा सरोऽक्षरम् ।
+
+वर्ण वाहुः पूर्वसूत्रे किमर्थमुपदिश्यते ॥
 
 वर्णज्ञानं वाग्विषयो यंत्र च ब्रह्म वर्तते ।
 
-तदर्थमिष्टबुद्धयर्थं लप्वर्य चोपदिश्यते ॥
+तदर्थमिष्टबुद्धयर्थं लघ्वर्थं चोपदिश्यते ॥
 
-are the rārttikas of a लोकवार्त्तिककार other than Kātyāyana.
+are the varttikas of a लोकवार्तिककार other than Katyayana.
 
-सोऽयमक्षरसमाम्नायो वाक्समान्नायः पुष्पितः फलितः चन्द्रतारकवत्प्रतिमण्डितो वेदितव्यो ब्रह्मराशिः, सर्ववेदपुण्यफलावाप्तिश्चास्य ज्ञाने भवति, मातापितरौ चास्य स्वर्गे
+सोऽयमक्षरसमाम्नायो वाक्समाम्नायः पुष्पितः फलितः चन्द्रतारकवत्प्रतिमण्डितो वेदितव्यो ब्रह्मराशिः, सर्ववेदपुण्यफलावाप्तिश्चास्य ज्ञाने भवति, मातापितरौ चास्य स्वर्गे लोके महीयेते
 
-•लोके महीयेते
+The śāstra through which the knowledge of is got has for its subject where resides ब्रह्मन्. For its sake, for knowing the needed ones and for the sake of simplicity is it (akṣarasamāmnāya) read. This collection of letters which is the collection of speech should be taken to be when it blossoms, fructifies and shines like moon and stars. Its knowledge leads one to realise the fruits realised by the study of all Vedas and his parents thrive well in Heaven.
 
-वाक्
-
-The Sastra through which the knowledge of or is got has for its subject ar where resides . For its sake, for knowing ब्रह्मन् the needed ones and for the sake of simplicity is it (aksarasamamnaya) read. This collection of letters which is the collection of speech should be taken to be a when it blossoms, fructifies and shines like moon and stars. Its knowledge leads one to realise the fruits realised by the study of all Vedas and his parents thrive well in Heaven.
+प्रत्याहाराह्निकम् ends.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

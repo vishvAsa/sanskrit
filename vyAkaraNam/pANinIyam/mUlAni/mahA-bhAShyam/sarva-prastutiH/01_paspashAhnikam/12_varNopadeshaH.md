@@ -12,13 +12,11 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**IX.**
+When sounds are known from matrkākṣara, why should Pāṇini have made use of the Mahēśvarasūtras ?*
 
-When sounds are known from matrkakṣara, why should Panini have made use of the Mahēśvarasutras ?*
+अथ किमर्थो वर्णानामुपदेशः ?
 
-अथ किमर्थो वर्णानामुपदेशः
-
-Now what for are the Maheśvarasutras ?
+Now what for are the Mahēśvarasūtras ?
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -64,33 +62,33 @@ The grammatical enunciation is for the sake of the grouping for operation. The g
 
 <details><summary>Subrahmanya Sastri</summary>
 
-वृत्तिसमवायार्थ उपदेशः
+वृत्तिसमवायार्थ उपदेशः वृत्तिसमवायार्थो वर्णानामुपदेशः
 
-वृत्तिसमवायार्थो वर्णानामुपदेशः
+Upadēśa is for vṛttisamavāya. Mahēśvarasūtras are intended to supply different groups of letters suited to Pāṇini's method of composing sutras.
 
-Upadesa is for vṛttisamavaya. Māhēśvarasutras are intended to supply different groups of letters suited to Panini's method of composing sutras.
+किमिदं वृत्तिसमवायार्थ इति ?
 
-किमिदं वृत्तिसमवायार्थ इति ? Here what is vṛttisamavāyārtha?
+Here what is vṛttisamavāyārtha?
 
 वृत्तये समवायो वृत्तिसमवायः, वृत्त्यर्थो वा समवायो वृत्तिसमवायः, वृत्तिप्रयोजनो वा समवायो वृत्तिसमवायः ।
 
-Samavaya for vrtti, samavaya for the sake of vrtti and samavaya having for its fruit vrtti.t
+Samavāya for vṛtti, samavāya for the sake of vṛtti and samavāya having for its fruit vṛtti.t का पुनर्वृत्तिः? What then is vṛttih?
 
-शास्त्रप्रवृत्तिः f: What then is vrttih?
+शास्त्रप्रवृत्तिः
 
-Method of composing sutra (Panini's grammar).
+Method of composing sutra (Pāṇini's grammar).
 
-Even though the literal meaning is this, yet it should be taken to mean why should Panini make use of Māhes'varasutras when there is matṛkāksara.
+Even though the literal meaning is this, yet it should be taken to mean why should Pāṇini make use of Mahes'varasūtras when there is matrkākṣara.
 
-It should be noted that vrttisamavaya should have for its vigraha, vṛtteḥ samavayaḥ, Besides it is clear from this statement that the 14 sutras are not the work of Panini.
+† It should be noted that vṛttisamavāya should have for its vigraha, vṛttih samavāyah, Besides it is clear from this statement that the 14 sutras are not the work of Pāṇini.
 
-अथ कः समवायः What then is samavaya ? वर्णानामानुपूर्व्येण सन्निवेशः
+अथ कः समवायः? What then is samavāya?
 
-The grouping of letters in particular settings.
+वर्णानामानुपूर्वेण सन्निवेश:
 
-अथ के उपदेशः ? What then is upadesa ?
+The grouping of letters in particular settings. अथ क उपदेश: ? What then is upadēśa ?
 
-'उच्चारणम् Manifestation (when dhakka was beaten). कुत एतत् ? How is this?
+उच्चारणम् Manifestation (when dhakka was beaten). कुत एतत् ? How is this ?
 
 दिशिरुच्चारणक्रियः, उच्चार्य हि वर्णानाह, उपदिष्टा इमे वर्णा इति
 </details>
@@ -174,17 +172,13 @@ The arrangement of phonemes in consecutive order.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-The root dis means to pronounce; only by pronouncing the letters it is said that these letters are pronounced.
+The root diś means to pronounce; only by pronouncing the letters it is said that these letters are pronounced.
 
-अनुबन्धकरणार्थश्च
+अनुबन्धकरणार्थश्च अनुबन्धकरणार्थश्च वर्णानामुपदेशः, अनुबन्धानासङ्क्ष्यामि इति, न ह्यनुपदिश्य वर्णाननुबन्धाः शक्या आसङ्गतम् ।
 
-अनुबन्धकरणार्थश्च वर्णानामुपदेशः, अनुबन्धानासङ्क्ष्यामि इति, न ह्यनुपदिश्य
+For the sake of anubandhakaraṇa. Māheśvarasūtras are intended for anubandha or indicatory letter, so that I may associate them (with other letters). Without the sutras, the letters cannot be associated with indicatory letters (which are called by Pāṇini),
 
-वर्णाननुबन्धाः शक्या आसङ्क्तम् ।
-
-For the sake of anubandhakarana. Māheśvarasutras are intended for anubandha or indicatory letter, so that I may associate them (with other letters). Without the sutras, the letters cannot be associated with indicatory letters (which are called by Panini),
-
-स एष वर्णानामुपदेशो वृत्तिसमवायार्थश्च अनुबन्धकरणार्थश्च वृत्तिसमवायश्चानुबन्धकरणं च प्रत्याहारार्थम्, प्रत्याहारो वृत्त्यर्थः ।
+स एष वर्णानामुपदेशो वृत्तिसमवायार्थश्च अनुबन्धकरणार्थश्च; वृत्तिसमवायश्चानुबन्धकरणं च प्रत्याहारार्थम्, प्रत्याहारो वृत्त्यर्थः ।
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -232,7 +226,7 @@ For without enunciating the phonemes, markers cannot be attached.
 
 ## इष्टोपदेशार्थः
 
-<details open><summary>विश्वास-प्रस्तुतिः - 0.15.4 इष्टबुद्ध्यर्थश् च</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 0.15.4 इष्टबुद्ध्यर्थश् च वर्णानाम्</summary>
 
 इष्टबुद्ध्यर्थश् च वर्णानाम् उपदेशः। 'इष्टान् वर्णान् भोत्स्यामहे' इति । न ह्य् अनुपदिश्य वर्णान् इष्टा वर्णाः शक्या विज्ञातुम् ॥
 </details>
@@ -241,13 +235,13 @@ For without enunciating the phonemes, markers cannot be attached.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-This list of Maheśvarasutras is for vṛttisamavaya and anubandhakarana. Vrttisamavaya and anubandhakarana are for pratyahara and pratyahara is to facilitate the making of the sāstra.
+This list of Mahesvarasūtras is for vṛttisamavāya and anubandhakaraṇa. Vṛttisamavāya and anubandhakaraṇa are for pratyāhāra and pratyāhāra is to facilitate the making of the śāstra.
 
-इष्टबुद्धयर्थच
+इष्टबुद्धयर्थश्च इष्टबुद्धयर्थश्च वर्णानामुपदेशः, इष्टान् वर्णान् भोत्स्यामहे इति । न ह्यनुपदिश्य वर्णानिष्टा वर्णाः शक्या विज्ञातुम्
 
-इष्टबुद्धयर्थश्च वर्णानामुपदेशः, इष्टान् वर्णान् भोत्स्यामहे इति । न ह्यनुपदिश्य वर्णानिष्टा वर्णाः शक्या विज्ञातुम्
+* Here भोत्स्यामहे and विज्ञातुम् are causal.
 
-• Here भोत्स्यामहे and विज्ञातुम् are causal.
+For the sake of enumerating the needed ones. Mahesvarasūtras are needed to give expression to the needed letters so that we may enumerate the needed letters. Without the sūtras it is not possible to express the needed letters alone.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -300,15 +294,11 @@ The grammatical enunciation of the phonemes is also for the sake of knowing the 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-For the sake of enumerating the needed ones. Mahéśvarasutras are needed to give expression to the needed letters so that we may enumerate the needed letters. Without the sutras it is not possible to express the needed letters alone. इष्टबुद्धयर्थश्चेति चेदुदात्तानुदात्तस्वरितानुनासिकदीर्घप्लुतानामप्युपदेशः
+इष्टबुद्धयर्थश्चेति चेदुदात्तानुदात्तस्वरितानुनासिकदीर्घप्लुतानामप्युपदेशः इष्टबुद्धयर्थश्चेति चेदुदात्तानुदात्तस्वरितानुनासिकदीर्घप्लुतानामप्युपदेशः कर्तव्यः, एवंगुणा अपि हि वर्णा इप्यन्ते
 
-इष्टबुद्धयर्थश्चेति चेदुदात्तानुदात्तस्वरितानुनासिक दीर्घप्लुतानामप्युपदेशः कर्तव्यः, एवंगुणा अपि हि वर्णा इप्यन्ते
+If it is said istabuddhyarthaśca, upadeśa of letters with udātta, anudātta and svarita, accent and the nasalised, long and pluta letters (is needed). If it is said istabuddhyarthaśca, letters with udātta, anudātta and svarita accents and the nasalised, long and pluta letters should be read in the 14 sūtras, since we need letters having these qualities also.
 
-If it is said istabuddhyarthasca, upadesa of letters with udatta, anudatta and svarita, accent and the nasalised, long and pluta letters (is needed). If it is said istabuddhyarthasca, letters with udatta, anudatta and svarita accents and the nasalised, long and pluta letters should be read in the 14 sutras, since we need letters having these qualities also.
-
-आकृत्युपदेशात्सिद्धम्
-
-अवर्णाकृतिरुपदिष्टा सर्वमवर्णकुलं ग्रहीष्यति, तथैवर्णा कृतिस्तथोवर्णाकृतिः
+आकृत्युपदेशात्सिद्धम् अवर्णाकृतिरुपदिष्टा सर्वमवर्णकुलं ग्रहीष्यति, तथेवर्णाकृतिस्तथोवर्णाकृतिः
 
 It is accomplished by taking that the genus of the letters is mentioned. The genus 'a' when pronounced includes the the whole 'a-family'; so is the genus 'i' and the genus 'u'. †
 </details>
@@ -393,43 +383,31 @@ for phonemes endowed with such qualities are also desired.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-आकृत्युपदेशात्सिद्धम् इति चेत् संवृतादीनां प्रतिषेधः
+आकृत्युपदेशात्सिद्धम् इति चेत् संवृतादीनां प्रतिषेधः आकृत्युपदेशात् सिद्धमिति चेत् संवृतादीनां प्रतिषेधो वक्तव्यः
 
-आकृत्युपदेशात् सिद्धमिति चेत् संवृतादीनां प्रतिषेधो वक्तव्यः
+If it is said that it is accomplished by taking the genus, prohibition of samvṛta and others. If it is said that it is accomplished by taking the genus, the letters with the defects of samvṛta etc. should be prohibited.
 
-If it is said that it is accomplished by taking the genus, prohibition of samvrta and others. If it is said that it is accomplished by taking the genus, the letters with the defects of samvrta etc. should be prohibited.
+† It must be noted that though the genus cannot be pronounced without individuality, yet prominence is given to the genus part of it.
 
-It must be noted that though the genus cannot be pronounced without individuality, yet prominence is given to the genus part of it.
+के पुनः संवृतादयः ? What, then, are samvrtādi?
 
-**II.**
+संवृतः, कलः, ध्मातः, एणीकृतः, अम्बूकृतः, अर्थकः, ग्रस्तः, निरस्तः, प्रगीतः, उपगीतः, श्विण्णः, रोमशः, इति । अपर आह अतोऽन्ये व्यञ्जनदोषाः मस्तं निरस्तमवलम्बितं हतमम्बूकृतं ध्मातमथो विकम्पितम् ।
 
-के पुनः संवृतादयः ? What, then, are samwrtadi?
-
-संवृतः, कलः, ध्मातः, एणीकृतः, अम्बूकृतः, अर्धकः, ग्रस्तः, निरस्तः, प्रगीतः, उपगीतः, क्ष्विण्णः, रोमशः, इति । अपर आह
-
-अतोऽन्ये व्यञ्जनदोषाः
-
-ग्रस्तं निरस्तमवलम्बितं हत-
-
-मम्बूकृत ध्मातमथो विकम्पितम् । सन्दष्टमेणीकृतमर्थकं द्रुतं विकीर्णमेताः स्वरदोषभावनाः ॥ इति
+सन्दष्टमेणीकृतमर्धकं द्रुतं विकीर्णमेताः स्वरदोषभावनाः ॥ इति
 
 They are sounds which are closed, pronounced in wrong place, lengthened, ambiguous, not clear, shortened, inaudible, harsh, sung, attached to the syllable that is sung, shaking, and superloud. In the opinion of another the defective sounds are those which are inaudible, harsh, mixed with another sound, unpleasant to the ear, not clear, lengthened, shaking, prolonged, ambiguous, shortened, quick and going into another sound. Distinct from these are the defective ways of pronouncing consonants.
 
-नैष दोषः This defect cannot stand.
+नैष दोष: This defect cannot stand.
 
-गर्गादिविदादिपाठात् संवृतादीनां निवृत्तिः
+गर्गादिविदादिपाठात् संवृतादीनां निवृत्तिः गर्गादिविदादिपाठात् संवृतादीनां निवृत्तिर्भविष्यति
 
-गर्गादिबिदादिपाठात् संवृतादीनां निवृत्तिर्भविष्यति
+The defects-samvṛta and others are avoided by gargādipatha and bidadipatha. The defects-samvṛta and others are avoided by Pāṇini's reading the collections of words headed by Garga and Bida.
 
-The defects-samvṛta and others are avoided by gargādipatha and bidadipatha. The defects-samvrta and others are avoided by Panini's reading the collections of words headed by Garga and Bida.
+* अनिलम्बितं निर्हतम् is another reading.
 
-* अविलम्बित निर्हतम् is another reading.
+* अस्त्यन्यद् गर्गादिबिदादिपाठे प्रयोजनम्
 
-#अस्त्यन्यद् गर्गादिविदादिपाठे प्रयोजनम्
-
-There is another purpose served by gargadibidadipatha.
-
-ft? What?
+There is another purpose served by gargādibidadipatha. किं ? What ?
 
 समुदायानां साधुत्वं यथा स्यात् इति
 </details>
@@ -534,17 +512,15 @@ Another says: "Swallowed, thrust out, over-delayed, struck down, murmuring, puff
 
 So that the whole words like Garga may be taken to be correct (and not their parts).
 
-एवं तर्हि अष्टादशधा भिन्नां निवृत्तकलादिकाम् अवर्णस्य प्रत्यापत्तिं वक्ष्यामि ।
+एवं तर्हि अष्टादशधा भिन्नां निवृत्तकलादिकाम् अवर्णस्य प्रत्यापत्ति वक्ष्यामि
 
-If so, sutras इ ई उ उ etc., like अ अ will be read so that each letter may denote only one of the correct eighteen and not the defective ones.
+If so, sūtras इइ, उउ etc., like अअ will be read so that each letter may denote only one of the correct eighteen and not the defective ones.
 
 सा तर्हि वक्तव्या Then should it be read.
 
-लिङ्गार्था तु प्रत्यापत्तिः
+लिङ्गार्था तु प्रत्यापत्तिः लिङ्गार्था सा तर्हि भवति
 
-लिङ्गार्थी सा तर्हि भवति
-
-The repetition will signify something. It (repetition like इ इ, उ उ ) will, then, have certain significance (that whatever ⚫ defects each letter may have had in prakriyadaśā, it is free from them in prayogadasā).
+The repetition will signify something. It (repetition like इइ, उ उ) will, then, have certain significance (that whatever defects each letter may have had in prakriyadaśa, it is free from them in prayogadaśa).
 
 तत्तर्हि वक्तव्यम् Then should it be read.
 
@@ -648,7 +624,7 @@ What is done by markers, he will do by indistinctness and the like.
 
 ### गर्गादिबिदादिपाठात् समाधानम्
 
-<details open><summary>विश्वास-प्रस्तुतिः - 0.15.8 यथान्यासमेवास्तु ननु</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 0.15.8 यथान्यासमेवास्तु ननु चोक्तम्</summary>
 
 यथान्यासमेवास्तु ॥ ननु चोक्तम् - *आकृत्युपदेशात् सिद्धम् इति चेत् संवृतादीनां प्रतिषेधः* इति ॥  
 परिहृतमेतत् -गर्गादिबिदादिपाठात् संवृतादीनां निवृत्तिर् भविष्यति॥ +++(यद्यपि प्रत्ययविध्यर्थो गर्गादीनां पाठः)+++ अस्त्य् अन्यत् गर्गादि-बिदादि-पाठे प्रयोजनम् ॥ किम् ? +++(पदगत-वर्ण)+++समुदायानां साधुत्वं यथा स्याद् +++(न पुनर् एकदेशस्य)+++ इति ॥  
@@ -660,35 +636,35 @@ What is done by markers, he will do by indistinctness and the like.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-*In the Benares edition it is conjectured that there should be a vārttika समुदायसाधुत्वार्थ तु गर्गादिविदादिपाठः
+* In the Benares edition it is conjectured that there should be a vārttika समुदायसाधुत्वार्थ तु गर्गादिबिदादिपाठ:
 
-+ Cf. अवर्णस्य अअ इति कृतैव, तद्वत् तदनन्तरमन्येषामपि करिष्यामि इति भावः (Uddyota)
+† Cf. अवर्णस्य अअ इति कृतैव, तद्वत् तदनन्तरमन्येषामपि करिष्यामि इति भाव: (Uddyota)
 
-If it is said so, then thousands of anubandhas (like in ) need not be said, they need not be named sutra and ट् and the g which enjoins their löpa need not be read.
+If it is said so, then thousands of anubandhas (like क and ट् in टक्) need not be said, they need not be named इन् and the sūtra इलन्त्यम् which enjoins their lopa need not be read.
 
 सिध्यत्येवम् । अपाणिनीयं तु भवति । यथान्यासमेवास्तु ।
 
-The object is then accomplished; but it goes against Panini's sutras. Hence let the sutras be as they are.
+The object is then accomplished; but it goes against Pāṇini's sūtras. Hence let the sūtras be as they are.
 
-ननु चोक्तम् ‘आकृत्युपदेशात्सिद्धमिति चेत्संवृतादीनां प्रतिषेधः" इति
+ननु चोक्तम् 'आकृत्युपदेशात्सिद्धमिति चेत्संवृतादीनां प्रतिषेधः' इति
 
-Has it not been said that, if everything is accomplished by akṛtyupadesa, prohibition of samvṛta and others is to be made.
+Has it not been said that, if everything is accomplished by ākṛtyupadeśa, prohibition of samvṛta and others is to be made.
 
-परिहृतमेतत् —गर्गादिविदादिपाठात् संवृतादीनां निवृत्तिर्भविष्यति इति
+परिहतमेतत् – गर्गादिविदादिपाठात् संवृतादीनां निवृत्तिर्भविष्यति इति
 
-That objection has been met by the statement that the defects-samvṛta and others are avoided by gargadibidādi- pātha.
+That objection has been met by the statement that the defects-samvṛta and others are avoided by gargādibidādipātha.
 
-ननु चान्यद् गर्गादिविदादिपाठे प्रयोजनमुक्तम् !
+ननु चान्यद् गर्गादिविदादिपाठे प्रयोजनमुक्तम् ?
 
-Oh! another was said to be the purpose served by gargadibidadipātha.
+Oh! another was said to be the purpose served by gargādibidādipātha.
 
-किम् ? What ?
+किम् ? What?
 
 समुदायानां साधुत्वं यथा स्यादिति
 
 So that the whole words may be taken to be correct.
 
-एवं तर्हि उभयमनेन क्रियते, पाठश्चैव विशेप्यते, कलादयश्च निवर्त्यन्ते
+एवं तर्हि उभयमनेन क्रियते, पाठश्चैव विशेष्यते, कलादयश्च निवर्त्यन्ते
 
 If so, both are accomplished by it-the correct reading is understood and the defects are removed.
 
@@ -698,11 +674,11 @@ How can both be accomplished through one effort?
 
 लभ्यमित्याह Can be accomplished, says he.
 
-कथम्? How?
+कथम् ? How ?
 
-द्विगता अपि हेतवो भवन्ति । तद्यथा— आम्राश्च सिक्ताः पितरश्च प्रीणिता इति तथा वाक्यानि द्विष्ठानि भवन्तिश्वेतो धावति, अलम्बुसानां याता इति ।
+द्विगता अपि हेतवो भवन्ति । तद्यथा – आम्राश्च सिक्ताः पितरश्च प्रीणिता इति तथा वाक्यानि द्विष्ठानि भवन्ति — श्वेतो धावति, अलम्बुसानां याता इति ।
 
-There are causes which have two effects:-viz., Mango trees are watered and manes are satisfied. So also are sentences having two meanings-viz., Sveto dhāvati (white man cleans; dog runs from here); alambusānām yātā. (He who goes to alambusā; one that can get the colour of straw).
+There are causes which have two effects :-viz., Mango trees are watered and manes are satisfied. So also are sentences having two meanings-viz., śvētō dhāvati (white man cleans; dog runs from here); alambusūnām yūtā. (He who goes to alambusa; one that can get the colour of straw).
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -802,43 +778,57 @@ Likewise, sentences too have two applications:
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अथवा इदं तावदयं प्रष्टव्यः — केमे संवृतादयः श्रूयेरन्निति ।
+अथवा इदं तावदयं प्रष्टव्यः – केमे संवृतादयः श्रूयेरक्षिति ।
 
-Or he is to be put this question, "where can be heard the defective sounds like samvṛta?"
+Or he is to be put this question, "where can be heard the defective sounds like samvṛta ?" आगमेषु In augments.
 
-आगमेषु In augments.
+आगमाः शुद्धाः पठ्यन्ते Augments are correctly read. विकारेषु तर्हि If so, in ādēśas.
 
-आगमाः शुद्धाः पठ्यन्ते Augments are correctly read. विकारेषु तर्हि If so, in adesas.
+विकारा अपि शुद्धाः पठ्यन्ते Adēśas also are correctly read. प्रत्ययेषु तर्हि If so, in pratyayas.
 
-विकारा अपि शुद्धाः पठ्यन्ते Adeśas also are correctly read.
-
-प्रत्ययेषु तर्हि If so, in pratyayas.
-
-प्रत्यया अपि शुद्धाः पञ्चन्ते
+प्रत्यया अपि शुद्धाः पठ्यन्ते
 
 Even pratyayas are correctly read.
 
 धातुषु तर्हि In roots then.
 
-धातवोऽपि शुद्धाः पठ्यन्ते Even roots are correctly read. प्रातिपदिकेषु तर्हि In stems then.
+धातवोऽपि शुद्धाः पठ्यन्ते Even roots are correctly read.
 
-。 बुसानाम् = पलाल चूर्णानाम् (Annambhatta) पलालवणानाम् (Nagojibhatta)
+प्रातिपदिकेषु तर्हि In stems then.
 
-प्रातिपदिकान्यपि शुद्धानि पठ्यन्ते Even stems are correctly read. यानि तर्ह्यग्रहणानि प्रातिपदिकानि ?
+* वुसानाम् = पलालचूर्णानाम् ; (Annambhatta) पलालवर्णानाम् (Nagōjibhatta)
+
+प्रातिपदिकान्यपि शुद्धानि पठ्यन्ते Even stems are correctly read.
+
+यानि तर्ह्यग्रहणानि प्रातिपदिकानि ?
 
 Those stems which are not derivable from roots?
 
-एतेषामपि स्वरवर्णानुपूर्वीज्ञानार्थ उपदेशः कर्तव्यः, शशः षष इति मा भूत्, पलाशः पलाष इति मा भूतु, मञ्चको मञ्जक इति मा भूत्
+एतेषामपि स्वरवर्णानुपूर्वीज्ञानार्थ उपदेशः कर्तव्यः, शशः पष इति मा भूत्, पलाशः पलाप इति मा भूत्, मञ्चको मञ्जक इति मा भूत्
 
-Enumeration of such stems also need be made so that the nature and order of sounds in them may be known and T, पलाश, and मञ्चक may not be misread as पप, पलाय and मञ्जक respectively.
+Enumeration of such stems also need be made so that the nature and order of sounds in them may be known and शश, पलाश, and मञ्चक may not be misread as पप, पलाप and मञ्जक respectively.
 
-आगमाश्च विकाराश्च प्रत्ययाः सह धातुभिः । उच्चार्यन्ते ततस्तेषु नेमे प्राप्ताः कलादयः ॥
+आगमाश्च विकाराश्च प्रत्ययाः सह धातुभिः ।
+
+उच्चर्यन्ते ततस्तेषु नेमे प्राप्ताः कलादयः ॥
 
 Augments, substitutes and suffixes are correctly read with roots. Hence there is no opportunity for the defects like kala to happen there.
 
-From the above it is clear that the objection “इष्टबुद्धयर्थश्चेति... उपदेशः " does not stand. Hence इष्टबुद्धयथैश्च need not be mentioned as a prayojana..
+From the above it is clear that the objection "इष्टबुद्धयर्थ- इचेति...उपदेश: " does not stand. Hence इष्टबुद्धयर्थश्च need not be mentioned as a prayojana.*
 
-इति श्रीमद्भगवत्पतञ्जलिविरचिते महाभाष्ये प्रथमाध्यायस्य प्रथमपादे प्रथममाह्निकम् ॥
+इति श्रीमद्भगवत्पतञ्जलिविरचिते महाभाष्ये प्रथमाध्यायस्य प्रथमपादे प्रथममाहिकम् ||
+
+* Cf. वर्णोपदेशास्य मुख्यं फलं तु प्रत्याहारनिष्पत्तिः (Sabdakāustubha).
+
+† Annambhatta in his Uddyotana has quoted a verse which says that the word paspasa means upodghūta or introduction.
+
+शास्त्रस्यारम्भको ग्रन्थ उपोद्धात इतीरितः ।
+
+स एव ग्रन्थसन्दर्भः पस्पशः कथितो बुधैः ॥
+
+He has mentioned the word पस्पश: in the masculine gender. But Nagōjibhatta has mentioned पस्पशा in the feminine gender. Cf. अत एव
+
+पस्पशायाम् भाष्ये (Laghumañjusa) under the topic बुद्धवाक्यं न प्रमाणम् in तिडर्थनिरूपण.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

@@ -9,9 +9,9 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri - अवतारिका</summary>
 
-Six topics are dealt with here. They are (1) the need for reading ह in two suūtras ( 2 ) which is better —हयवरट् or हरयवद् ? (3) since अयोगवाहs are not read in प्रत्याहारसूत्रs, where are they to be taken to have been read? (4) do letters have meaning or not?
+Six topics are dealt with here. They are (1) the need for reading ह in two sutras (2) which is better - हयवरट् or हरयवद् ?
 
-(5) why are not anubandhas in प्रत्याहार taken as अच् ? and (6) why should semi-vowels be mentioned in the sītra अणुदित्सवर्णस्य चाप्रत्ययः.
+(3) since अयोगवाहs are not read in प्रत्याहारसूत्रs, where are they to be taken to have been read ? (4) do letters have meaning or not ? (5) why are not anubandhas in प्रत्याहार taken as अच् ? and (6) why should semi-vowels be mentioned in the sutra अणुदित्सवर्णस्य चाप्रत्ययः.
 </details>
 </details>
 
@@ -34,21 +34,23 @@ Six topics are dealt with here. They are (1) the need for reading ह in two su�
 
 **I.**
 
-सर्वे वर्णाः सकृदुपदिष्टाः, अयं हकारो द्विरुपदिश्यते पूर्वश्चैव परश्च । यदि पुनः पूर्व एवोपदिश्येत पर एव वा, कश्चात्र विशेषः
+सर्वे वर्णा: सकृदुपदिष्टाः, अयं हकारो द्विरुपदिश्यते पूर्वश्चैव परश्च । यदि पुनः पूर्व एवोपदिश्येत पर एव वा, कश्चात्र विशेषः
 
-All letters are read once; this is read twice before * and after. + If it is read either before or after, what would have been the difference?
+All letters are read once; this हकार is read twice before * and after. † If it is read either before or after, what would have been the difference?
 
-हकारस्य परोपदेशे अग्रहणेषु हग्रहणम्
+हकारस्य परोपदेशे अड्ग्रहणेषु हग्रहणम्
 
-Hakara being read after, mention of hakara in sutras mentioning अद
+Hakāra being read after, mention of hakāra in sutras mentioning अट्.
 
-हकारस्य परोपदेशे अङ्ग्रहणेषु हग्रहणं कर्तव्यम्, आतोऽटि नित्यम्, शच्छोटि दीर्घादटि समानपादे हकारे च इति वक्तव्यम्, इहापि यथा स्यात् महाँ हि सः
+हकारस्य परोपदेशे अड्ग्रहणेषु हग्रहणं कर्तव्यम्, आतोऽटि नित्यम्, शच्छोऽटि दीर्घादटि समानपादे हकारे च इति वक्तव्यम्, इहापि यथा स्यात् महाँ हि सः
 
-If hakara is read after, mention has to be made of hakara wherever the pratyahāra az is mentioned. For instance in the sītras आतोऽटि नित्यम्, शरछोऽटि, दीर्घादि समानपादे, हकारे च must be read so that the rule may operate here also in महाँ हि सः
+If hakāra is read after, mention has to be made of hakāra wherever the pratyāhāra अट् is mentioned. For instance in the sutras आतोऽटि नित्यम्, शच्छोऽटि, दीर्घादटि समानपादे, हकारे च must be read so that the rule may operate here also-in महाँ
 
-• In the sitra हयवर
+हि सः
 
-+ In the sitra हल्
+* In the sutra हयवरट्
+
+† In the sutra हल
 
 उत्वे च
 
@@ -56,25 +58,31 @@ Also in sutras dealing with उत्व.
 
 उत्वे च हकारग्रहणं कर्तव्यम्, अतो रोरप्लुतादप्लुते, हशि च, हकारे च इति वक्तव्यम्, इहापि यथा स्यात् पुरुषो हसति, ब्राह्मणो हसति
 
-Hakara has to be read also in sutras dealing with . For instance in the sītra हशि च after अतो रोरप्लुतादप्लुते, हकारे च must be read so that the rule may operate here also-in पुरुषो हसति, ब्राह्मणो हसति.
+Hakāra has to be read also in sutras dealing with उत्व. For instance in the sūtra हशि च after अतो रोरप्लुतादप्लुते, हकारे च must be read so that the rule may operate here also-in पुरुषो
+
+हसति, ब्राह्मणो हसति.
 
 अस्तु तर्हि पूर्वोपदेशः
 
 If so, let it be read before.
 
-पूर्वोपदेशे कित्वक्से विधयो झग्रहणानि च
+पूर्वोपदेशे कित्त्वक्सेइविधयो झल्ग्रहणानि च
 
-It being read before, injunction of कित्त्व, क्स and इट् and झल्ग्रहण. यदि पूर्वोपदेशः, कित्त्वं विधेयम् - स्निहित्वा स्नेहित्वा सिनिहिषति सिस्नेहिषतिरलो व्युपधाद्धलादेः इति कित्त्वं न प्राप्नोति । क्सविधिः, क्सश्च विधेयः - अधुक्षत् अलिक्षत् - शल इगुपधादनिटः क्सः इति क्सो न प्राप्नोति । इडूविधिः, इट् च विधेयः — रुदिहि स्वपिहिवलादिलक्षण इण् न प्राप्नोति । झल्प्रहणानि च । किम् ? । अहकाराणि स्युः । तत्र को दोषः झलो झलि इति इह न स्यात्, अदाग्धाम्, अदाग्धम्
+It being read before, injunction of कित्त्व, क्स and इद and झल्ग्रहण.
 
-If it is read before, कित्त्व has to be enjoined in cases like स्निहित्वा स्नेहित्वा, सिस्निहिपति, सिस्नेहिपति since they cannot be operated upon by the siitra रलो व्युपधाद्धलादेः, (for हू cannot be included under the pratyāhāra रलू.) क्स has to be enjoined in cases like अधुक्षत्, अलिक्षत् since they cannot be operated upon by शल इगुपधादनिटः क्सः (for ह cannot be included under the pratyāhāra शल्) इद has to be enjoined in cases like रुदिहि, स्वपिहि since they cannot be operated upon by रुदादिभ्यः सार्वधातुके (for हू cannot be included under the pratyahāra. Sutras dealing with also.
+यदि पूर्वोपदेशः, कित्त्वं विधेयम् - स्त्रिहित्वा स्नेहित्वा सिस्निहिपति सिस्नेहिपतिरलो व्युपधाद्धलादेः इति कित्त्वं न प्राप्नोति । क्सविधिः, क्सश्च विधेयः – अघुक्षत् अलिक्षत् - शल इगुपधादनिटः क्सः इति क्सो न प्राप्नोति । इड्विधिः, इट् च विधेयः – रुदिहि स्वपिहि- बलादिलक्षण इण् न प्राप्नोति । झल्ग्रहणानि च ।
 
-Why ? They will not include ह. What is the harm there ? The sutra झलो झलि cannot operate in अदाग्धाम्, अदाग्धम्.
+किम् ? | अहकाराणि स्युः । तत्र को दोषः? झलो झलि इति इह न स्यात्, अदाग्धाम्, अदाग्धम्
 
-तस्मात् पूर्वश्चैव उपदेष्टव्यः परश्च । यदि च किंचिद् अन्यत्राप्युपदेशे प्रयोजन-
+If it is read before, कित्त्व has to be enjoined in cases like स्त्रिहित्वा स्नेहित्वा, सिस्निहिपति, सिस्नेहिपति since they cannot be operated upon by the sūtra रलो व्युपधाद्धलादेः, (for ह cannot be included under the pratyāhāra रल.) क्स has to be enjoined in cases like अघुक्षत्, अलिक्षत् since they cannot be operated upon by शल इगुपधादनिटः क्स: (for ह cannot be included under the pratyāhāra शल्) इद has to be enjoined in cases like रुदिहि, स्वपिहि since they cannot be operated upon by रुदादिभ्यः सार्वधातुके (for ह cannot be included under the pratyāhāra चलू. Sūtras dealing with झलू also. Why? They will not include ह. What is the harm there ?
 
-मस्ति तत्राप्युपदेशः कर्तव्यः
+The sutra झलो झलि cannot operate in अदाग्धाम्, अदाग्धम्.
+
+तस्मात् पूर्वश्चैव उपदेष्टव्यः परश्च । यदि च किंचिद् अन्यत्राप्युपदेशे प्रयोजनमस्ति तत्वाप्युपदेशः कर्तव्यः
 
 Therefore it has to be read before and after. If there be any use of its being read elsewhere, there too should it be read.
+
+**II.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -146,79 +154,83 @@ All phonemes are enunciated once. This sound /h/ is enunciated twice, earlier an
 
 <details><summary>Subrahmanya Sastri</summary>
 
-इदं विचार्यते अयं रेफो यकारवकाराभ्यां पूर्व एवोपदिश्येत हरयवट् इति,
+इदं विचार्यते अयं रेफो यकारवकाराभ्यां पूर्व एवोपदिश्येत हरयवट् इति, पर एव वा यथान्यासम् इति
 
-पर एव वा यथान्यासम् इति
+This is to be discussed whether रेफ is to be read before य and च as हरयवट् or after them as it is in the sutra.
 
-This is to be discussed whether is to be read before and व 88 हरयवद or after them as it is in the sūtra.
+कश्चात विशेषः !
 
-कश्चात विशेषः ?
-
-What is the difference here?
+What is the difference here ?
 
 रेफस्य परोपदेशे अनुनासिकद्विर्वचनपरसवर्णप्रतिषेधः
 
-रेफ being read after, prohibition of अनुनासिक, द्विर्वचन and परसवर्ण.
+रेफ being read after, prohibition of अनुनासिक, द्विर्वचन and पर
 
-रेफस्य परोपदेशे अनुनासिकद्विर्वचनपरसवर्णानां प्रतिषेधो वक्तव्यः । अनुनासिकस्य — प्रातर्नयति स्वर्नयति, यरोऽनुनासिकेऽनुनासिको वा इत्यनुनासिकः प्राप्नोति । द्विर्वचनस्य – मद्रहृदः, भद्रहृदः, यर इति द्विर्वचनं प्राप्नोति । परसवर्णस्य — कुण्डं रथेन, वनं रथेन, अनुस्वारस्य ययिइति परसवर्णः प्राप्नोति
+सवर्ण.
 
-If is read after and (as it is in the sutra), nasalisation, doubling and likening to the following letter should be prohibited. As regards nasalisation, in cases like स्वनयति, प्रातर्नयति the siīitra यरोऽनुनासिकेऽनुनासिको वा will operate. As regards doubling, in cases like मद्रहृदः भद्रहृदः doubling will take place by the sutra अनचि च (since रेफ is included under the pratyāhāra यर्.) As regards the likening to the following letter, in cases like कुण्डं रथेन, वनं रथेन, the sūtra अनुस्वारस्य ययि परसवर्णः will operate so that परसवर्ण will take place.
+रेफस्य परोपदेशे अनुनासिकद्विर्वचनपरसवर्णीनां प्रतिषेधो वक्तव्यः । अनुनासिकस्य – प्रातर्नयति स्वर्नयति, यरोऽनुनासिकेऽनुनासिको वा इत्यनुनासिकः प्राप्नोति ।
+
+द्विर्वचनस्य – मद्रहदः, भद्रहदः, यर इति द्विर्वचनं प्राप्नोति । परसवर्णस्य – कुण्डं रथेन, वनं रथेन, अनुस्वारस्य ययि इति परसवर्णः प्राप्नोति
+
+If रेफ is read after य and व (as it is in the sutra), nasalisation, doubling and likening to the following letter should be prohibited. As regards nasalisation, in cases like
+
+स्वनयति, प्रातर्नयति the sutra यरोऽनुनासिकेऽनुनासिको वा will operate. As regards doubling, in cases like मद्रहदः भद्रहदः doubling will take place by the sutra अनचिच (since रेफ is included under the pratyahāra यर.) As regards the likening to the following letter, in cases like कुण्डं रथेन, वनं रथेन, the sutra अनुस्वारस्य ययि परसवर्ण: will operate so that परसवर्ण will take place.
 
 अस्तु तर्हि पूर्वोपदेशः
 
 If so, let it be read before them.
 
-पूर्वोपदेशे किच्चप्रतिषेधो व्यलोपवचनं च
+पूर्वोपदेशे कित्त्वप्रतिषेधो व्यलोपवचनं च
 
-It being read before, prohibition of f and mention of व्यलोप.
+It being read before, prohibition of कित्त्व and mention of
 
-यदि पूर्वोपदेशः कित्त्वं प्रतिषेध्यं— देवित्वा, दिदेविषति—रलो व्युपधात् इति कित्त्वं प्राप्नोति
+व्यलोप.
 
-If it is read before, fe has to be prohibited; otherwise क्त्वा and सन् will become optionally कित् in देवित्वा and दिदेविषति by the sutra रलो व्युपधात् (since बू will be included in the pratyāhāra रलू).
+यदि पूर्वोपदेशः कित्त्वं प्रतिषेध्यं – देवित्वा, दिदेविपति — रलो व्युपधात् इति कित्त्वं मामोति
+
+If it is read before, कित्त्व has to be prohibited; otherwise क्त्वा and सन् will become optionally कित् in देवित्वा and दिदे- विपति by the sutra रलो व्युपधात् .. (since वू will be included in the pratyahāra रल).
 
 नैष दोषः, नैवं विज्ञायते रलो व्युपधात् इति
 
-There will be no room for this flaw since it is not understood thus - रलः व्युपधात्
+There will be no room for this flaw since it is not understood thus - रलः व्युपधात्...
 
 किं तर्हि ? How then ?
 
-रलः अव्युपधात् इति
+रलः अव्युपधात् इति Thus – रलः अव्युपधात्.
 
-Thus — रलः अव्व्युपधात्.
+किमिदं अव्युपधात् इति ?
 
-किमिदं अव्व्युपधात् इति ?
+What does अव्युपधात् mean here ?
 
-What does अवृव्युपधात् mean here ?
+अवकारान्तात् व्युपधात् अव्युपधात् इति
 
-अवकारान्तात् व्युपधात् अव्व्युपधात् इति
+After व्युपध which does not end in बू.
 
-After व्युपध which does not end in व्.
+व्यलोपवचनं च । व्योश्च लोपो वक्तव्यः । गौधेरः, पचेरन्, यजेरन्, जीवे रदानुः-जीरदानुः; बलीति लोपो न प्राप्नोति इति
 
-व्यलोपवचनं च । व्योश्च लोपो वक्तव्यः । गौधेरः, पचेरन्, यजेरन्, जीवे रदानुः - जीरदानुः ; वलीति लोपो न प्राप्नोति इति
+Mention of the elision of यू and बू. The elision of यू and बू should be mentioned in the following cases गौधेरः, पचेरन्, यजेरन, जीरदानु: (the suffix रदानु: after जीब by जीवेरदानु:) since र is not included in the pratyāhāra वल् .
 
-Mention of the elision of य् and बू. The elision of य् and व् should be mentioned in the following cases गौधेरः, पचेरन्, यजेरन, जीरदानुः (the suffix रदानुः after जीव् by जीवेरदानुः) since र् is not included in the pratyāhāra वल्.
+नैष दोषः ऐफोऽप्यत्र निर्दिश्यते, लोपो व्योर्वलीति रेफे च वलि च इति
 
-नैष दोषः रेफोऽप्यत्र निर्दिश्यते, लोपो व्योर्वलीति रेफे च वलि च इति
-
-There is no room for this flaw. thus लोपो व्योर्वलि, रेफे च वलि च.
+There is no room for this flaw. रेफ also is mentioned here thus लोपो व्योर्वलि, रेफे च वलि च. *
 
 अथवा पुनरस्तु परोपदेशः
 
 Or let there be परोपदेश itself.
 
-also is mentioned here
-
 ननु चोक्तं रेफस्य परोपदेशे अनुनासिकद्विर्वचनपरसवर्णप्रतिषेध इति ?
 
-Has it not been said that, if there is a prohibition of nasaliation, doubling and likening to the following letter should be made?
+Has it not been said that, if there is परोपदेश prohibition of nasaliation, doubling and likening to the following letter should be made ?
 
-अनुनासिकपरसवर्णयोस्तावत् प्रतिषेधो न वक्तव्यः, रेफोष्मणां सवर्णा न सन्ति । द्विर्वचनेऽपि, नेमी रहौ कार्यिणौ द्विर्वचनस्य । किं तर्हि ? निमित्तमिमौ रहौ द्विर्वचनस्य ; तद्यथा— ब्राह्मणा भोज्यन्तां माठरकौण्डिन्यौ परिवेविष्टाम् इति, नेदानी तौ भुञ्जाते
+अनुनासिकपरसवर्णयोस्तावत् प्रतिषेधो न वक्तव्यः, रेफोष्मणां सवर्णा न सन्ति ।
 
-First there is no need for the prohibition of age and परसवर्ण since रेफ and fricatives have no like letters. Even
+द्विर्वचनेऽपि, नेमौ रहौ कार्यिणौ द्विर्वचनस्य । किं तर्हि ? निमित्तमिमौ रहौ द्विर्वचनस्य ; तद्यथा – ब्राह्मणा भोज्यन्तां माठरकौण्डिन्यौ परिवेविष्टाम् इति, नेद्रानी तौ भुञ्जाते
 
-The defect in this case is that has to be read which is not in the satra.
+First there is no need for the prohibition of अनुनासिक and परसवर्ण since रेफ and fricatives have no like letters. Even
 
-in द्विर्वचन, रेफ and हकार are not the recipients of द्विर्वचन. What then? They are निमित्तs of द्विर्वचन. It is analogous to this-when it is said that brahmins may be fed and and may serve, they two do not dine then.
+* The defect in this case is that has to be read which is not in the sūtra.
+
+in द्विर्वचन, रेफ and हकार are not the recipients of द्विर्वचन. What then? They are निमित्तs of द्विर्वचन. It is analogous to this when it is said that brahmins may be fed and माठर and कौण्डिन्य may serve, they two do not dine then.
 
 **III.**
 </details>
@@ -290,17 +302,17 @@ This is considered: should this sound /r/ be enunciated prior to /y/ and /v/ as 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-इदं विचार्यते—इमे अयोगवाहा * न क्वचिदुपदिश्यन्ते श्रूयन्ते च तेषां कार्यार्थ उपदेश कर्तव्यः
+इदं विचार्यते - इमे अयोगवाहा * न क्वचिदुपदिश्यन्ते श्रूयन्ते च, तेषां कार्यार्थ उपदेश कर्तव्यः
 
-This is discussed that these अयोगवाहs are read nowhere but heard (in words) and they have to be read to be operated upon by the siūtras.
+This is discussed that these अयोगवाहs are read nowhere but heard (in words) and they have to be read to be operated upon by the sutras.
 
-के पुनरयोगवादाः !
+के पुनरयोगवाहाः ?
 
-What are अयोगवाहः ?
+What are अयोगवाहs ?
 
 विसर्जनीयजिह्वामूलीयोपध्मानीयानुस्वारयमाः
 
-They are visarga, jihvamūliya, upadhmaniya, anusvāra and yama.
+They are visarga, jihvāmūliya, upadhmāniya, anusvāra and yama.
 
 कथं पुनरयोगवाहाः ?
 
@@ -310,53 +322,43 @@ How are they called अयोगवाहs ?
 
 Since they being heard without being read are operated upon without being included in any pratyāhāra.
 
-* It is interesting to note that Kannada grammarians began to use the term yogavaha in place of ayōgdvāha; this is perhaps due to false etymology that those letters are found only in the company of others or metanalysis.)
+* It is interesting to note that Kannada grammarians began to use the term yogavāha in place of ayogavāha; this is perhaps due to false etymology that those letters are found only in the company of others or metanalysis.
 
-Cf. Jihvamaliyopadhmaniyabinduvisargangalam ryanjanasamjñeyalli yogavāhangalendu pelvar (Sabdamapidarpapa 1,22 commentary)
+Cf. Jihvāmūliyopadhmāniyabinduvisargangalam vyājānasamjñeyalli yogavāhaigalendu pēlvar (Sabdamanidarpana 1,22 commentary)
 
 क पुनरेषामुपदेशः कर्तव्यः ?
 
-Where are these to be read?
+Where are these to be read ?
 
-अयोग वाहानामसु णत्वम्
+अयोगवाहानामसु णत्वम्
 
-Reading of अयोगवाह among अद् for the sake of णत्व.
+Reading of अयोगवाह* among अटू for the sake of णत्व.
 
-अयोगवाहानामट्सु उपदेशः कर्तव्यः । किं प्रयोजनम् ! णत्वम् उरः केण उरण, उरःपेण उर पेण, अड्व्यवाये इति णत्वं सिद्धं भवति
+अयोगवाहानामसु उपदेशः कर्तव्यः । किं प्रयोजनम् ? णत्वम् – उरः केण उरःकेण, उरःपेण उरःपेण, अव्यवाये इति णत्वं सिद्धं भवति
 
-Reading of अयोगवाहs among the letters included in the pratyāhāra अद is necessary. What is the use ?
-
-What is the use ? णत्व, as in उरः केण, उर केण, उरःपेण and उर पेण । णत्व can be accomplished since there is
+Reading of अयोगवाहs among the letters included in the pratyāhāra अटू is necessary. What is the use? णत्व, as in उरःकेण; उरः केण, उरःपेण and उरःपेण | णत्व can be accomplished since there is
 
 अव्यवाय.
 
-शर्ष जगभावपत्वे
+शर्पु जशभावपत्वे
 
-Their reading among शर् for the sake of जश्त्व and पत्व.
+Their reading among शर् for the sake of जशत्व and पत्व.
 
-शषूपदेशः कर्तव्यः । किं प्रयोजनम् ? जश्भावषत्वे । अयमुब्जिरूपध्मानीयोपधः
+शर्पूपदेशः कर्तव्यः । किं प्रयोजनम् ? जशभावपत्वे । अयमुञ्चिरुपध्मानीयोपधः पठ्यते ; तस्य जशत्वे कृते उञ्जिता उञ्जितुम् इत्येतद्रूपं यथा स्यात्
 
-पठ्यते; तस्य जश्त्वे कृते उब्जिता उब्जितुम् इत्येतद्रूपं यथा स्यात्
+They have to be read among शर्. What is the use? For the sake of जशत्व and पत्व. This root उञ्ज् is read with upadhmāniya for its penultimate. If it takes जशत्व, the forms उञ्जिता and उञ्जितुम् may be got.
 
-They have to be read among. What is the use? For the sake of जश्त्व and पत्व. for its penultimate. उब्जितुम् may be got.
+यद्युञ्चिरुपध्मानीयोपधः पठ्यते उञ्जिजिपति इति उपध्मानीयादेरेव द्विर्वचनं प्राप्नोति, दकारोपधे पुनः नन्द्राः संयोगादयः इति प्रतिषेधः सिद्धो भवति
 
-This root 3 is read with upadhmaniya If it takes जशत्व, the forms उब्जिता and
+If the root उञ्ज् is read with upadhmāniya for its penultimate, the doubling of that commencing with upadhmāniya (i. e.) in उञ्जिजिपति takes place. If, on the other hand, the penultimate is दकार, prohibition of its doubling takes place by the sūtra नन्द्राः संयोगादयः.
 
-यद्युजिरुपध्मानीयोपधः पठ्यते उब्जिजिषति इति उपध्मानीयादेरेव द्विर्वचनं प्राप्नोति, दकारोपधे पुनः नन्द्राः संयोगादयः इति प्रतिषेधः सिद्धो भवति
+यदि दकारोपधः पठ्यते का रूपसिद्धिः, उजिता, उजितुम् इति ?
 
-If the root is read with upadhmaniya for its penultimate, the doubling of that commencing with upadhmaniya (i. e.) ब्जि in उब्जिजिपति takes place. If, on the other hand, the penultimate is art, prohibition of its doubling takes place by the sītra नन्द्राः संयोगादयः.
+If it is read with दकार for its penultimate, how are the forms उजिता and उज्जितुम् to be got?
 
-यदि दकारोपधः पठ्यते का रूपसिद्धिः, उब्जिता, उब्जितुम् इति :
+असिद्धे म उद्जेः - इदमस्ति स्तोः श्चुना श्चुः इति, ततो वक्ष्यामि भ उद्जेः, उद्जेः श्चुना सन्निपाते भो भवतीति
 
-If it is read with art for its penultimate, how are the forms उब्जिता and उब्जितुम् to be got ?
-
-असिद्धे भ उद्ज्ञेः-इदमस्ति स्तोः श्चुना श्चुः इति, ततो वक्ष्यामि भ उद्जेः, उद्द्धेः श्चुना सन्निपाते भो भवतीति
-
-In the asiddhaprakarana the reading of भ उद्जेः.
-
-Here is the sutra स्तोः चुना दचुः ; then shall I read भ उद्जेः so that द् of उद्ज् will become भू when it is followed by a and चवर्ग.
-
-श्
+In the asiddhaprakarana the reading of भ उद्जेः. Here is the sutra स्तोः श्चुना श्चुः ; then shall I read भ उद्जेः so that of उद्जू will become भू when it is followed by शू and चवर्ग.
 
 तत्तर्हि वक्तव्यम्
 
@@ -364,99 +366,91 @@ Then it is to be read.
 
 न वक्तव्यम्, निपातनादेव सिद्धम्
 
-No, it need not be read since it is accomplished by nipatana.
+No, it need not be read since it is accomplished by nipātana.
 
-किं निपातनम् !
+किं निपातनम् ?
 
 Which nipātana ?
 
-भुजन्युब्जौ पाण्युपतापयोः इति
-
-The nipātana is भुजन्युब्जौ पाण्युपतापयोः
-
-इहापि तर्हि प्राप्नोति, अभ्युद्गः समुद्गः इति
+भुजन्युञ्जौ पाण्युपतापयोः इति The nipātana is भुजन्युञ्जौ पाण्युपतापयोः इहापि तर्हि प्रामोति, अभ्युद्गः समुद्रः इति
 
 Even here in अभ्युद्गः and समुद्रः will it come.
 
-अकुत्वविषये तन्निपातनम् । अथवा नैतदुब्जे रूपं, गमेरेतत् द्वयुपसर्गाड्डो विधी-
+अकुत्वविषये तन्निपातनम् । अथवा नैतदुञ्जे रूपं, गमेरेतत् द्वचुपसर्गाङ्को विधीमते, अभ्युद्गतः अभ्युद्गः, समुद्रतः समुद्र इति
 
-यते, अभ्युद्गतः अभ्युद्गः, समुद्गतः समुद्र इति
+The nipātana is where there is no कुत्व. Or this is not derived from the root उञ्जू, but from गम् where ड: takes place when the root is preceded by two prepositions. अभ्युद्गत: becomes
 
-The nipatana is where there is no . Or this is not derived from the root उब्जू, but from गम् where डः takes place when the root गम् is preceded by two prepositions. अभ्युद्गतः becomes and समुद्गतः becomes समुद्रः.
+अभ्युद्गः, and समुद्रत: becomes समुद्रः.
 
-अभ्युद्गः,
+पत्वं च प्रयोजनम् – सर्पिःषु, धनुःषु - शर्व्यवाय इति पत्वं सिद्धं भवति, नुम्विसर्जनीयशर्व्यवायेऽपि इति विसर्जनीयग्रहणं न कर्तव्यं भवति
 
-धत्वं च प्रयोजनम् — सर्पिः षु, धनुःषु-शर्व्यवाय इति षत्वं सिद्धं भवति, नुम्बिसर्जनीयशर्व्यवायेऽपि इति विसर्जनीयग्रहणं न कर्तव्यं भवति
-
-पत्व is the benefit as in सर्पिःषु and धनुःपु. It is achieved since there is शर्व्यवाय. So the word विसर्जनीय in नुम्बिसर्जनीयशर्व्यवाये is unnecessary.
+पत्व is the benefit as in सर्पिःषु and धनुःषु. It is achieved since there is शर्व्यवाय. So the word विसर्जनीय in नुम्विसर्जनीय- शर्व्यवाये is unnecessary.
 
 नुमश्चापि तर्हि ग्रहणं शक्यमकर्तुम्
 
 In that case even the word नुम् is unnecessary.
 
-कथं सर्पषि, धनूंषि ?
+कथं सर्पीषि, धनूंषि ?
 
-How are the forms सर्पीषि and धनूंषि to be got ?
+How are the forms सर्पीषि and धनूंषि to be got?
 
 अनुस्वारे कृते शर्व्यवाय इत्येव सिद्धम्
 
-After the anusvāra is brought in, is accomplished by शर्व्यवाय.
+After the anusvāra is brought in, पत्व is accomplished by
 
-अवश्यं नुमो ग्रहणं कर्तव्यम्, अनुस्वारविशेषणं नुम्ग्रहणम्, नुमो योऽनुस्वारः तत्र यथा स्यात्, इह मा भूत् पुंसु इति
+शर्व्यवाय.
 
-Reading of is necessary.
+अवश्यं नुमो ग्रहणं कर्तव्यम्, अनुस्वारविशेषणं नुम्ग्रहणम्, नुमो योऽनुस्वारः तत्र यथा स्यात्, इह मा भूत्-पुंसु इति
 
-नुम् is necessary. It is taken as the fear of anusvāra so that may take place where anusvāra has ★ replaced नुम् and may not take place in पुंसु.
+Reading of नुम् is necessary. It is taken as the विशेषण of anusvāra so that पत्व may take place where anusvāra has replaced नुम् and may not take place in पुंसु.
 
 अथवा अविशेषेणोपदेशः कर्तव्यः
 
 Or they have to be read wherever necessary.
 
-किं प्रयोजनम् !
+किं प्रयोजनम् ?
 
 What is the use ?
 
-अविशेषेण संयोगोपधासंज्ञालोऽन्त्यद्विर्वचनस्थानिवद्भावप्रतिषेधाः
+अविशेषेण संयोगोपधासंज्ञालोऽन्त्य द्विर्वचनस्थानिवद्भावप्रतिषेधाः
 
-Reading wherever necessary for the sake of the संज्ञा, संयोग and उपधा, for the operation of अलोऽन्त्यविधि and द्विर्वचनविधि and for the prohibition of स्थानिवद्भाव.
+Reading wherever necessary for the sake of the संज्ञा8, संयोग and उपधा, for the operation of अलोऽन्त्यविधि and द्विर्वचनविधि and for the prohibition of स्थानिवद्भाव.
 
-अविशेषेण संयोगसंज्ञा प्रयोजनम् ३३०जक हलोऽनन्तराः संयोगः इति संयोगसंज्ञा, संयोगे गुरु इति गुरुसंज्ञा, गुरोः इति प्लुतो भवति । उपधासंज्ञा च प्रयोजनम् — दुष्कृतम्, निष्कृतम्, दुष्पीतम्, निष्पीतम्, इदुदुपधस्य चाप्रत्यययस्य इति षत्वं सिद्धं भवति
+अविशेषेण संयोगसंज्ञा प्रयोजनम् – उ३ञ्जक हलोऽनन्तराः संयोगः इति संयोगसंज्ञा, संयोगे गुरु इति गुरुसंज्ञा, गुरोः... इति प्लुतो भवति । उपधासंज्ञा च प्रयोजनम् – दुष्कृतम्, निष्कृतम्, दुष्पीतम्, निष्पीतम्, इदुदुपधस्य चाप्रत्यययस्य इति षत्वं सिद्धं भवति
 
-By reading it wherever necessary, संयोगसंज्ञा is one prayojana. In उ३जक, the letter उ is pluta संयोगसंज्ञा and गुरुसंज्ञा are got by the operation of the sitras हलोऽनन्तराः संयोगः and संयोगे गुरु and it becomes pluta after being operated upon by the sutra गुरोः उपधासंज्ञा also is another prayojana. The षत्व is achieved in दुष्कृतम्, निष्कृतम्, दुप्पीतम् and निष्पतिम् by the operation of the siitra इदुदुपधस्य चाप्रत्ययस्य.
+By reading it wherever necessary, संयोगसंज्ञा is one prayojana. In उ३ञ्जक, the letter उ is pluta संयोगसंज्ञा and गुरुसंज्ञा are got by the operation of the sutras हलोऽनन्तराः संयोगः and संयोगे गुरु and it becomes pluta after being operated upon by the sutra गुरोः ... उपधासंज्ञा also is another prayojana. The पत्व is achieved in दुष्कृतम्, निष्कृतम्, दुष्पीतम् and निष्पतिम् by the opera- tion of the sutra इदुदुपधस्य चाप्रत्ययस्य.
 
 नैतदस्ति प्रयोजनम् ; न इदुदुपधग्रहणेन विसर्जनीयो विशेष्यते
 
-This is not a prayojana, for the penultimate and उ do not qualify the visarga.
+This is not a prayojana, for the penultimate इ "and उ do not qualify the visarga.
 
 किं तर्हि ? What then ?
 
-सकारो, विशेष्यते, इदुदुपधस्य सकारस्य यो विसर्जनीय इति
+सकारो विशेष्यते, इदुदुपधस्य सकारस्य यो विसर्जनीय इति
 
-सकार is qualified thus—the visarga which has replaced सकार in the word having for the penultimate इत् and उत्.
+सकार is qualified thus-the visarga which has replaced सकार in the word having for the penultimate इत् and उत्.
 
-अथवा उपधाग्रहणं न करिष्यते । इदुद्भ्यां तु परं विसर्जनीयं विशेषयिष्यामः इदुद्भ्यामुत्तरस्य विसर्जनीयस्य इति
+अथवा उपधाग्रहणं न करिष्यते । इदुभ्यां तु परं विसर्जनीयं विशेषयिष्यामः इदुभ्यामुत्तरस्य विसर्जनीयस्य इति
 
-Or उपधा is not read there.
+Or उपधा is not read there. We shall qualify the visarga as followed by इत् and उत् thus – इदुद्भयामुत्तरस्य विसर्जनीयस्य.
 
-We shall qualify the visarga as followed by इत् and उत् thus - इदुद्भयामुत्तरस्य विसर्जनीयस्य.
+अलोऽन्त्यविधिश्च प्रयोजनम् – वृक्षस्तरति, पृक्षस्तरति, – अलोऽन्त्यस्य विधयो भवन्तीति अलोऽन्त्यस्य सत्वं सिद्धं भवति
 
-अलोऽन्त्यविधिश्च प्रयोजनम् — वृक्षस्तरति, लक्षस्तरति - अलोऽन्त्यस्य विधयो
-
-भवन्तीति अलोऽन्त्यस्य सत्वं सिद्धं भवति
-
-The operation of अलोऽन्त्यविधि also is a prayojana. In the examples वृक्षस्तरति and लक्षस्तरति सकार takes the place of visarga by taking recourse to the rule अलोऽन्त्यस्य विधयो भवन्ति.
+The operation of अलोऽन्त्यविधि also is a prayojana. In the examples वृक्षस्तरति and पृक्षस्तरति, सकार takes the place of visarga by taking recourse to the rule अलोऽन्त्यस्य विधयो भवन्ति.
 
 एतदपि नास्ति प्रयोजनम् । निर्दिश्यमानस्य आदेशा भवन्ति इति विसर्जनीयस्यैव भविष्यति
 
-This too is not a prayojana. Since adesas replace only what is mentioned; a replaces only the visarga.
+This too is not a prayojana. Since ādēśas replace only what is mentioned; सकार replaces only the visarga.
 
-द्विर्वचनं प्रयोजनम् — उरः कः, उरःपः - अनचि च अच उत्तरस्य यरो द्वे भवत इति द्विर्वचनं सिद्धं भवति
+द्विर्वचनं प्रयोजनम् – उरःकः, उरःपः- अनाचे च अच उत्तरस्य यरो द्वे भवत इति द्विर्वचनं सिद्धं भवति
 
-Doubling is another benefit. In the examples :: and उरःपः doubling is achieved by the operation of the sutra अनचि च which means that यर् following a vowel is doubled.
+Doubling is another benefit. In the examples उरःक: and उरःप: doubling is achieved by the operation of the sutra अनचि च which means that यर् following a vowel is doubled.
 
-स्थानिवद्भावप्रतिषेधश्च प्रयोजनम्, यथेह भवति उरः केण, उरःपेण, इति अड्व्यवाय इति णत्वम् एवमिहापि स्थानिवद्भावात्प्राप्नोति, व्यूढोरस्केन महोरस्केन इति ; तत्र अनल्विधौ इति प्रतिषेधः सिद्धो भवति
+स्थानिवद्भावप्रतिषेधश्च प्रयोजनम्, यथेह भवति उरःकेण, उरःपेण, इति अद् व्यवाय इति णत्वम् एवमिहापि स्थानिवद्भावात्माप्नोति, व्यूढोरस्केन महोरस्केन इति; तत्र अनल्विधौ इति प्रतिषेधः सिद्धो भवति
 
-स्थानिवद्भावप्रतिषेध also is a prayojana; just as णत्व may come by अव्यवाय in उरः केण and उरः पेण, so also the णत्व may come by स्थानिवद्भाव in व्यूढोरस्केन and महोरस्केन and it is prevented by अनल्विधौ.
+स्थानिवद्भावप्रतिषेध also is a prayojana; just as णत्व may come by अव्यवाय in उरःकेण and उरःपेण, so also the णत्व may come by स्थानिवद्भाव in व्यूढोरस्केन and महोरस्केन and it is prevented by
+
+अनल्विधौ.
 
 **IV.**
 </details>
@@ -666,121 +660,115 @@ Do these letters have meaning or no?
 
 अर्थवन्तो वर्णाः धातुप्रातिपदिकप्रत्ययनिपातानाम् एकवर्णानामर्थदर्शनात्
 
-Letters have meaning, since there is meaning in one-lettered roots, stems, affixes and nipātus.
+Letters have meaning, since there is meaning in one-lettered roots, stems, affixes and nipātas.
 
-दृश्यन्ते—एति,
+अर्थवन्तो वर्णाः । कुतः ? धातुप्रातिपदिकप्रत्ययनिपातानामेकवर्णानामर्थदर्शनात् । धातव एकवर्णा अर्थवन्तो दृश्यन्ते – एति, * अध्येति, † अधीते + इति ।
 
-अर्थवन्तो वर्णाः । कुतः ? धातुप्रातिपदिकप्रत्ययनिपातानामेकवर्णानामर्थदर्शनात् । धातव एकवर्णा अर्थवन्तो दृश्यन्ते एति, * अध्येति, 1 अधीते । इति । प्रातिपदिकान्येकवर्णान्यर्थवन्ति– आभ्याम् एभिः, एषु । प्रत्यया एकवर्णा अर्थवन्तःऔपगवः, कापटवः । निपाता एकवर्णा अर्थवन्तः - अ अपेहि, इ इन्द्रं पश्य, उ उत्तिष्ठ, अ अपक्राम । धातुप्रातिपदिकप्रत्ययनिपातानामेकवर्णानामर्थदर्शनान्मन्यामहे अर्थवन्तो वर्णा इति
+प्रातिपदिकान्येकवर्णान्यर्थवन्ति — आभ्याम्, एभिः, एषु । प्रत्यया एकवर्णा अर्थवन्तःऔपगवः, कापटवः । निपाता एकवर्णा अर्थवन्तः - अ अपेहि, इ इन्द्रं पश्य, उ उत्तिष्ठ, अ अपक्राम । धातुप्रातिपदिकप्रत्ययनिपातानामेकवर्णानामर्थदर्शनान्मन्यामहे अर्थवन्तो वर्णा इति
 
-Letters have meaning. Why ? Since meaning is found in onelettered roots, stems, affixes and nipātas. One lettered roots having meaning are found. viz. पति, अध्येति, अधीते. One-lettered stems having meaning are found. viz. आभ्याम् एभिः, एषु। Onelettered affixes having meaning are found. viz. औपगवः, कापटवः. One-lettered nipātas having meaning are found. viz. अ अपेहि, इ इन्द्रं पश्य, उ उत्तिष्ठ, अ अपक्राम. We think that letters have meaning since one-lettered roots, stems, affixes and nipatas are found to have meaning.
+Letters have meaning. Why? Since meaning is found in onelettered roots, stems, affixes and nipātas. One-lettered roots having meaning are found. viz. एति, अध्येति, अधीते. One-lettered stems having meaning are found. viz. आभ्याम्, एभिः, एषु । Onelettered affixes having meaning are found. viz. औपगवः, कापटवः. One-lettered nipātas having meaning are found. viz. अ अपेहि, इ इन्द्रं पश्य, उ उत्तिष्ठ, अ अपक्राम. We think that letters have meaning since one-lettered roots, stems, affixes and nipātas are found to have meaning.
 
 वर्णव्यत्यये चार्थान्तरगमनात्
 
-On account of change in meaning by the change in letters. वर्णव्यत्यये च अर्थान्तरगमनान्मन्यामहे अर्थवन्तो वर्णा इति कूपः सूपो यूप इति — कूप इति सककारेण कश्चिदर्थो गम्यते, सूप इति ककारापाये सकारापजने चार्थान्तरं गम्यते, यूप इति ककारसकारापाये यकारोपजनेऽर्थान्तरं गम्यते । तेन मन्यामहे यः कूपे कूपार्थः स ककारस्य $ यः सूपे सूपार्थः स सकारस्य, यो यूपे यूपार्थः स यकारस्य इति
+On account of change in meaning by the change in letters.
 
-Root इण्. + Root क्.
+वर्णव्यत्यये च अर्थान्तरगमनान्मन्यामहे अर्थवन्तो वर्णा इति – कूपः सूपो यूप इति – कूप इति सककारेण कश्चिदर्थो गम्यते, सूप इति ककारापाये सकारोपजने चोर्थान्तरं गम्यते, यूप इति ककारसकारापाये यकारोपजनेऽर्थान्तरं गम्यते । तेन मन्यामहे यः कूपे कूपार्थः स ककारस्य § यः सूपे सूपार्थः स सकारस्य, यो यूपे यूपार्थः स यकारस्य इति
 
-+ Root इब्.
+* Root इण्. † Root इक्. + Root इड्.
 
-$ अन्येषां ग्रन्थाः सककारस्येति; त एवमाहुः सह ककारेण अर्थवत्ता इति (Pradipika)
+§ अन्येषां प्रन्थाः सककारस्येति; त एवमाहुः सह ककारेण अर्थवत्ता इति (Pradipika)
 
-We think that letters have meaning since meaning changes in words if one letter is replaced by another. viz. कृपः सूपः, यूपः. The word is seen to have one meaning when it is with ककार; another meaning is seen in the word सूपः where कृ is removed and is placed in its stead; and another meaning is seen in the word : where both and are removed and
-
-क् is placed instead. Therefore we think that the meaning of the word कूप is in its ककार, that of सूप is in its सकार and that of ग्रुप is in its पंकार.
-
-सू
+We think that letters have meaning since meaning changes in words if one letter is replaced by another. viz. कूपः, सुपः, यूपः. The word कूप: is seen to have one meaning when it is with ककार; another meaning is seen in the word सुप: where कू is removed and स् is placed in its stead; and another meaning is seen in the word यूप: where both कू and स् are removed and यू is placed instead. Therefore we think that the meaning of the word कूप is in its ककार, that of सूप is in its सकार and that of यूप is in its यंकार.
 
 वर्णानुपलब्धौ चानर्थगतेः
-
-स्
 
 On account of the absence of that meaning in the absence of one letter.
 
 वर्णानुपलब्धौ चानर्थगतेर्मन्यामहे अर्थवन्तो वर्णा इति-वृक्षः, ऋक्षः काण्डीरः, आण्डीरः - वृक्ष इति सवकारेण कश्चिदर्थो गम्यते, ऋक्ष इति वकारापाये सोऽर्थो न गम्यते । काण्डीर इति सककारेण कश्चिदर्थो गम्यते, आण्डीर इति ककारापाये सोऽर्थो न गम्यते
 
-We think that letters have meaning since, in the absence of one letter, that meaning is not found. viz. वृक्षः, ऋक्षःः काण्डीरः, आण्डीरः. The word वृक्ष is found to have a meaning when it is with the letter and when that letter is removed, the same meaning is not found in the word. The word काण्डीरः is found to have a meaning when it is with the letter and when that letter is removed, the same meaning is not found in the word आण्डीरः.
+We think that letters have meaning since, in the absence of one letter, that meaning is not found. viz. वृक्षः, ऋक्षः :
 
-किं तर्ह्यच्यते अनर्थगतेः इति, न साधीयो यत्रार्थस्य गतिर्भवति ?
+काण्डीरः, आण्डीरः. The word वृक्ष is found to have a meaning when it is with the letter वृ and when that letter is removed, the same meaning is not found in the word ऋक्षः. The word काण्डीर: is found to have a meaning when it is with the letter क and when that letter is removed, the same meaning is not found in the word आण्डीरः.
 
-Why is it said अनर्थगतेः ? Is not its meaning well understood ?
+किं तर्ह्यच्यते अनर्थगतेः इति, न साधीयो ह्यत्रार्थस्य गतिर्भवति ?
 
-एवं तर्हि इदं पठितव्यं स्यात् वर्णानुपलब्धौ चातदर्थगतेः इति
+Why is it said अनर्थगतेः ? Is not its meaning well understood?
 
-If 80, it should be read thus वर्णानुपलब्धौ चातदर्थगतेः
+एवं तर्हि इदं पठितव्यं स्मात् वर्णानुपलब्धौ चातदर्थगतेः इति
 
-किमिदम् अतदर्थगतेरिति :
+If so, it should be read thus वर्णानुपलब्धौ चातदर्थगतेः
+
+किमिदम् अतदर्थगतेरिति ?
 
 What is meant by अतदर्थगतेः ?
 
 तस्यार्थः तदर्थः, तदर्थस्य गतिः तदर्थगतिः, न तदर्थगतिः अतदर्थगतिः, अतदर्थगतेरिति । अथवा सोऽर्थः तदर्थः, तदर्थस्य गतिः तदर्थगतिः, न तदर्थगतिः अतदर्थगतिः, अतदर्थगतेरिति
 
-The word अतदर्थगतेः is taken to be the ablative case of अतदर्थगतिः which is the compound of न and तदर्थगतिः तदर्थगतिः is taken to be the tatpurusa compound of तदर्थ and गतिः, where तदर्थ is the compound of तस्य and अर्थः. Or अतदर्थगतेः is taken to be the ablative case of अतदर्थगतिः which is the compound of न and तदर्थगतिः तदर्थगतिः is taken to be the tatpurusa compound of तदर्थ and गतिः, where तदर्थ is the compound of सः and अर्थः
+The word अतदर्थगतेः is taken to be the ablative case of अतदर्थगतिः which is the compound of न and तदर्थगतिः तदर्थगतिः is taken to be the tatpuruṣa compound of तदर्थ and गतिः, where तदर्थ is the compound of तस्य and अर्थ: Or अतदर्थगतेः is taken to be the ablative case of अतदर्थगतिः which is the compound of न and तदर्थगतिः तदर्थगतिः is taken to be the tatpuruṣa compound of तदर्थ and गतिः, where तदर्थ is the compound of सः and अर्थ:
 
 स तर्हि तथा निर्देशः कर्तव्यः
 
 Then it should be read so.
 
-न कर्तव्यः ; उत्तरपदलोपोऽत्र द्रष्टव्यः तद्यथा उष्ट्रमुखमिव मुखम् अस्य उष्ट्रमुखः, खरमुखः । एवम् अतदर्थगतेः अनर्थगतेः इति
+न कर्तव्यः ; उत्तरपदलोपोऽत्र द्रष्टव्यः - तद्यथा उष्ट्रमुखमिव मुखम् अस्य उष्ट्रमुखः, खरमुखः । एवम् अतदर्थगतेः अनर्थगतेः इति
 
-No, it need not be read. Here it is to be construed that the following word has been dropped. Just as in the word उष्ट्र्मुखः whose विग्रहवाक्य is उष्ट्र मुखमिव मुखम् अस्य the word मुखम् after उष्टू is dropped and also in खरमुखः, so also in the word अनर्थगतेः the word a after a is dropped *.
+No, it need not be read. Here it is to be construed that the following word has been dropped. Just as in the word उष्ट्रमुखः whose विग्रहवाक्य is उष्ट्रमुखमिव मुखम् अस्य the word मुखम् after
 
-संघातार्थवत्वाच्च
+उष्ट्र is dropped and also in खरमुखः, so also in the word अनर्थगतेः the word तद् after अ is dropped *.
+
+संघातार्थवच्चाच्च
 
 On account of the collection having meaning.
 
-* नू between अ and अर्थगतेः should be taken as intervocalic.
+* न् between अ and अर्थगतेः should be taken as intervocalic.
 
-संघातार्थवत्त्वाच्च मन्यामहे अर्थवन्तो वर्णा इति, येषां संघाता अर्थवन्तः अबयवा अपि तेषाम् अर्थवन्तः । येषां ह्यवयवा अर्थवन्तः समुदाया अपि तेषां अर्थवन्तःतद्यथा, एकश्चक्षुष्मान् दर्शने समर्थः तत्समुदायश्च शतमपि समर्थम्; एकश्च तिलस्तैलदाने समर्थः तत्समुदायश्च खार्यपि तैलदाने समर्था; येषां पुनरवयवा अनर्थकाः समुदाया अपि तेषामनर्थकाः तद्यथा, एकोऽन्धो दर्शने असमर्थः तत्समुदायश्च शतमप्यसमर्थम्, एका च सिकता तैलदाने असमर्थ तत्समुदायश्च खारीशतमप्यसमर्थम्
+संघातार्थवत्त्वाच्च मन्यामहे अर्थवन्तो वर्णा इति, येषां संघातो अर्थवन्तः अवयवा अपि तेषाम् अर्थवन्तः । येषां ह्यवयवा अर्थवन्तः समुदाया अपि तेषां अर्थवन्तः - तद्यथा, एकश्चक्षुष्मान् दर्शने समर्थः तत्समुदायश्च शतमपि समर्थम्; एकश्च तिलस्तैलदाने समर्थः तत्समुदायश्च खार्यपि तैलदाने समर्था; येषां पुनरवयवा अनर्थकाः समुदाया अपि तेषामनर्थकाः – तद्यथा, एकोऽन्धो दर्शने असमर्थः तत्समुदायश्च शतमप्यसमर्थम्, एका च सिकता तैलदाने असमर्था तत्समुदायश्च खारीशतमप्यसमर्थम्
 
-We think that letters have meaning since their collection has meaning. If the collections of letters have meaning, their parts too, have meaning. If the parts have meaning, their wholes also have meaning. viz. If one man with eyes is able to see, a collection of hundred such men is able to see. If one gingelly seed is capable of giving oil, 64 marakkal of gingelly seed is capable of giving oil. If the parts have no meaning, their wholes also cannot have meaning, viz. If one blind man is not able to see, a collection of hundred such men cannot see; if one particle of sand cannot give oil, hundred khari of the same cannot give oil.
+We think that letters have meaning since their collection has meaning. If the collections of letters have meaning, their parts too, have meaning. If the parts have meaning, their wholes also have meaning, viz. If one man with eyes is able to see, a collection of hundred such men is able to see. If one gingelly seed is capable of giving oil, 64 marakkal of gingelly seed is capable of giving oil. If the parts have no meaning, their wholes also cannot have meaning. viz. If one blind man is not able to see, a collection of hundred such men cannot see; if one particle of sand cannot give oil, hundred khari of the same cannot give oil.
 
-यदि तर्हि इमे वर्णा अर्थवन्तः अर्थवत्कृतानि प्राप्नुवन्ति
+यदि तर्हि इमे वर्णा अर्थवन्तः अर्थवत्कृतानि प्राप्नुवन्ति +
 
-If then these letters have meaning, they will be operated upon by the rules which operate on those that have meaning.
+If then these letters have meaning, they will be operated upon by the rules which operate on those that have meaning. कानि ? What are they ?
 
-कानि! What are they ?
+अर्थवत्प्रातिपादिकम् इति प्रातिपदिकसंज्ञा, प्रातिपदिकात् इति स्वाद्युत्पत्तिः सुबन्तं पदम् इति पदसंज्ञा
 
-अर्थवत्प्रातिपदिकम् इति प्रातिपदिकसंज्ञा, प्रातिपदिकात् इति स्वाद्युत्पत्तिः
++ एतदुक्तं भवति - प्रयोगे अर्थवत्तायां सत्यां न दोषोऽस्ति, शास्त्रेषु किञ्चिद्विनश्यति
 
-सुबन्तं पदम् इति पदसंज्ञा
+(Pradipika)
 
-↑ एतदुक्तं भवति प्रयोगे अर्थवत्तायां सत्यां न दोषोऽस्ति, शास्त्रेषु किञ्चिद्विनश्यति (Pradipika)
+They will get the designation प्रातिपदिकम् by अर्थवत्प्रातिपदिकम्, will receive the case-suffixes after them by प्रातिपदिकात्.. and will get the designation पदम् by सुबन्तं पदम्
 
-They will get the designation प्रातिपदिकम् by अर्थवत्प्रातिपदिकम् will receive the case-suffixes after them by प्रातिपदिकात्.. and will get the designation पदम् by सुबन्तं पदम्
+तल को दोष: ?
 
-तत्र को दोषः ?
-
-What is the harm there?
+What is the harm there ?
 
 पदस्य इति नलोपाद्वीनि प्राप्नुवन्ति धनं वनम् इति
 
-The elision of and others will take place in the words and वनम् by the operation of पदस्य.
+The elision of न and others will take place in the words धनम् and वनम् by the operation of पदस्य.
 
 संघातस्यैकार्थ्यात् सुबभावो वर्णात्
 
 Collection having one meaning, absence of case-suffixes after letters.
 
-संघातस्य एकत्वमर्थ, तेन वर्णात्सुबुत्पत्तिर्न भविष्यति
+संघातस्य एकत्वमर्थी, तेन वर्णाल्मुबुत्पत्तिर्न भविष्यति
 
 Since the collection has one meaning, case-suffixes will not come after each letter.
 
-अनर्थकास्तु प्रतिवर्णमर्थानुपलब्धेः
+अनर्थकास्तु प्रतिवर्णमर्थानुपलब्धे:
 
 Letters, on the other hand, have no meaning since meaning is not had for every letter.
 
 अनर्थकास्तु वर्णाः । कुतः ? प्रतिवर्णमर्थानुपलब्धेः । न हि प्रतिवर्णमर्था उपलभ्यन्ते । किमिदं प्रतिवर्णमिति ? वर्ण वर्ण प्रति प्रतिवर्णम्
 
-Letters have no meaning. Why? Since meaning is not found for every letter. Meanings are not got for every letter. How. is प्रतिवर्णम् derived ? प्रतिवर्णम् is derived thus - वर्ण वर्णे प्रति.
+Letters have no meaning. Why? Since meaning is not found for every letter. Meanings, are not got for every letter. How is प्रतिवर्णम् derived ? प्रतिवर्णम् is derived thus - वर्ण वर्ण प्रति.
 
 वर्णव्यत्ययापायोपजनविकारेष्वर्थदर्शनात्
 
 Since the same meaning is present though there is metathesis, elision, augment or substitution of letters.
 
-वर्णव्यत्ययापायोपजन विकारेष्वर्थदर्शनान्मन्यामहे अनर्थका वर्णा इति । वर्णव्यत्यये कृतेस्तर्कः, कसेः सिकता, हिंसेः सिंहः ; वर्णव्यत्ययः नार्थव्यत्ययः । अपायो लोपः हतः, नन्ति, नन्तु, अन्नन्; वर्णापायो नार्थापायः । उपजन आगमःलविता, लवितुम् ; वर्णोपजनः नार्थोपजनः । विकार आदेशः - घातयति, घातकः; वर्णविकारो नार्थविकारः । यथैव वर्णव्यत्ययापायोपजनविकारा भवन्ति तद्वत् अर्थव्यत्ययापायोपजनविकारैर्भवितव्यम् न चेह तद्वत् । अतो मन्यामहे अनर्थका वर्णा इति
+वर्णव्यत्ययापायोपजनविकारेष्वर्थदर्शनान्मन्यामहे अनर्थका वर्णा इति । वर्णव्यत्यये – कृतेस्तर्कः, कसे: सिकता, हिंसे: सिंहः; वर्णव्यत्ययः नार्थव्यत्ययः । अपायो लोपः – हतः, घ्नन्ति, भ्रन्तु, अघ्नन्; वर्णापायो नार्थापायः । उपजन आगम:- लविता, लवितुम् ; वर्णोपजनः नार्थोपजनः । विकार आदेशः - घातयति, घातकः; वर्णविकारो नार्थविकारः । यथैव वर्णव्यत्ययापायोपजनविकारा भवन्ति तद्वत् अर्थव्यत्ययापायोपजनविकारैर्भवितव्यम् न चेह तद्वत् । अतो मन्यामहे अनर्थका वर्णा इति
 
-We think that letters have no meaning since the same meaning is found though there is metathesis, elision, augment or substitution of letters. In metathesis, तर्कः is from कृत्, सिकता is from
-
-कस् and ferg: is from fe; here is metathesis only of letters. and no change in meaning. अपाय means elision— viz. हतः, घ्नन्ति, घ्नन्तु, अघ्नन् Here is elision of letters and not of meaning. Here is only उपजन means augment viz. लविता, लवितुम्. augment of letters and not of meaning. विकार means आदेश viद, घातयति, घातकः. Here is only substitution of letters and not of meaning. As there is metathesis, elision, augment on substitution of letters, so should there be change, elision, augment and substitution in meaning. It is not so here. Hence we think that letters have no meaning.
+We think that letters have no meaning since the same meaning is found though there is metathesis, elision, augment or substitution of letters. In metathesis, is from कृत्, सिकता is from कस् and सिंह: is from हिंस्; here is metathesis only of letters and no change in meaning. अपाय means elision-viz. हतः, घ्नन्ति, भ्रन्तु, अघ्नन्. Here is elision of letters and not of meaning. उपजन means augment viz. लविता, लवितुम्. Here is only augment of letters and not of meaning. विकार means आदेश viz. घातयति, घातकः. Here is only substitution of letters and not of meaning. As there is metathesis, elision, augment on substitution of letters, so should there be change, elision, augment and substitution in meaning. It is not so here. Hence we think that letters have no meaning.
 
 उभयमिदं वर्णेषूक्तम्-अर्थवन्तोऽनर्थका इति च, किमत्र न्याय्यम् ?
 
@@ -790,9 +778,9 @@ Both has been said with regard to letters that they have meaning and that they h
 
 Both, says he.
 
-कुतः ? How?
+कुतः ? How ?
 
-स्वभावतः । तद्यथा— समानमीमानानां चाधीयानानां केचिदर्थेर्युज्यन्ते अपरे न ; न चेदानीं कश्चिदर्थवानिति कृत्वा सर्वैरर्थवद्भिः शक्यं भवितुम्, कश्चिद्वा अनर्थक इति कृत्वा सर्वैरनर्थकैः
+स्वभावतः । तद्यथा – समानमीहमानानां चाधीयानानां केचिदर्थैर्युज्यन्ते अपरे न; न चेदानीं कश्चिदर्थवानिति कृत्वा सर्वैरर्थबद्भिः शक्यं भवितुम्, कश्चिद्रा अनर्थक इति कृत्वा सर्वैरनर्थकैः
 
 By nature. For instance, of those persons who study equally with the same hope (of getting money), some get it and others do not.* Because one gets money, it is not necessary that all have got money and because one has not got money, it is not necessary that all have not got money.
 
@@ -804,41 +792,29 @@ If so, what are we to do here ?
 
 स्वाभाविकमेतत्
 
-Such single letters as stand as roots, affixes, stems and nipatas have meaning and the rest have no meaning. This is quite natural.
+Such single letters as stand as roots, affixes, stems and nipātas have meaning and the rest have no meaning. This is quite natural.
 
-कथं य एष भवता वर्णानामर्थवत्तायां हेतुरुपदिष्टः– अर्थवन्तो वर्णा धातुप्रातिपदिकप्रत्ययनिपातानामेकवर्णानामर्थदर्शनाद्वर्णव्यत्यये चार्थान्तरगमनाद्वर्णानुपलब्धौ चानर्थगतेः सङ्घातार्थवत्त्वाच इति ? सङ्घातान्तराण्येवैतान्येवजातीयकानि अर्थान्तरेषु वर्तन्ते, कूपः सूपो यूप इति । यदि हि वर्णव्यत्ययकृतमर्थान्तरगमनं स्यात् भूयिष्ठः कूपार्थः सुपे स्यात्, सूपार्थश्च कूपे, कूपाथश्च यूपे, यूपार्थश्च कूपे, सूपार्थश्च यूपे, यूपार्थश्च सूपे; यतस्तु खलु न किञ्चित्कूपस्य वा सूपे, सूपस्य वा कूपे, कूपस्य वा यूपे, यूपस्य वा
+कथं य एष भवता वर्णानामर्थवत्तायां हेतुरुपदिष्टः - अर्थवन्तो वर्णा धातुप्रातिपदिकप्रत्ययनिपातानामेकवर्णानामर्थदर्शनाद्वर्णव्यत्यये चार्थान्तरगमनाद्वर्णानुपलब्धौ चानर्थगतेः सङ्घातार्थवत्त्वाच्च इति ? सङ्घातान्तराण्येवैतान्येवंजातीयकानि अर्थान्तरेषु वर्तन्ते, कूपः सूपो यूप इति । यदि हि वर्णव्यत्ययकृतमर्थान्तरगमनं स्यात् सूयिष्ठः कूपार्थ: सूपे स्यात्, सूपार्थश्च कूपे, कूपाथश्च यूपे, यूपार्थश्च कूपे, सूपार्थश्च यूपे, यूपार्थश्च सूपे; यतस्तु खलु न + किञ्चित्कूपस्य वा सूपे, सूपस्य वा कूपे, कूपस्य वा यूपे, यूपस्य वा
 
-This sentence is interpreted also thus:-Of those who equally strive after (wealth), some get it and others do not; of those who equally study, some get the desired object and others do not.
+This sentence is interpreted also thus :-Of those who equally strive after (wealth), some get it and others do not; of those who equally study, some get the desired object and others do not.
 
-+ कथित् is another reading.
++ कश्चित् is another reading.
 
-कूपे, सूपस्य वा यूपे, यूपस्य वा सूपे, अतो मन्यामहे सङ्घातान्तराण्येवैतान्येवंजातीयकानि अर्थान्तरेषु वर्तन्ते इति इदं खल्वपि भवता वर्णानामर्थवत्तां ब्रुवता साधीयोऽनधकत्वं द्योतितं – यो हि मन्यते यः कूपे कूपार्थः स ककारस्य, यः सूपे सूपार्थः स सकारस्य, यो यूपे यूपार्थः स यकारस्येति, ऊपशब्दस्त्वस्यानर्थकः स्यात्
+कूपे, सूपस्य वा यूपे, यूपस्य वा सूपे, अतो मन्यामहे सङ्घातान्तराण्येवैतान्येवंजातीयकानि अर्थान्तरेषु वर्तन्ते इति; इदं खल्वपि भवता वर्णानामर्थवत्तां ब्रुवता साधीयोऽनर्थकत्वं द्योतितं – यो हि मन्यते यः कूपे कूपार्थ: स ककारस्य, यः सूपे सूपार्थ: स सकारस्य, यो यूपे यूपार्थ: स यकारस्येति, ऊपशब्दस्त्वस्यानर्थकः स्यात्
 
-What about the reasons enunciated by you to comprehend that letters have meaning - अर्थवन्तो वर्णाः.. सङ्घातार्थवस्वाच्च ? The words of the type कूपः, सूपः and यूपः are different letter smaller groups having different meanings. If the change in their meaning is due only to the change of a single letter, the major portion of the meaning of कूप should lie in सूप, that of
-
-सूप in कूप, that of कूप in that of यूप in कूप, that of सूप in ग्रूप and that of ग्रुप in सूप. Since there is nothing of the meaning of कूप in सूप, that of in कूप, that of कृप in that of ग्रुप
-
-यूप,
-
-सूप
-
-ग्रूप, in
-
-कूप, that of
-
-सूप in यूप and that of चूप in सूप, we think that these are different groups having different meanings. Even this has been very well suggested by you that letters have no meaning while proving that letters have meaning. He who thinks that the meaning of कूप is in ककार, that of सूप in सकार, and that of ग्रुप in यकार, has to decide that ऊप has no meaning.
-
-in,
+What about the reasons enunciated by you to comprehend that letters have meaning - अर्थवन्तो वर्णाः.. सङ्घातार्थवत्त्वाच्च ? The words of the type कूप:, सूप: and यूप: are different letter smaller groups having different meanings. If the change in their meaning is due only to the change of a single letter, the major portion of the meaning of कूप should lie in सूप, that of सूप in कूप, that of कूप in यूप, that of यूप in कूप, that of सूप in यूप and that of यूप in सूप. Since there is nothing of the meaning of कूप in सूप, that of सूप in कूप, that of कूप in यूप, that of यूप in कूप, that of सूप in यूप and that of यूप in सूप. we think that these are different groups having different meanings. Even this has been very well suggested by you that letters have no meaning while proving that letters have meaning. He who thinks that the meaning of कूप is in ककार, that of सूप in सकार, and that of यूप in यकार, has to decide that ऊप has no meaning.
 
 तत्रेदमपरिहृतं सङ्घातार्थवत्त्वाच्चेति
 
-There this—सङ्घातार्थवत्त्वाच्च – has been left unanswered.
+There this — सङ्घातार्थवत्त्वाच्च — has been left unanswered.
 
 एतस्यापि प्रातिपदिकसंज्ञायां परिहारं वक्ष्यति
 
-Answer for this also will be given later while dealing with प्रातिपदिकसंज्ञा *
+Answer for this also will be given later while dealing with
 
-The answer is this :दृष्टो यतदर्थेन गुणेन गुणिनोऽर्थभावः सुराजवत् रथाङ्गवच. It is seen that wholes have meaning unconnected with the meaning of the parts, as wine and chariot are unconnected with the quality of their parts.
+प्रातिपदिकसंज्ञा *
+
+* The answer is this:- दृष्टो द्यतदर्थेन गुणेन गुणिनोऽर्थभावः सुराजवत् रथाङ्गवग.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1105,53 +1081,49 @@ Concerning this as well, he will state under [the sūtra defining] the technical
 
 <details><summary>Subrahmanya Sastri</summary>
 
+It is seen that wholes have meaning unconnected with the meaning of the parts, as wine and chariot are unconnected with the quality of their parts.
+
 **V.**
 
-अइउण्, ऋलक, एओङ्, ऐऔच्
-
-प्रत्याहारेऽनुबन्धानां कथमज्ग्रहणेषु न
+अइउण्, ऋल्टक्, एओङ्, ऐऔच् प्रत्याहारेऽनुबन्धानां कथमज्ग्रहणेषु * न
 
 Why is the non-inclusion of anubandhas in the pratyāhāra अच् ?
 
-य एते अक्षु प्रत्याहारार्थी अनुबन्धाः क्रियन्ते एतेषामज्ग्रहणेन ग्रहणं कस्मान्न भवति ?
+य एते अक्षु प्रत्याहारार्था अनुबन्धाः क्रियन्ते एतेषामज्ग्रहणेन ग्रहणं कस्मान्न भवति ?
 
-Why are not the anubandhas (and) which are read in the sītras अइउण्, ऋलक्, एओङ् and पेऔच् to form प्रत्याहारः included under अच् ?
+Why are not the anubandhas (ण् कृ ङ् and च्) which are read in the sutras अइउण्, ऋल्टक्, एओङ् and ऐऔच् to form प्रत्याहारs included under अच् ?
 
 किं च स्यात् ?
 
-What if they are included?
+What if they are included ?
 
-दधि णकारीयति, मधु णकारीयति, इति इको यणचि इति यणादेशः प्रसज्येत इ and उ of दधि and मधु in दधि णकारीयति and मधु णकारीयति will respectively be replaced by and on the strength of the siifra इको यणचि.
+दधि णकारीयति, मधु णकारीयति, इति इको यणचि इति यणादेशः प्रसज्येत इ and उ of दधि and मधु in दधि णकारीयति and मधु णकारीयति will respectively be replaced by य् and च् on the strength of the sūtra इको यणचि.
 
 आचारात्
 
 By ācāra.
 
-किमिदमाचारात् !
+किमिदमाचारात् ?
 
 What is here meant by आचारात् ?
 
 आचार्याणामुपचारात् । नैतेष्वाचार्या अच्कार्याणि कृतवन्तः
 
-By the application of Acarya. †
+By the application of Acārya. † Acārya has not treated them as अच्.
 
-Acarya has not treated them as अच्·
+* अक्षु is another reading. It means अच्प्रत्याहारबोधकसूत्रेषु.
+
++ The Acārya here refers to the author of the sūtra नृपिमृषिकृषेः
 
 काश्यपस्य.
 
-अक्षु is another reading. It means अच्प्रत्याहारबोधकसूत्रेषु.
-
-f The Acārge here refers to the author of the satra तृषिमृषिकृषेः
-
-157अप्रधानत्वात्
+अप्रधानत्वात्
 
 On account of their secondary nature.
 
-अप्रधानत्वाच्च न खल्वप्येतेषां अक्षु
+अप्रधानत्वाच्च न खल्वप्येतेषां अक्षु प्राधान्येनोपदेशः क्रियते
 
-प्राधान्येनोपदेशः क्रियते
-
-Since they are secondary here, they are not read in these four sītras primarily.
+Since they are secondary here, they are not read in these four sūtras primarily.
 
 क तर्हि !
 
@@ -1159,55 +1131,59 @@ Where then are they read primarily ?
 
 हल्पु
 
-In the sītras which enable us to form the pratyāhāra हल्.
+In the sutras which enable us to form the pratyāhāra हल्.
 
-कुत एतत्
+कुत एतत् ?
 
 How is it so understood ?
 
 एषा ह्याचार्यस्य शैली लक्ष्यते, यत्तुल्यजातीयांस्तुल्यजातीयेषु उपदिशति, अचोऽक्षु, हलो हल्पु
 
-This is the procedure of Acarya that he reads the letters of the same family together. The vowels in the sutras forming the pratyāhāra and consonants in those forming the pratyāhāra हल्
+This is the procedure of Acarya that he reads the letters of the same family together. The vowels in the sutras forming the pratyāhāra अच् and consonants in those forming the pratyāhāra हल्.
 
 लोपश्च बलवत्तरः
 
 The elision is stronger.
 
-लोपः खल्वपि तावद्भवति
+लोप: खल्वपि तावद्भवति
 
-The elision (by the sītra तस्य लोपः) takes place before (the formation of प्रत्याहार by the sutra आदिरन्त्येन सहेता)
+The elision (by the sūtra तस्य लोप:) takes place before (the formation of प्रत्याहार by the sutra आदिरन्त्येन सहेता)
 
-ऊकालोऽजिति वा योगस्तत्कालानां यथा भवेत् । अचां ग्रहणमच्कार्य तेनैषां न भविष्यति ।।
+ऊकालोऽजिति वा योगस्तत्कालानां यथा भवेत् ।
 
-The sītra is split as ऊकालोऽच्, so that the designation अच् may come only to such sounds as have their quantity and so that it may not come to these.
+अचां ग्रहणमच्कार्य तेनैषां न भविष्यति ||
 
-अथवा योगविभागः करिष्यते, ऊकालोऽच्—उ ऊ उ३ इत्येवंकालोऽज्भवतिततः ह्रस्वदीर्घप्लुतः-ह्रस्वदीर्घप्लुतसंज्ञश्च भवति उकालोऽच्
+The sutra is split as ऊकालोऽच्, so that the designation अच् may come only to such sounds as have their quantity and so that it may not come to these.
+
+अथवा योगविभागः करिष्यते, ऊकालोऽच्-उ ऊ उ३ इत्येवंकालोऽभवतिततः ह्रस्वदीर्घप्लुतः - ह्रस्वदीर्घप्लुतसंज्ञश्च भवति ऊकालोऽच्
 
 Or the sutra is split thus ऊकालोऽच्, meaning that अच् is that which has the quantity of उ, ऊ and उ३ and then ह्रस्वदीर्घप्लुतः meaning that अच् having ऊकाल get the designation of ह्रस्व, दीर्घ and प्लुत.
 
-एवमपि कुक्कुट इत्यत्रापि प्राप्नोति
+एवमपि कुकुट इत्यत्रापि प्राप्नोति
 
-Even then the designation अन्त will come to क्क of कुकूट.
+Even then the designation अच् will come to कङ् of कुकुट.
 
 तस्मात् पूर्वोक्त एव परिहारः
 
 Hence the answer has already been given. *
 
-एष एवार्थः
+एष एवार्थ:
 
 The same is the conclusion.
 
-अपर आह
+अपर आह +
 
 Another says.
 
-हस्वादीनां वचनात् प्राग्यावत्तावदेव योगोऽस्तु । अच्कार्याणि यथा स्युस्तत्कालेष्वक्षु कार्याणि ॥
+हस्वादीनां वचनात् प्राग्यावत्तावदेव योगोऽस्तु ।
 
-Let the sītra be as it is before ह्रस्वदीर्घप्लुतः - so that the rules dealing with अच् may operate upon such अच् as have that quantity.
+अच्कार्याणि यथा स्युस्तत्कालेष्वक्षु कार्याणि ॥
 
-At the end of bhasya.
+Let the sutra be as it is before - ह्रस्वदीर्घप्लुतः — so that the rules dealing with अच् may operate upon such अच् as have that quantity.
 
-†This shows that Mahabhasyakara commented upon vārttikas of different authors, some of which were in sloka form.
+* At the end of ऐऔच् bhāṣya.
+
+↑ This shows that Mahābhāṣyakāra commented upon vārttikas of different authors, some of which were in śloka form.
 
 **VI.**
 </details>
@@ -1365,47 +1341,47 @@ This is the very meaning. Another says: Before the statement of "short, etc.", l
 
 अथ किमर्थम् अन्तःस्थानामप्सूपदेशः क्रियते * ?
 
-Now why are the semi-vowels so mentioned as to be operated upon by the siūtra अणुदित्सवर्णस्य चाप्रत्ययः.
+Now why are the semi-vowels so mentioned as to be operated upon by the sutra अणुदित्सवर्णस्य चाप्रत्ययः.
 
-इह सय्य्यन्ता सव्व्वत्सरः यल्ल्लोकम् तल्ऍलोकम् हात परसवर्णस्यासिद्धत्वात् अनुस्वारस्यैव द्विर्वचनम् । तत्र परस्य परसवर्णे कृते तस्य ययग्रहणेन ग्रहणात् पूर्वस्यापि परसवर्णो यथा स्यात्
+इह सर्यूयन्ता सर्वृवत्सरः यल्लैलोकम् तल्लैलोकम् इात परसवर्णस्यासिद्धत्वात् अनुस्वारस्यैव द्विर्वचनम् । तत्र परस्य परसवर्णे कृते तस्य ययूग्रहणेन ग्रहणात् पूर्वस्यापि परसवर्णो यथा स्यात् Since, in the examples सर्यूयन्ता सर्वृवत्सरः यल्लैलोकम्, तल्लैलोकम्, परसवर्ण (by the sutra अनुस्वारस्य ययि परसवर्ण:) is asiddha, the doubling will be to the anusevāra alone. When the second is made परसवर्ण there, the first too may be made परसवर्ण taking the second to be ययू.
 
-Since, in the examples सय्य्यन्ता सव्वँवत्सरः, यलोकम्, तल्लोकम्, परसवर्ण (by the sutra अनुस्वारस्य ययि परसवर्णः) is asiddha, the doubling will be to the anuseara alone. When the second is made परसवर्ण there, the first too may be made परसवर्ण taking the second to be यय्.
+नैतदस्ति प्रयोजनम् । वक्ष्यत्येतत् - द्विर्वचने परसवर्णत्वं सिद्धं वक्तव्यम्-इति ।
 
-नैतदस्ति प्रयोजनम् । वक्ष्यत्येतत्-द्विर्वचने परसवर्णत्वं सिद्धं वक्तव्यम् - इति । यावता सिद्धत्वमुच्यते परसवर्ण एव तावद्भवति
+यावता सिद्धत्वमुच्यते परसवर्ण एव तावद्भवति
 
-No, this is not the benefit. He is going to say that परसवर्णत्वं in the case of द्विर्वचन is to be considered सिद्ध. Since it is stated सिद्ध, परसवर्णत्व first takes place.
+No, this is not the benefit. He is going to say that परसवर्णत्वं in the case of द्विर्वचन is to be considered सिद्ध. Since it is stated सिद्ध. परंसवर्णत्व first takes place.
 
 परसवर्णे तर्हि कृते तस्य यर्ग्रहणेन ग्रहणाद्विर्वचनं यथा स्यात्
 
-If then queria is made, doubling will take place since it may be considered यर.
+If then परसवर्णत्व is made, doubling will take place since it may be considered यर.
 
 मा भूद् द्विर्वचनम्
 
 Let there be no doubling.
 
-* Cf. किमर्थमणुदित्सवर्णस्य इति णकारेण प्रत्याहारः क्रियते, यत्र अन्तस्था अप्यन्तर्भाव्यन्ते, न पुनञ्चकारेण प्रत्याहारः क्रियते (Pradipika).
+* cf. किमर्थमणुदित्सवर्णस्य इति णकारेण प्रत्याहारः क्रियते, यत्र अन्तस्था अप्यन्तभौव्यन्ते, न पुनश्चकारेण प्रत्याहारः क्रियते (Pradipikā).
 
-अजुदित्सवर्णस्येति कस्मान्न कृतमिति प्रश्नः (Kāiyata.)
+अजुदित्सवर्णस्येति कस्मान्न कृतमिति प्रश्नः (Kaiyata.) अण: सुष्टृपदेशः . . . अणूसु उपदेश इति तु नार्थ: (Nageśa).
 
-अणः सुष्ठुपदेशः.. अणमु उपदेश इति तु नार्थः ( Nāgāśa).
+ननु च भेदो भवति, सति द्विर्वचने त्रियकारकम्, असति द्विर्वचने द्वियकारकम्
 
-ननु च भेदो भवति, सति द्विर्वचने त्रियकारकम्, असति द्विर्वचने द्वियकारकम् Oh, difference will there be! When there is doubling, there will be three as and when there is no doubling, there will be only two यकार.
+Oh, difference will there be! When there is doubling, there will be three यकारs and when there is no doubling, there will be only two यकार8.
 
-नास्ति भेदः ; सत्यपि द्विर्वचने द्वियकारकमेव
+नास्ति भेदः; सत्यपि द्विर्वचने द्वियकारकमेव
 
-No, there is no difference; since even when there is doubling, there are only two यकारs.
+No, there is no difference; since even when there is doubling, there are only two यकार8.
 
-कथम् ! How ?
+कथम् ? How ?
 
 हलो यमां यमि लोपः इत्येवमेकस्य लोपेन भवितव्यम्
 
-One should be dropped on the operation of the sitra हलो यमां यमि लोपः
+One should be dropped on the operation of the sutra हलो यमां
 
-एवमपि भेदः; सति द्विर्वचने कदाचित् द्वियकारकं, कदाचित् त्रियकारकम् ; असति द्वियकारकमेव
+यमि लोपः एवमपि भेदः; सति द्विर्वचने कदाचित् द्वियकारकं, कदाचित् त्रियकारकम्; असति द्वियकारकमेव
 
-Even then there will be difference. When there is doubling, there will be sometimes three yakaras and sometimes two yakaras. If there is no doubling, there will be only two yakāras.
+Even then there will be difference. When there is doubling, there will be sometimes three yakāras and sometimes two yakāras. If there is no doubling, there will be only two yakāras.
 
-स एष कथं भेदो न स्यात्
+स एष कथं भेदो न स्यात् ?
 
 How will there be no such difference?
 
@@ -1419,11 +1395,11 @@ Let it be taken in that way wherein there will be no difference.
 
 अनुवर्तते विभाषा शरोऽचि यद्वारयत्ययं द्वित्वम्
 
-विभाषा follows since he prohibits doubling by the sītra शरोऽचि. यदयं शरोऽचि इति द्विर्वचनप्रतिषेधं शास्ति, तत् ज्ञापयत्याचार्योऽनुवर्तते
+विभाषा follows since he prohibits doubling by the sutra शरोऽचि.
 
-विभाषा इति
+यदयं शरोऽचि इति द्विर्वचनप्रतिषेधं शास्ति, तत् ज्ञापयत्याचार्योऽनुवर्तते विभाषा इति
 
-Since he prohibits doubling by the siūtra शरोऽचि, ācārya suggests that विभाषा follows.
+Since he prohibits doubling by the sutra शरोऽचि, Acarya suggests that विभाषा follows.
 
 कथं कृत्वा ज्ञापकम् ?
 
@@ -1431,33 +1407,35 @@ On what interpertation will it become ज्ञापक ?
 
 नित्ये हि तस्य लोपे प्रतिषेधार्थो न कश्चित् स्यात्
 
-If the lopa is nitya, there will be no use of prohibition.
+If the lōpa is nitya, there will be no use of prohibition.
 
-यदि नित्यो लोपः स्यात् प्रतिषेधवचनमनर्थकं स्यात् । अस्त्वत्र द्विर्वचनं, झरो झरि सवर्णे इति लोपो भविष्यति । पश्यति त्वाचार्यः विभाषा स लोप इति ; ततो द्विर्वचनप्रतिषेधं शास्ति
+यदि नित्यो लोपः स्यात् प्रतिषेधवचनमनर्थकं स्यात् । अस्त्वत्र द्विर्वचनं, झरो झरि सवर्णे इति लोपो भविष्यति । पश्यति त्याचार्य: विभाषा स लोप इति; ततो द्विर्वचनप्रतिषेधं शास्ति
 
-If the elision is nitya, the sutra enjoining prohibition will be of no use. Let there be doubling. Elision takes place by the sutra झरो झरि सवर्णे ācārya sees that the elision is optional and so reads the sutra prohibiting doubling.
+If the elision is nitya, the sutra enjoining prohibition will be of no use. Let there be doubling. Elision takes place by the sutra झरो झरि सवर्णे. Acarya sees that the elision is optional and so reads the sutra prohibiting doubling.
 
 नैतदस्ति ज्ञापकम् । नित्येऽपि तस्य लोपे स प्रतिषेधोऽवश्यं वक्तव्यः, यदेतद् अचो रहाभ्यां इति द्विर्वचनं लोपापवादः स विज्ञायते
 
-No, this is not a ज्ञापक; for the sūtra of prohibition need be mentioned even when the elision is nitya since the doubling enjoined by the siitra अचो रहाभ्याम् is considered to be the अपवाद to the लोप.
+No, this is not a ज्ञापक; for the sutra of prohibition need be mentioned even when the elision is nitya since the doubling enjoined by the sutra अचो रहाभ्याम् is considered to be the
 
-कथम् ! How ?
+अपवाद to the लोप.
 
-यर इत्युच्यते, एतावन्तश्च यरः यदुत झरो वा यमो वा । यदि चात्र लोपः
+कथम् ? How ?
 
-स्यात् द्विर्वचनमनर्थकं स्यात्
+यर इत्युच्यते, एतावन्तश्च यरः यदुत झरो वा यमो वा । यदि चात्र लोपः स्यात् द्विर्वचनमनर्थकं स्यात्
 
-यरः is said; both झरः and यमः are यरः. If there is elision here, doubling will be of no use.
+यर: is said; both झर: and यम: are यर:. If there is elision here, doubling will be of no use.
 
 किं तर्हि तयोर्योगयोरुदाहरणम् ?
 
 What then are the examples for those two sutras?
 
-यदकृते द्विर्वचने त्रिव्यञ्जनः संयोगः-प्रत्तम् अवत्तम् आदित्य्यः । इहेदानीं कर्ता हर्ता इति द्विर्वचनसामर्थ्याल्लोपो न भवति । एवमिहापि लोपो न स्यात् कर्षति वर्षति इति । तस्मान्नित्येऽपि लोपे अवश्यं स प्रतिषेधो वक्तव्यः
+यदकृते द्विर्वचने त्रिव्यञ्जनः संयोगः - प्रत्तम् अवत्तम् आदित्यः । इहेदानीं कर्ता हर्ता इति द्विर्वचनसामर्थ्यालोपो न भवति । एवमिहापि लोपो न स्यात् कर्षति वर्षति इति । तस्मान्नित्येऽपि लोपे अवश्यं स प्रतिषेधो वक्तव्यः
 
-Where, in the absence of doubling, there are three consonants together viz. प्रत्तम् अवत्तम् आदित्ययः. Here now in the examples कर्ता and हर्ता there is no elision on the strength of the enjoining of doubling. So also here in the examples कर्षति and वर्षति there is no elision. Hence even when the elision is nitya, that prohibition should needs be said.
+Where, in the absence of doubling, there are three consonants together viz. प्रत्तम् अवत्तम् आदित्यः. Here now in the examples कर्ता and हर्ता there is no elision on the strength of the enjoining of doubling. So also here in the examples कर्षति and वर्षति there is no elision. Hence even when the elision is nitya, that prohibition should needs be said.
 
 तदेतदत्यन्तं सन्दिग्धं वर्तते आचार्याणां विभाषा अनुवर्तते न वेति
+
+Hence it is extremely doubtful whether विभाषा is taken to follow or not.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

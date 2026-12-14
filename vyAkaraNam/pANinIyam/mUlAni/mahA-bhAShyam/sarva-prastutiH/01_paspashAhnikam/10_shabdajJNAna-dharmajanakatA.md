@@ -14,17 +14,15 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-एकः शब्दः सम्यग् ज्ञातः शास्त्रान्वितः सुप्रयुक्तः स्वर्गे लोके कामधुग् भवति, where it is doubtful whether the importance is upon jñana or prayoga.
+किं पुनः शब्दस्य ज्ञाने धर्मः आहोस्वित् प्रयोगे?
 
-किं पुनः शब्दस्य ज्ञाने धर्मः आहोस्वित् प्रयोगे ?
+* Nāgōjibhaṭṭa says that jñāna may be considered important and prayoga accessory, as jñāta is read first in the s'ruti or jñāna may be considered accessory to prayoga, since all jñanas except ātma-jñāna are needed only for application.
 
-Nagōjibhatta says that jñana may be considered important and prayoga accessory, as jñata is read first in the s'ruti or jñana may be considered accessory to prayoga, since all jñanas except atma-jñāna are needed only for application.
-
-Does merit-accrue from the knowledge of correct words or from the use of correct words?
+Does merit accrue from the knowledge of correct words or from the use of correct words?
 
 कश्चात्र विशेषः ?
 
-What is the difference here?
+What is the difference here ?
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -84,23 +82,17 @@ Just as there is merit in the knowledge of correct words, even so there is also 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-ज्ञाने धर्म इति चेत्तथा अधर्मः
-
-ज्ञाने धर्म इति चेतथाधर्मोऽपि प्राप्नोति । यो हि शब्दाञ्जानाति अपशब्दानप्यसौ जानाति । यथैव शब्दज्ञाने धर्मः एवमपशब्दज्ञानेऽप्यधर्मः ॥
+ज्ञाने धर्म इति चेत्तथा अधर्मः ज्ञाने धर्म इति चेत्तथाधर्मोऽपि प्राप्नोति । यो हि शब्दाज्ञानाति अपशब्दानप्यसौ जानाति । यथैव शब्दज्ञाने धर्मः एवमपशब्दज्ञानेऽप्यधर्मः ॥
 
 If merit accrues from knowledge, so also will demerit. If it is considered that merit accrues from knowledge, demerit also will accrue; for he who knows correct words knows their corruptions also; as merit accrues from the knowledge of correct words, so also will demerit accrue from that of their corruptions.
 
-अथवा भूयानधर्मः प्राप्नोति । भूयांसो अपशब्दाः, अल्पीयांसः शब्दाः । एकैकस्य शब्दस्य बहवोऽपभ्रंशाः तद्यथा गौरित्यस्य गावी गोणी गोता गोपोतलिका इत्येवमादयोऽपभ्रंशाः ||
+अथवा भूयानधर्मः प्राप्नोति । भूयांसो खपशब्दाः, अल्पीयांसः शब्दाः । एकैकस्य शब्दस्य बहवोऽपभ्रंशाः – तद्यथा गौरित्यस्य गावी गोणी गोता गोपोतलिका इत्येवमादयोऽपभ्रंशाः ॥
 
-Or greater demerit will accrue; for greater in number are the corruptions and smaller in number are correct words. For every correct word there are many corruptions. viz. गावी, गोणी, गोता, गोपोतलिका etc., are the corrupt forms of one single word :
+Or greater demerit will accrue; for greater in number are the corruptions and smaller in number are correct words. For every correct word there are many corruptions. viz. गावी, गोणी, गोता, गोपोतलिका etc., are the corrupt forms of one single word गौः
 
-आचारे नियमः
+आचारे नियमः आचारे पुनर्ऋषिर्नियमं वेदयते-तेऽसुरा हेऽलयो हेऽलय इति कुर्वन्तः पराबभूवुः इति
 
-इति
-
-आचारे पुनर्ऋषिर्नियमं वेदयते—तेऽसुरा हेऽलयो हेऽलय इति कुर्वन्तः पराबभूवुः
-
-Injunction in use; Vēda suggests injunction by the statement तेऽसुरा...पराबभूवुः (Those Asuras met with disaster by using हेऽलयो हेऽलयः)
+Injunction in use; Veda suggests injunction by the statement तेऽसुरा... पराबभूवुः (Those Asuras met with disaster by using हेऽलयो हेऽलयः)
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -193,9 +185,7 @@ If merit is in usage, the whole world would be endowed with prosperity.
 
 If so, let the merit accrue from prayoga.
 
-प्रयोगे सर्वलोकस्य
-
-यदि प्रयोगे धर्मः सर्वो लोकोऽभ्युदयेन युज्येत
+प्रयोगे सर्वलोकस्य यदि प्रयोगे धर्मः सर्वो लोकोऽभ्युदयेन युज्येत
 
 If it is from prayoga, it will be of the whole world. If merit accrues from prayoga, the whole world will get merit.
 
@@ -203,7 +193,7 @@ If it is from prayoga, it will be of the whole world. If merit accrues from pray
 
 Why should you be envious if the whole world get merit?
 
-न खलु कश्चिन्मत्सरः । प्रयत्नानर्थक्यं तु भवति । फलवता च नाम प्रयत्नेन भवितव्यम् । न च प्रयत्नः फलाद्व्यतिरेच्यः ॥
+न खलु कश्चिन्मत्सरः । प्रयत्नानर्थक्यं तु भवति । फलवता च नाम प्रयत्नेन भवितव्यम् । न च प्रयत्नः फलाद्व्यतिरेच्यः ||
 
 There is no envy. The effort will be fruitless. It is indeed necessary that every effort should bear fruit. Effort should not be deprived of fruit.
 
@@ -211,7 +201,7 @@ There is no envy. The effort will be fruitless. It is indeed necessary that ever
 
 Oh! Only those who have worked in grammar make use of words very correctly and hence only they can very well meet with merit.
 
-व्यतिरेकोऽपि वै लक्ष्यते दृश्यन्ते हि कृतप्रयत्नाश्चाप्रवीणाः, अकृतप्रयत्नाश्च प्रवीणाः तत्र फलव्यतिरेकोऽपि स्यात्
+व्यतिरेकोऽपि वै लक्ष्यते-हश्यन्ते हि कृतप्रयत्नाश्चाप्रवीणाः, अकृतप्रयत्नाश्च प्रवीणाः ; तत्र फलव्यतिरेकोऽपि स्यात्
 
 Reverse also is seen; It is seen that those who have worked in grammar are not able to use correct words and those who have not worked at it are able to use correct words. Hence the fruit also will be reversed.
 </details>
@@ -312,29 +302,29 @@ What then? Prosperity lies in usage preceded by the systematic treatise; this is
 
 <details><summary>Subrahmanya Sastri</summary>
 
-एवं तर्हि नापि ज्ञाने एवं धर्मः, नापि प्रयोग एव ।
+एवं तर्हि नापि ज्ञाने एव धर्मः, नापि प्रयोग एव ।
 
 If so, there is no merit in the knowledge alone nor in the application alone.
 
-किं तर्हि ? Where then ?
+किं तर्हि ?
 
-शास्त्रपूर्वके प्रयोगेऽभ्युदयस्तत्तुल्यं वेदशब्देन
+Where then ?
 
-शास्त्रपूर्वकं यः शब्दान् प्रयुङ्क्ते सोऽभ्युदयेन युज्यते ; तत्तुल्यं वेदशब्देन । वेदशब्दा अप्येवमभिवदन्ति 'योऽग्निष्टोमेन यजते य उ चैनमेवं वेद' 'योऽग्नि नाचिकेतं चिनुते य उ चैनमेवं वेद ' ॥
+शास्त्रपूर्वके प्रयोगेऽभ्युदयस्तत्तुल्यं वेदशब्देन शास्त्रपूर्वकं यः शब्दान् प्रयुङ्क्ते सोऽभ्युदयेन युज्यते; तत्तुल्यं वेदशब्देन ।
 
-Merit only from the prayoga after the study of grammar and it is similar to the sacrifices signified by the Vedic expressions. He who makes use of words after the study of grammar meets with merit. It is similar to those which are signified by Vedic expressions. They say thus:-He who performs Agniṣṭoma and knows how it should be done; he who performs Naciketacayana and knows how it should be done.
+वेदशब्दा अप्येवमभिवदन्ति 'योऽग्निष्टोमेन यजते य उ चैनमेवं वेद' 'योऽग्नि नाचिकेतं चिनुते य उ चैनमेवं वेद' ||
 
-अपर आह तत्तुल्यं वेदशब्देनेति — यथा वेदशब्दा नियमपूर्वमधीताः फलवन्तो भवन्त्येवं यः शास्त्रपूर्वकं शब्दान् प्रयुङ्क्ते सोऽभ्युदयेन युज्यत इति
+Merit only from the prayoga after the study of grammar and it is similar to the sacrifices signified by the Vedic expressions. He who makes use of words after the study of grammar meets with merit. It is similar to those which are signified by Vedic expressions. They say thus:-He who performs Agnistōma and knows how it should be done; he who performs Nācikētacayana and knows how it should be done.
 
-Another interprets the expression tat tulyam veda-sabdēna thus:-As the Vedic texts studied according to the enjoined rules are fruitful, so also he who makes use of words after studying grammar meets with merit.
+अपर आह तत्तुल्यं वेदशब्देनेति – यथा वेदशब्दा नियमपूर्वमधीताः फलवन्तो भवन्त्येवं यः शास्त्रपूर्वकं शब्दान् प्रयुङ्क्ते सोऽभ्युदयेन युज्यत इति
 
-From the above it is clear that, according to the Vārttikakāra, merit accrues only from prayoga preceded by
+Another interprets the expression tat tulyam veda-sabdêna thus:-As the Vedic texts studied according to the enjoined rules are fruitful, so also he who makes use of words after studying grammar meets with merit.
 
-• Vedas'abdah is split in two ways : (1) Vedal sabdah (bodhakal, pramānam vā) yasya soly and (2) Vida's cāsāu sabdasca.
+From the above it is clear that, according to the Vārttikakara, merit accrues only from prayoga preceded by
 
-vyakaranadhyayana.
+* Vēdas' abdaḥ is split in two ways: (1) Vēdaḥ śabdah (bodhakaḥ, pramāṇam vā) yasya saḥ and (2) Vēdas cāsāu śablaśca.
 
-Mahabhaṣyakāra seems to differ from him and hence opens the same topic again.
+vyākaraṇādhyayana. Mahābhāṣyakāra seems to differ from him and hence opens the same topic again.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -418,35 +408,41 @@ Furthermore, that which is neither enjoined nor prohibited leads neither to faul
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अथवा पुनरस्तु ज्ञान एवं धर्म इति
+अथवा पुनरस्तु ज्ञान एव धर्म इति
 
 Or let the merit accrue only from knowledge.
 
 ननु चोक्तम् ज्ञाने धर्म इति चेत्तथाधर्म इति
 
-Was it not said that if dharma is from jñana, adharma will similarly accrue?
+Was it not said that if dharma is from jñāna, adharma will similarly accrue?
 
-नैष दोषः, शब्दप्रमाणका वयम् यच्छन्द आह तदस्माकं प्रमाणम् । शब्दश्य शब्दज्ञाने धर्ममाह, नापशब्दज्ञानेऽधर्मम् । यच्च पुनरशिष्टाप्रतिषिद्धं नैव तद् दोषाय भवति, नाभ्युदयाय । तद्यथा हिक्कितहसितकण्डूयितानि नैव दोषाय भवन्ति नाभ्युदयाय ॥
+नैष दोषः, शब्दप्रमाणका वयम्, यच्छब्द आह तदस्माकं प्रमाणम् । शब्दश्च शब्दज्ञाने धर्ममाह, नापशब्दज्ञानेऽधर्मम् । यच्च पुनरशिष्टाप्रतिषिद्धं नैव तद् दोषाय भवति, नाभ्युदयाय । तद्यथा हिक्कितहसितकण्डूयितानि नैव दोषाय भवन्ति नाभ्युदयाय ||
 
-No, this harm will never be. We have sabda for our authority; whatever sabda says is authority for us; sabda says that merit accrues from the knowledge of words and it does not say that demerit accrues from the knowledge of corrupt words. That which is neither enjoined nor forbidden produces neither merit nor demerit viz, hiccough, laugh, and scratching produce neither demerit nor merit.
+No, this harm will never be. We have śabda for our authority; whatever śabda says is authority for us; śabda says that merit accrues from the knowledge of words and it does not say that demerit accrues from the knowledge of corrupt words. That which is neither enjoined nor forbidden produces neither merit nor demerit viz., hiccough, laugh, and scratching produce neither demerit nor merit.
 
-अथवा अभ्युपाय एवापशब्दज्ञानं शब्दज्ञाने । यो अपशब्दाञ्जानाति शब्दानप्यसौ जानाति । तदेवं ज्ञाने धर्म इति ब्रुवतोऽर्थादापन्नं भवति - ' अपशब्दज्ञानपूर्वके शब्दज्ञाने धर्मः' इति
+अथवा अभ्युपाय एवापशब्दज्ञाने शब्दज्ञाने । यो अपशब्दाज्ज्ञानाति शब्दानप्यसौ जानाति । तदेवं ज्ञाने धर्म इति ब्रुवतोऽर्थादापन्नं भवति – 'अपशब्दज्ञानपूर्वके शब्दज्ञाने धर्म: ' इति
 
 Or the knowledge of corrupt forms of words leads to that of correct ones; he who knows the corrupt forms knows the correct ones also. Hence the statement of him who says that knowledge gives merit leads of its own accord to the inference that knowledge of correct words preceded by that of corrupt forms gives merit.
 
-“अथवा, कूपखानकवदेतद्भविष्यति तद्यथा, कूपखानकः कूप खनन् यद्यपि मृदा पांसुभिधावकीर्णो भवति, सोऽप्सु संजातासु तत एव तं गुणमासादयति, येन च स दोषो निर्हण्यते, भूयसा चाभ्युदयेन योगो भवति । एवमिहापि यद्यप्यपशब्दज्ञानेऽधर्मस्तथापि यस्त्वसौ शब्दज्ञाने धर्मस्तेन च स दोषो निर्घानिष्यते, भूयसा चाभ्युदयेन योगो भविष्यति ॥
+अथवा, कूपखानकबदेतद्भविष्यति – तद्यथा, कूपखानकः कूपं खनन् यद्यपि मृदा पांसुभिश्चावकीर्णो भवति, सोऽप्सु संजातासु तत एव तं गुणमासादयति, येन च स दोषो निर्हण्यते, भूयसा चाभ्युदयेन योगो भवति । एवमिहापि यद्यप्यपशब्दज्ञानेऽधर्मस्तथापि यस्त्वसौ शब्दज्ञाने धर्मस्तेन च स दोषो निर्धानिष्यते, भूयसा चाभ्युदयेन योगो भविष्यति ॥
 
 Or this may be like a well-sinker. A well-sinker, though he is stuck in the mud and is covered with dust in the process of sinking the well, gets himself rid of the mud and dust with the water as soon as he reaches it, and gets plenty of good from it. So also here even though demerit accrues from the knowledge of corrupt words, yet merit accrues from that of correct ones, which destroys the effect of the former and leads to much good.
 
-यदप्युच्यते आचारे नियमः इति याज्ञे कर्मणि स नियमोऽन्यत्रानियमः । एवं हि श्रूयते — यर्वाणस्तर्वाणो नाम ऋषयो बभूवुः प्रत्यक्षधर्माणः परापरज्ञाः विदितवेदितव्या अधिगतयाथातथ्याः ते तत्रभवन्तो यद्वानस्तद्वान इति प्रयोक्तव्ये यर्वाणस्तर्वाण इति प्रयुञ्जते, याज्ञे पुनः कर्मणि नापभाषन्ते । तैः पुनरसुरैर्याज्ञे कर्मण्यपभाषितम्, ततस्ते परा-
+यदप्युच्यते आचारे नियमः इति याज्ञे कर्मणि स नियमोऽन्यत्रानियमः । एवं हि श्रूयते – यर्वाणस्तर्वाणो नाम ऋषयो बभूवुः प्रत्यक्षधर्माणः परापरज्ञाः विदितवेदितव्या अधिगतयाथातथ्याः - ते तत्रभवन्तो यद्वानस्तद्वान इति प्रयोक्तव्ये यर्वाणस्तर्वाण इति प्रयुञ्जते, याज्ञे पुनः कर्मणि नापभाषन्ते । तैः पुनरसुरैर्याज्ञे कर्मण्यपभाषितम्, ततस्ते पराभूताः ।
 
-भूताः ।
-
-As regards the statement acare niyamah, it should be taken that the niyama holds only to sacrifice so that there may be aniyama elsewhere. For it is mentioned in the Vedas that the revered sages named Yarvana and Tarvana who could see everything with their mind's eye, who could distinguish the infinite and finite, who had śravana, manana and nididhyasana of atman and who had become one with paramatman used the words yarvanah and tarvanah instead of yadvanal and tadvanah (in ordinary conversation) and pro-
+As regards the statement acāre niyamah, it should be taken that the niyama holds only to sacrifice so that there may be aniyama elsewhere. For it is mentioned in the Vedas that the revered sages named Yarvana and Tarvāna who could see everything with their mind's eye, who could distinguish the infinite and finite, who had śravana, manana and nididhyāsana of ātman and who had become one with paramatman used the words yarvāṇah and tarvāṇah instead of yadvāṇah and tadvāṇah (in ordinary conversation) and pro-
 
 * This line of argument is taken on the maxim तुष्यतु दुर्जनः nounced the correct words in sacrifices. Those asuras, on the other hand, pronounced corrupt words in sacrifices and hence met with disaster.
 
-Here it should be noted that the Vārttikakára and the Mahābhāṣyakara differ in their views on this topic. The former decides that one gets merit only when he uses correct words (in sacrifices and elsewhere) knowing them as such through his study of grammar. Hence the mere study of grammar does not bear any fruit and only those who have studied grammar and make correct use of them can get dharma. But on the other hand Mahabhāṣyakāra decides that the study of grammar brings dharma (:) and only correct words should be used in sacrifices whether they have studied grammar or not (याज्ञे कर्मणि नियमः)
+Here it should be noted that the Vārttikakāra and the Mahābhāṣyakāra differ in their views on this topic. The former decides that one gets merit only when he uses correct words (in sacrifices and elsewhere) knowing them as such through his study of grammar. Hence the mere study of grammar does not bear any fruit and only those who have studied grammar and make correct use of them can get dharma. But on the other hand Mahābhāṣyakāra decides that the study of grammar brings dharma (शाने धर्मः) and only correct words should be used in sacrifices whether they have studied grammar or not (याज्ञे कर्मणि नियमः)
+
+**VIII.**
+
+In the first vārttika, the statement शास्त्रेण धर्मनियम: is found. There the word denotes व्याकरण. This is evident from the following statements of Mahābhāṣyakāra रक्षार्थं वेदा-
+
+नामध्येयं व्याकरणम्, तस्मादध्येयं व्याकरणम्, न चान्तरेण व्याकरणम्, किं पुनरिदं व्याकरणमेवाधिजिगांसमानेभ्यः, व्याकरणं स्माधीयते, अनर्थकं व्याकरणम् etc.
+
+Now begins the the discussion on the meaning of the word vyakaraṇa.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

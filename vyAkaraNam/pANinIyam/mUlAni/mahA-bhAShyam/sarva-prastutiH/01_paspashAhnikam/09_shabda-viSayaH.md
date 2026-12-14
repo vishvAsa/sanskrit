@@ -15,11 +15,9 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अस्त्यप्रयुक्तः-
+अस्त्यप्रयुक्तःसन्ति वै शब्दा अप्रयुक्ताः ; तद्यथा, ऊष तेरं चक्र पेच इति ।
 
-सन्ति वै शब्दा अप्रयुक्ताः ; तद्यथा, ऊष तेरे चक्र पेच इति ।
-
-Is but not current-there are evidently words which are not current ; viz, ūsa, tera, cakra, peca.
+Is but not current there are evidently words which are not current; viz, 1sa, tēra, cakra, péca.
 
 किमतो यत्सन्त्यप्रयुक्ताः ? What if there are words not current ?
 </details>
@@ -89,29 +87,29 @@ To say that they exist and are unused is contradictory.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-प्रयोगाद्धि भवाञ्छब्दानां साधुत्वमध्यवस्यति । य इदानीम् अप्रयुक्ताः नामी साधवः स्युः । इदं तावद्विप्रतिषिद्धम् - यदुच्यते सन्ति वै शब्दा अप्रयुक्ता इति, यदि सन्ति नाप्रयुक्ताः, अथाप्रयुक्ता न सन्ति सन्ति च अप्रयुक्ताश्चेति विप्रतिषिद्धम् ॥
+प्रयोगाद्धि भवाञ्छब्दानां साधुत्वमध्यवस्यति । य इदानीम् अप्रयुक्ताः नामी साधवः स्युः । इदं तावद्विप्रतिषिद्धम् – यदुच्यते सन्ति वै शब्दा अप्रयुक्ता इति —, यदि सन्ति नाप्रयुक्ताः, अथाप्रयुक्ता न सन्ति, सन्ति च अप्रयुक्ताश्चेति विप्रतिषिद्धम् ||
 
 For only from usage you determine the correctness of words. Those which are not now in usage cannot be correct. This is at first contradictory to say that there are words but they are not in usage; if they are, they cannot have fallen out of use, and if they have fallen out of use, they cannot exist; they exist but they are not in use is contradictory.
 
-प्रयुञ्जान एवं खलु भवानाह सन्ति शब्दा अप्रयुक्ता इति कश्चेदानीमन्यो
-
-भवज्जातीयकः पुरुषः शब्दानां प्रयोगे साधुः स्यात् ?
+प्रयुञ्जान एव खलु भवानाह सन्ति शब्दा अप्रयुक्ता इति; कश्चेदानीमन्यो भवज्जातीयकः पुरुषः शब्दानां प्रयोगे साधुः स्यात् ?
 
 You use the words and say at the same time that they are out of use. Who else of your type can make correct use of words?
 
-नैतद्विप्रतिषिद्धम् — सन्तीति तावद् ब्रूमः * यदेतान् शास्त्रविदः शास्त्रेणानुविदधते । अप्रयुक्ता इति ब्रूमः, यल्लोके अप्रयुक्ता इति । यदप्युच्यते कथेदानीमन्यो भवज्जातीयकः पुरुषः शब्दानां प्रयोगे साधुः स्यादिति, नमोऽस्माभिरप्रयुक्ता इति ।
+नैतद्विप्रतिषिद्धम् – सन्तीति तावद् ब्रूमः, * यदेतान् शास्त्रविदः शास्त्रेणानुविद्धते ।
+
+अप्रयुक्ता इति ब्रूमः, यलोके अप्रयुक्ता इति । यदप्युच्यते कश्चेदानीमन्यो भवज्जातीयकः पुरुषः शब्दानां प्रयोगे साधुः स्यादिति, न ब्रूमोऽस्माभिरप्रयुक्ता इति ।
 
 This is not contradictory; we first say that they exist since they are formed from the rules of grammar; then
 
-Note the use of the plural by the pupil. This shows that he has lost his balance.
+* Note the use of the plural by the pupil. This shows that he has lost his balance.
 
 we say that they are not in use since they are not used in the world. As regards the statement-who else of your type can make correct use of words?-we do not say that they are not used by us.
 
-किं तर्हि ? What then?
+किं तर्हि ? What then ?
 
-लोके अप्रयुक्ता इति. They are not made use of in the world.
+लोके अप्रयुक्ता इति. They are not made use of in the world. ननु च भवानप्यभ्यन्तरो लोके ? Are not you one in the world?
 
-ननु च भवानप्यभ्यन्तरो लोके ? Are not you one in the world ? अभ्यन्तरोऽहं लोके, न त्वहं लोकः । I am one in the world, but not the whole world. *
+अभ्यन्तरोऽहं लोके, न त्वहं लोकः । I am one in the world, but not the whole world.*
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -213,23 +211,17 @@ If it be argued: 'There are unused words', no, because words are employed for a 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अस्त्यप्रयुक्त इति चेन्न, अर्थे शब्दप्रयोगात्--
+अस्त्यप्रयुक्त इति चेन्न, अर्थे शब्दप्रयोगात्अस्त्यप्रयुक्त इति चेत् तन्न । किं कारणम् ? अर्थे शब्दप्रयोगात् - अर्थे शब्दाः प्रयुज्यन्ते, सन्ति चैषां शब्दानामर्थाः येष्वर्थेषु प्रयुज्यन्ते ||
 
-अस्त्यप्रयुक्त इति चेत् तन्न । किं कारणम् अर्थे शब्दप्रयोगात्— अर्थे शब्दाः प्रयुज्यन्ते, सन्ति चैषां शब्दानामथाः येष्वर्थेषु प्रयुज्यन्ते ॥
+"Is but not current" cannot be said, for words are used to express ideas. If it is said, "Is but not current," it can be denied. How? On account of the use of words to express ideas-words are used to express ideas and there are ideas, to express which the words are used.
 
-"Is but not current " cannot be said, for words are used to express ideas. If it is said, "Is but not current," it can be denied. How? On account of the use of words to express ideas-words are used to express ideas and there are ideas, to express which the words are used.
+अप्रयोगः प्रयोगान्यत्वात्अप्रयोगः खल्वप्येषां शब्दानां न्याय्यः, कुतः ? प्रयोगान्यत्वात्, यदेतेषां शब्दानामर्थे अन्याच्छब्दान् प्रयुञ्जते; तद्यथा, ऊपेत्यस्य शब्दस्यार्थे क यूयमुषिताः, तेरेत्यस्यार्थे क यूयं तीर्णाः, चक्रेत्यस्यार्थे क यूयं कृतवन्तः, पेचेत्यस्यार्थे क यूयं पक्कवन्तः इति ।
 
-अप्रयोगः प्रयोगान्यत्वात्-
+* He suggests that he uses such words to denote the form of the word, while ordinary people use words only to express ideas. The objection raised is successfully met by five reasons :-
 
-अप्रयोगः खल्वप्येषां शब्दानां न्याय्यः कुतः प्रयोगान्यत्वात्, यदेतेषां शब्दानामर्थे अन्यान्छब्दान् प्रयुञ्जते ; तद्यथा, ऊपेत्यस्य शब्दस्यार्थे व यूयमुषिताः, तेरेत्यस्यार्थे क यूयं तीर्णाः, चक्रेत्यस्यार्थे क यूयं कृतवन्तः, पेचेत्यस्यार्थे क्व यूयं पक्वन्तः इति ।
+(1) arthē sabdaprayogāt, (2) aprayogah prayoganyatvāt. (3) aprayukte dirghasattravat, (4) sarve desantare and (5) vede.
 
-He suggests that he uses such words to denote the form of the word, while ordinary people use words only to express ideas.
-
-The objection raised is successfully met by five reasons:(1) arthe sabdaprayogat, (2) aprayogah prayāgānyateal. (3) aprayukte dirghasattravat, (4) sarve desantare and (5) vede.
-
-Non-use on account of the use of other (synonymous) expressions-It is but proper that these words are not in use. Why? On account of other expressions-since other expressions are used to convey the idea of these words, viz.
-
-• Kva yūyam usitah' in place of 'asa' Icva yuyam tirnal in place of 'tera,' 'kva yūyam krtavantah' in place of * cakra' and ' kva yuyam pakvavantah' in place of 'peca.'
+Non-use on account of the use of other (synonymous) expressions-It is but proper that these words are not in use. Why? On account of other expressions-since other expressions are used to convey the idea of these words, viz. Kva yuyam usitah' in place of 'ișa,' 'kva yuyam tirnah' in place of 'tēra,' 'kva yuyam kṛtavantah' in place of cakra' and 'kva yuyam pakvavantah' in place of 'pēca.'
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -340,11 +332,9 @@ With regard to the unused, [it is] like the long sacrificial sessions.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अप्रयुक्ते दीर्घसत्त्रवत्
+अप्रयुक्ते दीर्घसत्ववत् यद्यप्यप्रयुक्ताः तथापि अवश्यं दीर्घसत्ववलक्षणेनानुविधेयाः । तद्यथा दीर्घसत्वाणि वर्षशतिकानि वर्षसहस्रिकाणि* च, न चाद्यत्वे कश्चिदपि व्यवहरति केवलमृषिसम्प्रदायो धर्म इति कृत्वा याज्ञिकाः शास्त्रेणानुविद्धते ।
 
-यद्यप्यप्रयुक्ताः तथापि अवश्यं दीर्घसत्त्रवल्लक्षणेनानुविधेयाः । तद्यथा दीर्घसत्त्राणि वार्षशतिकानि वार्षसहस्रिकाणि च न चाद्यत्वे कश्चिदपि व्यवहरति केवलमृषिसम्प्रदायो । धर्म इति कृत्वा याज्ञिकाः शास्त्रेणानुविदधते ।
-
-Though not current, to be treated like dirghasattraThough they are not current, yet they should certainly be treated in grammar like dirghasattra. Dirghasattras are sacrifices performed in one hundred or one thousand days and they are not performed now-a-days. Still Yājñika's enjoin them in the chapters dealing with sacrifices in the Vedas since it is considered that their study is a nityakarma.§
+Though not current, to be treated like dirghasattra- Though they are not current, yet they should certainly be treated in grammar like dirghasatra. Dirghasattras are sacrifices performed in one hundred or one thousand days and they are not performed now-a-days. Still Yajñika's enjoin them in the chapters dealing with sacrifices in the Vedas since it is considered that their study is a nityakarma.S
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -430,51 +420,51 @@ the earth with its seven continents, the three worlds, the four Vedas with their
 
 <details><summary>Subrahmanya Sastri</summary>
 
-सर्वे देशान्तरे—
-
-सर्वे खल्वप्येते शब्दा देशान्तरेषु
-
-प्रयुज्यन्ते
+सर्वे देशान्तरेसर्वे खल्वप्येते शब्दा देशान्तरेषु प्रयुज्यन्ते
 
 All in other places-All of these words are certainly in use in other places.
 
-वर्षशब्दः दिवसपर (Nagojibhatta)
+* वर्षशब्दः दिवसपर: (Nagojibhatta)
 
 + आहरति is the reading of Nagojibhatta.
 
-+ ऋषिसम्प्रदायः वेदाध्ययनम् (Kaiyata).
+ऋषिसम्प्रदायः = वेदाध्ययनम् (Kāiyata).
 
-5 Cf. धर्मः = निष्कारणो धर्मः, नित्य इति यावत्; वेदाध्ययनं नित्यमिति कृत्वा, याज्ञिकाः आपस्तम्बादयः, सत्त्रप्रयोगमपि, शास्त्रेण सूत्रेण अनुविद्धते इति योजना
+६०/ धर्मः = निष्कारणो धर्मः, नित्य इति यावत्; वेदाध्ययनं नित्यमिति कृत्वा, याज्ञिकाः आपस्तम्बादयः, सत्वप्रयोगमपि, शास्त्रेण = सूत्रेण अनुविद्धते इति योजना. (Uddyotana)
 
-** देशान्तरे is another reading.
+* देशान्तरे is another reading.
 
-(Uddyotana)
-
-न चैवोपलभ्यन्ते
+न चैवोपलभ्यन्ते*
 
 But they are not known.
 
-उपलब्धौ यत्नः क्रियताम् । महान् हि शब्दस्य प्रयोगविषयः सप्तद्वीपा वसुमती, त्रयो लोकाः, चत्वारो वेदाः साङ्गाः सरहस्याः । बहुधा भिन्नाः एकशतमध्वर्युशाखाः, सहस्रवर्मा सामवेदः, एकविंशतिधा बाहवृच्यं, नवधा आथर्वणो वेदः, वाकोवाक्यमितिहासः पुराणं वैद्यकमित्येतावाञ्छब्दस्य प्रयोगविषयः ॥
+उपलब्धौ यत्नः क्रियताम् । महान् हि शब्दस्य प्रयोगविषयः – सप्तद्वीपा वसुमती, त्रयो लोकाः, चत्वारो वेदाः साक्षाः सरहस्याः बहुधा मित्राः एकशतमध्वर्युशाखाः, सहस्रवर्त्मा सामवेदः, एकविंशतिधा बाहवृच्यं, नवधा आथर्वणो वेदः, वाकोवाक्यमितिहासः पुराणं वैद्यकमित्येतावाञ्छब्दस्य प्रयोगविषयः ||
 
-Let attempt be made to know them. Great is the range for the use of words-earth with its seven island-continents, three worlds, four vēdas with their angas and upaniṣads with manifold varieties, Yajurveda with 101 recensions, Sāmaveda with 1000 recensions, Rgveda with 21 recensions, Atharvaveda with nine recensions, science of discussions, history, purānas, works on medicine.
+Let attempt be made to know them. Great is the range for the use of words-earth with its seven island-continents, three worlds, four vēdas with their angas and upanisads with manifold varieties, Yajurvēda with 101 recensions, Sāmavēda with 1000 recensions, Rgveda with 21 recensions, Atharvaveda with nine recensions, science of discussions, history, purāṇas, works on medicine.
 
 एतावन्तं शब्दस्य प्रयोगविषयमननुनिशम्य सन्त्यप्रयुक्ता इति वचनं केवलं साहसमात्रमेव
 
 Without noting such a range for the use of words, it is simple impudence to say that words exist, but at the same time are obsolete.
 
-एतस्मश्चातिमहति शब्दस्य प्रयोगविषये ते ते शब्दास्तत्र तत्र नियतविषया दृश्यन्ते - तद्यथा शवतिर्गतिकर्मा कम्बोजेष्वेव भाषितो भवति, विकार एनमार्या भाषन्ते शव इति । हम्मतिः सुराष्ट्रेषु, रंहतिः प्राच्यमध्येषु गमिमेव त्वार्याः प्रयुञ्जते । दातिर्लवनार्थे प्राच्येषु, दात्रमुदीच्येषु ॥
+एतस्मिश्चातिमहति शब्दस्य प्रयोगविषये ते ते शब्दास्तत्र तत्र नियतविषया दृश्यन्ते — तद्यथा शवतिर्गतिकर्मा कम्बोजेष्वेव भाषितो भवति, विकार एनमार्या भाषन्ते शव इति । हम्मतिः सुराष्ट्रेषु, रंहतिः प्राच्यमध्येषु, गमिमेव त्वार्याः प्रयुञ्जते । दातिर्लवनार्थे प्राच्येषु, दात्रमुदीच्येषु ॥
 
 In this vast range of the use of words, particular words in particular meanings are current in different places; viz. the
 
 * न चैते is another reading.
 
-★ Rahasyam Upanisad, Manvadismśtayā vā (Uddyota.) root sav is used in the sense of 'to go' in Kamboja; Aryas make use of that root only in the word sava (which means a corpse); the root hamm in Surastra, and ramh in east and midland countries are used in the sense of 'to go': Aryas use only the root gam. The word dati is used in the eastern countries in the sense of cutting' and datra in the northern countries.
+† Rahasyam = Upanişad, Manvādismṛtayō vā (Uddyōta.) root sav is used in the sense of 'to go' in Kambōja; Aryas make use of that root only in the word śava (which means a corpse); the root hamm in Surāṣṭra, and ramh in east and midland countries are used in the sense of 'to go': Aryas use only the root gam. The word dāti is used in the eastern countries in the sense of 'cutting' and dātra in the northern countries.
 
-ये चाप्येते भवतोऽप्रयुक्ता अभिमताः शब्दाः, एतेषामपि प्रयोगो दृश्यते । क ? वेदे – तद्यथा, सप्तास्ये रेवती रेवदूष (R. V. IV. 51, 4.), यद्वो रेवती रेवत्यां तमूष, यन्मे नरः श्रुत्यं ब्रह्म चक्र (R. V. I, 165, 11) यत्रा नश्वका जरसं तनूनाम् (R. V. I. 89, 9) fa ||
+ये चाप्येते भवतोऽप्रयुक्ता अभिमताः शब्दाः, एतेषामपि प्रयोगो दृश्यते । क ?
 
-Even such words as are in your opinion obsolete are in use. Where? In Veda-viz. saptasye revati revad uṣa, yadvo revati revatyam tam uṣu, yan me narah śrutyam brahma cakra, yatra naścakra jarasam tanūnām.
+वेदे – तद्यथा, ससास्ये रेवती रेवदूष (R. V. IV. 51, 4.) , यद्वो रेवती रेवत्यां तमूष, यन्मे नरः श्रुत्यं ब्रह्म चक्र (R. V. I, 165, 11) यत्रा नश्चक्रा जरसं तनूनाम्
 
-Next arises the doubt whether merit accrues from sabdajñāna or sabda-prayoga since it is said in the vārttika lõkataḥ arthaprayukte sabda-prayögé, sastrēṇa dharmaniyamah.' Kaiyaṭa says that the following topic arises from the śruti.
+(R. V. I. 89, 9) इति ॥
+
+Even such words as are in your opinion obsolete are in use. Where? In Veda-viz. saptasye rêvatī rêvad uşa, yadvō rêvatī rêvatyam tam uşa, yan me naraḥ śrutyam brahma cakra, yatrā naścakṛā jarasam tanūnām.
+
+Next arises the doubt whether merit accrues from śabdajñāna or śabda-prayoga since it is said in the vārttika 'lokataḥ arthaprayuktē śabda-prayogē, śastrēṇa dharmaniyamah.' Kaiyaṭa says that the following topic arises from the śruti.
+
+एकः शब्दः सम्यग् ज्ञातः शास्त्रान्वितः सुप्रयुक्तः स्वर्गे लोके कामधुग् भवति, where it is doubtful whether the importance is upon jñāna or prayoga.*
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

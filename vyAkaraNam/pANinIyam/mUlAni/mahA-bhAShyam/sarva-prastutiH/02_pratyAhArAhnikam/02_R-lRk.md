@@ -106,6 +106,54 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
+ऋलूक अथ * लृकारोपदेशः किमर्थः ?
+
+What for is the mention of ल (in ऋलक् ) ?
+
+कि विशेषेण लृकारोपदेशश्चोद्यते न पुनरन्येपामपि वर्णानामुपदेशश्चोद्यते ? यदि किंचिदन्येपामपि वर्णानामुपदेशे प्रयोजनमस्ति लृकोरापदेशस्यापि तद्भवितुमर्हति ।
+
+को वा विशेषः ?
+
+Why is the mention of the letter लृ alone specially discussed and not that of other letters? If there is any use in the mention of other letters, the same may be for that of लृ. What is the speciality ?
+
+अयमस्ति विशेषः । अस्य हि लृकारस्य अलीयांश्चैव प्रयोगविषयः । यश्चापि प्रयोगविषयः सोऽपि क्लृपिस्पस्यैव; कृपेश्च लत्वमसिद्धं, तस्य असिद्धत्वात् ऋकारस्यैव अच्कार्याणि भविष्यन्ति । नार्थ लृकारोपदेशेन
+
+There is this speciality. There is but a little use of this in words. The only place where it is found is in the formations having the element फ्लप्. The latus in कृप् is non-existent† and hence the ackarya will happen to ऋ. Hence there is no use in the mention of ल.
+
+अत उत्तरं पठति -
+
+Thus does he read the answer.
+
+लृकारोपदेशो यहच्छाशक्तिजानुकरणप्लुत्याद्यर्थः
+
+Mention of लृ is for the sake of यहच्छाशब्द, अशक्तिजानुकरणशब्द and प्लुत्यादि.
+
+* लृकारस्य उपदेश: Is another reading.
+
++ कृपो रो लः 8-2-18
+
+लकारोपदेशः क्रियते यहच्छाशब्दार्थ: अशक्तिजानुकरणार्थः प्लुत्याद्यर्थश्च ।
+
+यहच्छाशब्दार्थस्तावत् – यदृच्छया कश्चित् लतको नाम, तस्मिन्नच्कार्याणि यथा स्युः दध्यलतकाय देहि, मध्यलतकाय देहि, उदङ्ङ्लतकोऽगमत्, प्रत्यङ्ङ्लतकोऽगमत् ।
+
+चतुष्टयी शब्दानां प्रवृत्तिः, जातिशब्दाः गुणशब्दाः क्रियाशब्दाः यहच्छाशब्दाश्चतुर्थाः
+
+Mention is made of for the sake of यहच्छाशब्द, अशक्तिजानुकरण- शब्द and प्लुत्यादि. First for the sake of यहच्छाशब्द (i.e.) word coined at random to name a person or object without its being formed from any root. One is named लृतक. When that word is used, the vowel-laws have to operate, viz. दध्यलतकाय
+
+(दधि+लतकाय) देहि, मध्यलतकाय (मधु + लतकाय) देहि, उदङ्ङ्लतकः (उदङ् + लृतक:) अगमत्, प्रत्यङ्ङ्लतकः (प्रत्यङ् + लृतक:) अगमत्. The flow of words is fourfold - जातिशब्दाः (words denoting genus), गुणशब्दाः (words denoting quality), क्रियाशब्दाः (words denoting action) and यहच्छाशब्दाः
+
+अशक्तिजानुकरणार्थः – भवक्त्या कयाचित् ब्राह्मण्या ऋतक इति प्रयोक्तव्ये लृतक इति प्रयुक्तं, तस्यानुकरणं ब्राह्मण्यलृतक इत्याह कुमार्यलृतक इत्याह इति
+
+For the sake of imitating the word mispronounced on account of incapacity. On account of incapacity ऋतक was mispronounced as लृतक by a brahman women and it was quoted thus ब्राह्मण्यलृतक इत्याह, कुमार्यलृतक इत्याह.
+
+प्लुत्याद्यर्थश्च-के पुनः प्लुत्यादयः ? प्लुतिद्विर्वचनस्वरिताः-क्ल३ सशिख, क्लृप्तः, प्रक्लृप्तः; प्लुत्यादिषु कार्येषु कृपेलेत्वं सिद्धं, तस्य सिद्धत्वादच्कार्याणि न सिध्यन्ति ।
+
+तस्मात् लकारोपदेशः क्रियते For the sake of प्लुत्यादि. What are प्लुत्यादि ? प्लुतिः, द्विर्वचनम् and स्वरितः vic. क्ल३प्तशिख, क्लृप्तः, प्रक्लृप्तः. In the operations
+
+प्लुति etc. the लृ inकृप् is siddha and hence the vowel-rules will not operate. Hence the letter लृ should be read in the sutra.
+
+PRATYAHARAHNICA-ऋलक्
+
 नैतानि सन्ति प्रयोजनानि
 
 These are not the benefits.
@@ -114,115 +162,123 @@ These are not the benefits.
 
 In the case of designations mention of correct ones.
 
-न्याय्यस्य ऋतकशब्दस्य भावात् कल्पनं संज्ञादिषु साधु मन्यन्ते, ऋतक एवासौ न लुतक इति । अपर आह— न्याय्य ऋतकशब्दः शास्त्रान्वितोऽस्ति स कल्पयितव्यः साधुः संज्ञादिषु, ऋतक एवासौ न कृतकः ।
+न्याय्यस्य ऋतकशब्दस्य भावात् कल्पनं संज्ञादिषु साधु मन्यन्ते, ऋतक एवासौ न लृतक इति । अपर आह - न्याय्य ऋतकशब्दः शास्त्राग्वितोऽस्ति स कल्पयितव्यः साधुः संज्ञादिषु, ऋतक एवासौ न लृतकः ।
 
-and
+Since there is the correct form in ऋतक, it is considered that only the correct forms should be used thus-he is ऋतक and not लृतक. Another thinks that, on hearing the word लृतक, the hearer should consider that it is the corrupt form of the grammatically correct word ऋतक.*
 
-Since there is the correct form in , it is considered that only the correct forms should be used thus he is not ऌतक. Another thinks that on hearing the word लुतक, the hearer should consider that it is the corrupt form of the grammatically correct word ऋतक. *
+अयं तर्हि यदृच्छाशब्दोऽपरिहार्यः – लृफिडः, लृफिङ्श्चेति ।
 
-अयं तर्हि यदृच्छाशब्दोऽपरिहार्यः –लफिङः, लफिड्डश्चेति ।
+This यदृच्छाशब्द-लृफिडः or लृफिङ्ग: cannot be avoided.
 
-This यदृच्छाशब्द-लफिङः or लफिङः cannot be avoided.
+एषोऽपि ऋफिडः ऋफिङ्श्च ।
 
-एषोऽपि ऋफिङः ऋफिड्डुश्च ।
+This too is ऋफिड or ऋफिङ्ग कथम् ? How ?
 
-This too is ऋफिड or ऋफिड
+अर्तिप्रवृत्तिश्चैव हि लोके लक्ष्यते । फिडफिङ्कावौणादिकौ प्रत्ययौ । त्रयी शब्दानां प्रवृत्तिः—जातिशब्दाः गुणशब्दाः क्रियाशब्दा इति । न सन्ति यदृच्छाशब्दाः
 
-कथम्? How ?
+In the word the root is used. फिड and फिङ्ग are formatives that come under the ujādi. The flow of words is only
 
-अर्तिप्रवृत्तिश्चैव हि लोके लक्ष्यते । फिडफिड्डावौणादिकौ प्रत्ययौ । त्रयी शब्दानां प्रवृत्तिः – जातिशब्दाः गुणशब्दाः क्रियाशब्दा इति । न सन्ति यदृच्छाशब्दाः
+* The word is derived from the root ऋत् threefold - जातिशब्दा:, गुणशब्दाः and क्रियाशब्दाः. There are no yadrcchāśabdas.
 
-In the word the root ऋत् is used. फिड and फिड are formatives that come under the unadi. The flow of words is only
+अन्यथा कृत्वा प्रयोजनमुक्तम् अन्यथा कृत्वा परिहारः, सन्ति यदृच्छाशब्दा इति कृत्वा प्रयोजनमुक्तं न सन्तीति परिहारः । समाने चार्थे शास्त्रान्वितोऽशास्त्रान्वितस्य निर्वर्तको भवति, तद्यथा देवदत्तशब्दो देवदिष्णशब्दं निवर्तयति न गाव्यादीन्
 
-The word B is derived from the root threefold - जातिशब्दाः, गुणशब्दाः and क्रियाशब्दाः. There are no yadrechāsabdas.
-
-अन्यथा कृत्वा प्रयोजनमुक्तम् अन्यथा कृत्वा परिहारः, सन्ति यदृच्छाशब्दा इति कृत्वा प्रयोजनमुक्तं न सन्तीति परिहारः । समाने चार्थे शास्त्रान्वितोऽशास्त्रान्वितस्य निवेर्तको भवति, तद्यथा देवदत्तशब्दो देवदिष्णशब्दं निवर्तयति न गाव्यादीन्
-
-The benefits were enumerated on the basis of one view and refutation is made on the basis of another view (i.e.) the benefits were enumerated on the strength of the view that there are yadrechasabdas and the refutation is on the strength of the view that there are no yadrechasabdas. A grammatically correct word can make one avoid another considered to be incorrect only if both have the same प्रवृत्तिनिमित्त* ; for instance the word Devadatta can be the correct form of Devadinna and not gāvyādi.
+The benefits were enumerated on the basis of one view and refutation is made on the basis of another view (i.e.) the benefits were enumerated on the strength of the view that there are yadrcchāśabdas and the refutation is on the strength of the view that there are no yadrcchāśabdas. A grammatically correct word can make one avoid another considered to be incorrect only if both have the same प्रवृत्तिनिमित्त* ; for instance the word Dēvadatta can be the correct form of Dēvadiņa and not gāvyādi.
 
 नैष दोषः, पक्षान्तरैरपि परिहारा भवन्ति
 
 This is no harm, for refutations are made even on the basis of different views.
 
-Having refuted the first point that the mention of is for the sake of yadrechasabdas he takes the second point for review.
+Having refuted the first point that the mention of लृ is for the sake of yadrcchāśabdas he takes the second point for review.
 
 अनुकरणं शिष्टाशिष्टाप्रतिषिद्धेषु यथा लौकिकवैदिकेषु
 
 Imitation in the case of those that are enjoined or in the case of those neither enjoined nor prohibited-as in instances found in the world and the Vedas.
 
-* In the previous argument लुतक, लफिट्ट etc. were considered to be गृहच्छाशब्दाs in the पूर्वपक्ष and to be गुणशब्दाः or क्रियाशब्दाs in the सिद्धान्त.
+* In the previous argument लूतक, लृफि etc. were considered to be
 
-अनुकरणं हि शिष्टस्य वा (तत्) साधु भवति, अशिष्टात्रतिषिद्धस्य वा, नैव तद्दोषाय भवति नाभ्युदयाय, यथा लौकिकवैदिकेषु — यथा लौकिकेषु वैदिकेषु च कृतान्तेषु । लोके तावत् —य एवमसौ ददाति य एवमसौ यजते य एवमसावधीत इति तस्यानुकुर्वन् दद्याच्च यजेत चाधीयीत च सोऽप्यभ्युदयेन युज्यते, वेदेऽपि य एवं विश्वसृजः सत्राण्यध्यासत इति तेषामनुकुर्वन् तद्वत्सत्राण्यध्यासीत सोऽप्यभ्युदयेन युज्यते । अशिष्टाप्रतिषिद्धं यथा य एवमसौ हिक्कति य एवमसौ हसति य एवमसौ कण्डूयति इति तस्यानुकुर्वन् हिक्केच हसेच कण्डूयेच नैव तद्दोषाय त्यान्नाभ्युदयाय । यस्तु खलु एवमसौ ब्राह्मणं हन्ति एवमसौ सुरां पिवति इति तस्यानुकुर्दन् ब्राह्मणं हन्यात् सुरां वा पिबेत् सोऽपि मन्ये पतितः स्यात्
+गट्च्छाशब्दांs in the पूर्वपक्ष and to be गुणशब्दांs or क्रियाशब्दांs in the सिद्धान्त.
 
-Imitation is either of the enjoined ones, which is good, or of that which is neither enjoined nor prohibited, which brings in neither demerit nor merit. As is found in those of the world and the Vedas-as is found in the incidents of the world and the Vēdas. First in the world-he too who, seeing that another gives away in charity, performs sacrifices and studies the Vedas, imitates him and gives away in charity, performs sacrifices and studies the Vedas gets merit. In the Vedas also-he who seeing Visvasris performing sattras imitates them and performs sattras, he too gets merit. That which is neither enjoined nor prohibited is illustrated thus-he who seeing another hiccoughing, laughing or scratching in a peculiar fashion imitates him and hiccoughs, laughs or scratches in the same way gets neither merit nor demerit. Similarly he who seeing another killing a brahmin in a particular way and drinking wine in a peculiar fashion imitates him, kills a brahmin and drinks wine is, in my opinion, an apostate.
+अनुकरणं हि शिष्टस्य वा (तत्) साधु भवति, अशिष्टाप्रतिषिद्धस्य वा, नैव तद्दोपाय भवति नाभ्युदयाय, यथा लौकिकैर्वेदिकेषु – यथा लौकिकेषु वैदिकेषु च कृतान्तेषु । लोके तावत् – य एवमसौ ददाति य एवमसौ यजते य एवमसावधीत इति तस्यानुकुर्वन् दद्याच्च यजेत चाधीयीत च सोऽप्यभ्युदयेन युज्यते, वेदेऽपि य एवं विश्वसृजः सत्राण्यध्यासत इति तेषामनुकुर्वन् तद्वत्सत्राण्यध्यासीत सोऽप्यभ्युदयेन युज्यते ।
 
-विषम उपन्यासः । यश्चैवं हन्ति यश्चानुहन्ति उभौ तौ हतः, यश्चापि पिवति यश्चानुपिवति उभौ तौ पिबतः । यस्तु खलु एवमसौ ब्राह्मणं हन्ति एवमसौ सुरां वा
+अशिष्टाप्रतिषिद्धं यथा - य एवमसौ हिक्कति य एवमसौ हसति य एवमसौ कण्डूयति इति तस्यानुकुर्वन् हिकेच हसेच कण्डूयेच, नैव तद्दोपाय त्यानाभ्युदयाय । यस्तु खलु एवमसौ ब्राह्मणं हन्ति एवमसौ सुरां पिबति इति तस्यानुकुर्वन् ब्राह्मणं हन्यात् सुरां वा पिबेत्, सोऽपि मन्ये पतितः स्यात्
 
-पिवतीति तस्यानुकुर्वन् स्नातानुलिप्तः माल्यगुणकण्ठः कदलीस्तम्भं छिन्द्यात् पयो वा पिबेत् न स मन्ये पतितः स्यात् ।
+Imitation is either of the enjoined ones, which is good, or of that which is neither enjoined nor prohibited, which brings in neither demerit nor merit. As is found in those of the world and the Vedas-as is found in the incidents of the world and the Vedas. First in the world-he too who, seeing that another gives away in charity, performs sacrifices and studies the Vedas, imitates him and gives away in charity, performs sacrifices and studies the Vedas gets merit. In the Vedas also-he who seeing Viśvasṛts performing sattras imitates them and performs sattras, he too gets merit. That which is neither enjoined nor prohibited is illustrated thus-he who seeing another hiccouthing, laughing or scratching in a peculiar fashion imitates him and hiccoughs, laughs or scratches in the same way gets neither merit nor demerit. Similarly he who seeing another killing a brahmin in a particular way and drinking wine in a peculiar fashion imitates him, kills a brahmin and drinks wine is, in my opinion, an apostate.
 
-The argument is not sound. He who kills thus and he who kills in imitation both kill; he who drinks (wine) and he who drinks (wine) in imitation, both drink ( wine ). But, on the other hand, he who seeing another killing a brahmin cuts a plantain tree in the same way after taking a bath besmearing himself with sandal and wearing a garland in his neck or he who seeing another drinking wine drinks milk in the same way is not, in my opinion, an apostate.
+विषम उपन्यासः । यश्चैवं हन्ति यश्चानुहन्ति उभौ तौ हतः, यश्चापि पिबति यश्चानुपिबति उभौ तौ पिबतः । यस्तु खलु एवमसौ ब्राह्मणं हन्ति एवमसौ सुरां वा
 
-एवमिहापि य एवमसौ अपशब्द प्रयुङ्क्ते इति तस्यानुकुर्वन्नपशब्दं प्रयुञ्जीत सोऽप्यपशब्दभाक् स्यात् । अयं तु अन्योऽपशब्दपदार्थकः शब्दो यदर्थ उपदेशः कर्तव्यः । न चापशब्दपदार्थकः शब्दोऽपशब्दो भवति । अवश्यं चैतदेवं विज्ञेयम्, यो हि मन्यते अपशब्दपदार्थकः शब्दोऽपशब्दो भवतीति, अपशब्द इत्येव तस्यापशब्दः स्यात्, न चैषोऽपशब्दः
+पितीति तस्यानुकुर्वन् स्नातानुलिप्तः माल्यगुणकण्ठः कदलीस्तम्भं छिन्द्यात् पयो वा पिबेत् न स मन्ये पतितः स्यात् ।
 
-So also here he who seeing another using ungrammatical words uses the same gets demerit. This word is another which connotes the ungrammatical word, for which upadeśa is necessary.
+The argument is not sound. He who kills thus and he who kills in imitation both kill; he who drinks (wine) and he who drinks (wine) in imitation, both drink (wine). But, on the other hand, he who seeing another killing a brahmin cuts a plantain tree in the same way after taking a bath besmearing himself with sandal and wearing a garland in his neck or he who seeing another drinking wine drinks milk in the same way is not, in my opinion, an apostate.
 
-• This refers to kadali-vivāha Oj.
+एवमिहापि य एवमसौ अपशब्दं प्रयुङ्क्ते इति तस्यानुकुर्वनपशब्दं प्रयुञ्जीत सोऽप्यपशब्दभाक् स्यात् । अयं तु अन्योऽपशब्दपदार्थकः शब्दो यदर्थ उपदेशः कर्तव्यः । न चापशब्दपदार्थकः शब्दोऽपशब्दो भवति । अवश्यं चैतदेवं विज्ञेयम्, यो हि मन्यते अपशब्दपदार्थकः शब्दोऽपशब्दो भवतीति, अपशब्द इत्येव तस्यापशब्दः स्यात्, न चैषोऽपशब्दः
 
-अर्कोद्वाहो जडादीनामुच्यते तु यवीयसः । विवाहार्थं मुनिश्रेष्ठेस्तमुत्पाव्य दोनदा ॥ व्याहृतीभिस्तदा दत्त्वा यथाशक्ति हिरण्यकम् । स्नात्वा सयंश्शुचिर्भूयादुद्वाहे च तृतीयके ॥ तृतीया स्त्री म्रियेच्छीघ्रं तस्मादेवं चरेद् बुधः । रम्भाद्वाहं तथा कुर्याच्छित्वा तत्रैव मानवः ॥ त्रिरात्रं स्तकं भूयादिति बोधायनोऽब्रवीत् ॥
+So also here he who seeing another using ungrammatical words uses the same gets demerit. This word is another which connotes the ungrammatical word, for which upadēśa is necessary.
 
-(Bodhayana's Grhyasatraōth prasna 5th Chapter.) and
+*This refers to kadalı-vivaha Cf.
 
-Sāmaveda Grhya-parisista, prapāthaka 1-24.
+अर्कोद्वाहो जडादीनामुच्यते तु यवीयसः ।
+
+विवाहार्थ मुनिधेष्टैस्तमुत्पाव्य दहेनादा ||
+
+व्याहृतीभिस्तदा दत्त्वा यथाशक्ति हिरण्यकम् ।
+
+स्नात्वा सद्यश्शुचिर्भूयादुद्वाहे च तृतीयके ॥
+
+तृतीया स्त्री स्त्रियेच्छीघ्रं तस्मादेवं चरेद् बुधः ।
+
+रम्भोद्वाहं तथा कुर्याच्छित्वा तत्रैव मानवः ॥
+
+त्रिरात्रं सूतकं भूयादिति बोधायनोऽब्रवीत् ॥
+
+(Bodhayana's Grhyasūtra-5th prasna-5th Chapter.) and Samaveda Grhya-pariṣișta, prapāṭhaka 1-24.
 
 The word which connotes an incorrect word is not incorrect. This should be clearly understood that he who thinks that the word which connotes an incorrect word is incorrect should have to say that the word is ungrammatical, which is not the case.
 
-Mahābhāsyakāra, taking recourse to the nyāya तुष्यतु दुर्जनः proceeds thus:-
+Mahābhāṣyakāra, taking recourse to the nyaya तुष्यतु दुर्जनः proceeds thus:-
 
-अयं खल्वपि भूयोऽनुकरणशब्दोऽपरिहार्यः यदर्थ उपदेशः कर्तव्यः-सालकारमधीते मध्वऌकारमधीते इति
+अयं खल्वपि भूयोऽनुकरणशब्दोऽपरिहार्यः यदर्थ उपदेशः कर्तव्यः - साध्वलकारमधीते मध्वल्कारमधीते इति
 
-Again this अनुकरणशब्द cannot be avoided for which ऌ should be read in the sūtra सावकारमधीते, मध्यकारमधीते.
+Again this अनुकरणशब्द cannot be avoided for which लृ should be read in the sutra-साध्वल्कारमधीते, मध्वल्कारमधीते.
 
-कस्थस्य पुनरेतदनुकरणम् ?
+कस्यस्य पुनरेतदनुकरणम् ?
 
-Where is this which is imitated found?
+Where is this लृ which is imitated found ?
 
-क्लपिस्थस्य
+क्लृपिस्थस्य
 
 In the word क्लृप्.
 
-यदि क्लपिस्थस्य, क्लपेश्च लत्वमसिद्धम्, तस्य असिद्धत्वात् ऋकार एवाच्का-
+यदि क्लृपिस्थस्य, क्लृपेश्च लत्वमसिद्धम्, तस्य असिद्धत्वात् ऋकार एवाच्कार्याणि भविष्यन्ति
 
-र्याणि भविष्यन्ति
+If it is of क्लृप्, the ! of क्लृप् is asiddha and hence the vowellaws operate to ऋ.
 
-If it is of 4, the of is asiddha and hence the vowellaws operate to ऋ.
+Granting that the imitation of an incorrect word is also incorrect, he says that when one has to say that one studies लृ well and that one studies लृ in a fine manner, the sutra इको यणचि has to operate and hence लृ should find a place in the sutra कल्लूक.
 
-Granting that the imitation of an incorrect word is also incorrect, well and that has to operate he says that when one has to say that one studies one studies in a fine manner, the sutraq and hence ऌ should find a place in the sūtra लुक्.
+भवेत्तदर्थेन नार्थः स्यात् । अयं त्वन्यः कलूपिस्थपदार्थकः शब्दः यदर्थ उपदेशः कर्तव्यः
 
-कर्तव्यः
+It may be that it may not be useful on that behalf; but this word is one which connotes the letter in the word क्लृप्, for which there is need for the upadeśa.
 
-भवेत्तदर्थेन नार्थः स्यात् । अयं त्वन्यः क्लपिस्थपदार्थकः शब्दः यदर्थ उपदेशः
-
-It may be that it may not be useful on that behalf; but this word is one which connotes the letter in the word क्लृप् for which there is need for the upadesa.
-
-न कर्तव्यः । इदमवश्यं कर्तव्यम् * 'प्रकृतिवदनुकरणम् भवति' इति
+त कर्तव्यः । इदमवश्यं कर्तव्यम्* 'प्रकृतिवदनुकरणम् भवति' इति
 
 This need not be done. This should be accepted that the imitator is like the imitated.
 
-किं प्रयोजनम् ! Why ?
+किं प्रयोजनम् ? Why ?
 
-द्विः पचन्त्वित्याह, तिङ्ङतिङ इति निघातो यथा स्यात्, अम्मी इत्याह ईदूदेद्विवचनं प्रगृह्यम् इति प्रगृह्यसंज्ञा यथा स्यात्
+द्विः पचन्त्वित्याह, तिङ्ङतिङ इति निघातो यथा स्यात्, अग्नी इत्याह ईदूदेद्विवचनं प्रगृह्यम् + इति प्रगृह्यसंज्ञा यथा स्यात्
 
-In the expression द्विः पचन्तु इत्याह the verb पचन्तु should have ell its syllables unaccented by the operation of the rule तिङतिङः. In the expression अनी इत्याह, अग्नी should get the प्रगृह्यसंज्ञा by the operation of the rule ईदूदेद्विवचनं प्रगृह्यम्.
+In the expression द्विः पचन्तु इत्याह the verb पचन्तु should have all its syllables unaccented by the operation of the rule तिङ्ङतिङः. In the expression अग्नी इत्याह, अग्नी should get the
 
-यदि प्रकृतिवदनुकरणं भवतीत्युच्यते अपशब्द एवासौ भवति कुमार्यऌतक इत्याह ब्राह्मण्युऌतक इत्याह, अपशब्दो अस्य प्रकृतिः । न चापशब्दः प्रकृतिः, न खपशब्दा उपदिश्यन्ते, न चानुपदिष्टा प्रकृतिरस्ति ।
+प्रगृह्यसंज्ञा by the operation of the rule ईदृदेद्विवचनं प्रगृह्यम्.
 
-If the principle प्रकृतिवदनुकरणम् is conceded, the word लुतक in the expressions कुमार्य्ऌतक इत्याह, ब्राह्मण्य्स्तक इत्याह will become an apasabda, since its fa is apasabda. Apasabda cannot be taken as prakrti; for apasabdas are not read, and that which is not read is not prakrti.
+यदि प्रकृतिवदनुकरणं भवतीत्युच्यते अपशब्द एवासौ भवति कुमार्यलृतक इत्याह ब्राह्मण्यलृतक इत्याह, अपशब्दो ह्यस्य प्रकृतिः । न चापशब्दः प्रकृतिः, न ह्यपशब्दा उपदिश्यन्ते, न चानुपदिष्टा प्रकृतिरस्ति ।
 
-बक्तव्यम् is another reading.
+If the principle प्रकृतिवदनुकरणम् is conceded, the word लृतक in the expressions कुमार्यलृतक इत्याह, ब्राह्मण्यलृतक इत्याह will become an apaśabda, since its प्रकृति is apaśabda. Apaśabda cannot be taken as prakṛti; for apaśabdas are not read, and that which is not read is not prakṛti.
 
-+ ईवदेद्विवचनं प्रगृह्यराज्ञं भवति is another reading.
+* वक्तव्यम् is another reading.
 
-From the above it is clear that, according to Vārttikakāra, imitator also is apasabda and hence need not be read in the sutra on that score. According to Mahabhaṣyakara, imitator of an apaśabda is not an apaśabda and the principle प्रकृतिवदनुकरणं भवति cannot operate here and hence ऌ should be read in the sūtra.
++ ईदृदेद्विवचनं प्रगृह्यसज्ञं भवति is another reading.
+
+From the above it is clear that, according to Vārttikakāra, imitator also is apaśabda and hence लृ need not be read in the sūtra on that score. According to Mahābhāṣyakāra, imitator of an apaśabda is not an apaśabda and the principle प्रकृतिवदनु- करणं भवति cannot operate here and hence लृ should be read in the sutra.
 
 Having refuted the first two, he takes the third point for review.
 
@@ -234,37 +290,35 @@ Pluti and others on account of the principle एकदेशविकृतम�
 
 An object which is maimed a little is nothing but the same and hence pluti and others will appear.
 
-यद्येकदेशविकृतमनन्यवद्भवतीत्युच्यते राज्ञः क च राजकीयम्, अल्लोपोऽन
+यद्येकदेशविकृतमनन्यवद्भवतीत्युच्यते राज्ञः क च राजकीयम्, अल्लोपोऽन इति लोपः प्राप्नोति ।
 
-इति लोपः प्राप्नोति ।
+If the principle एकदेशविकृतमनन्यवद्भवति is conceded, the after ज् in राजकीयम् which is the result of राज्ञः क च will have to be dropped on account of the operation of the sutra अल्लोपोऽनः
 
-If the principle एकदेशविकृतमनन्यवद्भवति is conceded, the अ after ज् in राजकीयम् which is the result of राज्ञः क च will have to be dropped on account of the operation of the sūtra अल्लोपो ऽनः
-
-एकदेशविकृतमनन्यवत् षष्ठीनिर्दिष्टस्य
+एकदेशविकृतमनन्यवत् षष्ठीनिर्दिष्टस्य *
 
 The principle एकदेशविकृतमनन्यवद्भवति applies to that which is indicated by the genetive case. †
 
-* एकदेशविकृतमनन्यवत् षष्टीनिर्दिष्टस्य इति वक्ष्यामि is another reading.
+* एकदेशविकृतमनन्यवत् षष्ठीनिर्दिष्टस्य इति वक्ष्यामि is another reading.
 
-† In the satra राज्ञः क च, only the word राजन् is indicated by the genetive case, while the elision of 3 is enjoined only to 3 on the sutra अलोपो ऽनः
+† In the sutra राज्ञः क च, only the word राजन् is indicated by the genetive case, while the elision of अ is enjoined only to अन् on the sutra
 
-यदि षष्ठीनिर्दिष्टस्येत्युच्यते क्ल३ प्तशिख इति प्लुतो न प्राप्नोति, न ह्यत्र ऋकारः षष्ठीनिर्दिष्टः
+अल्लोपोऽनः
 
-If it is said that it holds good only to that which is indicated by the genetive case, pluta of ! in क्ल३प्तशिख cannot be got, since here (in the siitra कृपो से लः) ? is not indicated by the genetive case.
+यदि पष्ठीनिर्दिष्टस्येत्युच्यते क्लृ ३ सशिख इति प्लुतो न प्राप्नोति, न ह्यत्र ऋकारः पष्ठीनिर्दिष्ट:
 
-कस्तर्हि ? What then?
+If it is said that it holds good only to that which is indicated by the genetive case, pluta of ! in क्लृ ३ प्तशिख cannot be got, since here (in the sutra कृपो रो लः) r is not indicated by the genetive case.
 
-रेफः ४.
+कस्तर्हि ? What then ?
 
-ऋकारोऽप्यत्र षष्ठीनिर्दिष्टः ।
+रेफ: 7.
 
-Ṛ also is here indicated by the genetive case.
+ऋकारोऽप्यल पष्ठीनिर्दिष्टः ।
 
-कथम् ? How ?
+R also is here indicated by the genetive case. कथम् ? How ?
 
-व्यविभक्तिको निर्देशः, कृप उः रः लः कृपो रो लः इति ।
+अविभक्तिको निर्देशः, कृप उः रः लः कृपो रो लः इति ।
 
-Mention of the stem with the case-suffix elided so that कृपो रो लः is split thus कृप, उः, रः लः *
+Mention of the stem with the case-suffix elided so that कृपो रो लः is split thus – कृप, उः, रः लः *
 
 अथवा पुनरस्तु अविशेषेण
 
@@ -272,45 +326,47 @@ Or let the nyāya एकदेशविकृतमनन्यवद् भव�
 
 ननु चोक्तं राज्ञः क च राजकीयम्, अल्लोपोऽनः इति लोपः प्राप्नोति इति
 
-Has it not been said that the sutra अल्लोपोऽनः will operate in the word which is got by the operation of the sutra
+Has it not been said that the sutra अल्लोपोऽनः will operate in the word राजकीयम् which is got by the operation of the sutra
 
 राज्ञः क च ?
 
-*The word is split as 4 and 3: where 4 is the stem without the genetive case-suffix and 3: is the genetive case of B.
+* The word कृपो is split as कृप and उः where कृप is the stem without the genetive case-suffix and उः is the genetive case of ऋ.
 
-नैष दोषः, वक्ष्यत्येतत् श्वादीनां प्रसारणे नकारान्तग्रहणम नकारान्तप्रतिपेधार्थम् इति, (Vārttika under VI-4-133) तत्प्रकृतमुत्तरत्रानुवर्तिष्यते, अल्लोपोऽनः (VI. 4. 134) नकारान्तस्येति
+नैष दोषः, वक्ष्यत्येतत् श्रादीनां प्रसारणे नकारान्तग्रहणमनकारान्तप्रतिपेधार्थम् इति, (Varttika under VI-4-133) तत्मकृतमुत्तरत्रानुवर्तिष्यते, अल्लोपोऽन: (VI.4.-134) नकारान्तस्येति
 
-It is no harm. He (Vārttikakāra) is going to say this that the comprehension of नकारान्त in the sūtra श्वयुवमघोनामतद्धिते (VI-4-133) dealing with the सम्प्रसारण of श्वन् etc. is to prohibit those which are not नकारान्त. The same नकारान्तस्य is repeated in the following sūtra अल्लोपोऽनः
+It is no harm. He (Vārttikakāra) is going to say this-that the comprehension of नकारान्त in the sutra श्वयुवमघोनामतद्धिते (VI-4-133) dealing with the सम्प्रसारण of श्वन् etc. is to prohibit those which are not नकारान्त. The same नकारान्तस्य is repeated in the following sutra अल्लोपोऽनः
 
-इह तर्हि क्ऌ ३तशिख, अनृत इति प्रतिषेधः प्राप्नोति
+इह तर्हि कलृ ३सशिख, अनृत इति प्रतिषेधः प्राप्नोति
 
-In the case of क्ल३तशिखः, then, the prohibition by अनुतः (in the sītra गुरोरनृतोऽनन्त्यस्य . VII-2-86) will operate.
+In the case of कलृ ३सशिखः, then, the prohibition by अनृतः (in the sutra गुरोरनृतोऽनन्त्यस्य . . . VII-2-86) will operate.
 
 रवत्प्रतिषेधाच्च
 
 By the prohibition of those which have r.
 
-रवत्प्रतिषेधाच्चैतत्सिध्यति गुरोररवतः इति वक्ष्यामि
+रवत्प्रतिषेधाच्चैतत्सिध्यति गुरोरखतः इति वक्ष्यामि
 
-Then the desired object is accomplished by prohibiting those which have r and hence I shall read अरवतः instead of अनुतः in that sutra.
+Then the desired object is accomplished by prohibiting those which have r and hence I shall read अरवतः instead of अनृतः in that sutra.
 
-यद्यरवत इत्युच्यते होतृ ऋकारः होत ३ कारः अत्र न प्राप्नोति
+यद्यरवत इत्युच्यते होतृ ऋकारः होतृ ३कारः अत्र न प्राप्नोति
 
-If अरवतः is read, the pluta in होतृ३कारः which is the result of the combination होतृ and ऋकारः will not take place.
+If अरवतः is read, the pluta in होतृ ३कारः which is the result of the combination होतृ and ऋकारः will not take place.
 
-गुरोरवतो हस्वस्य इति वक्ष्यामि
+गुरोरवतो हस्वस्य इति बक्ष्यामि
 
-Then shall I read गुरोररवतो ह्रस्वस्य.
+Then shall I read गुरोररवतो हस्वस्य.
 
-स एष सूत्रभेदेन ऌकारोपदेशः प्लुत्याद्यर्थः सन् प्रत्याख्यायते, सैषा महतो वंशस्तम्बात् लट्वानुकृप्यते
+स एष सूत्रभेदेन लकारोपदेशः प्लुत्याद्यर्थः सन् प्रत्याख्यायते, सैषा महतो वंशस्तम्बात् लट्वानुकृष्यते
 
-This tree which is for the sake of pluti is rejected by taking recourse to the remodelling of the sutra this is like taking hold of a small bird called bamboo-bush.
+This लकारोपदेश which is for the sake of pluti is rejected by taking recourse to the remodelling of the sutra गुरोरनृतः this is like taking hold of a small bird called लट्वा from bamboo-bush.
 
-: from
+From the last sentence it is clear that the Mahābhāṣyakāra favours the view that the upadēśa of लकार is necessary and that the flow of words is fourfold. Some think that this is a sort of satirical utterence of Mahabhasyakara against Vārttikakāra. From the preface it may be learnt that it is not so, but it is only a fact stated in a humorous fashion.
 
-From the last sentence it is clear that the Mahabhaṣyakara favours the view that the upadesa of r is necessary and that the flow of words is fourfold. Some think that this is a sort of satirical utterence of Mahabhaṣykara against Vārttikakāra. From the preface it may be learnt that it is not so, but it is only a fact stated in a humorous fashion.
+एआड्, ऐऔच्.
 
-एआङ्, ऐऔच.
+There are only three topics that are dealt with here: (1) whether the purpose is served by reading the sutras as एओड्, and ऐऔच् or whether they have to be read as एत् ओत् ङ् and ऐत् औत् च् (2) whether the word दीर्घ is to be read in sutras which enjoin एच् as ekādēśa and (3) whether such sounds as form part of diphthongs, long vowels, r and !, and as are similar to others are to be taken as their limbs or not.
+
+**I.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

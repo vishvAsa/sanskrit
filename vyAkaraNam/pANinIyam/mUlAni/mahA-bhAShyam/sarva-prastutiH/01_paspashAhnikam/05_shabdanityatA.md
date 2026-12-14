@@ -13,17 +13,17 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-किं पुनर्नित्यः शब्दः, आहोस्वित्कार्यः : सङ्ग्रह एतत्याधान्येन परीक्षितम्नित्यो वा स्यात् कार्यों वेति । तत्रोक्ता दोषाः, प्रयोजनान्यप्युक्तानि । तत्र त्वेष निर्णयः
+किं पुनर्नित्यः शब्दः, आहोस्वित्कार्यः ? सङ्ग्रह एतत्प्राधान्येन परीक्षितम्नित्यो वा स्यात् कार्यो वेति । तत्रोक्ता दोषाः, प्रयोजनान्यप्युक्तानि । तत्र त्वेष निर्णयः - यद्येव नित्यः अथापि कार्यः, उभयथापि लक्षणं प्रवर्त्यम् इति ॥
 
-यद्येव नित्यः अथापि कार्यः, उभयथापि लक्षणं प्रवर्त्यम् इति ॥
+Is śabda nitya or kārya? This was examined in detail in the work Sangraha whether śabda is eternal or non-eternal. Merits and demerits on both sides were mentioned. This is the conclusion arrived at there, that, irrespective of śabda being nitya or kārya, grammar is to be written.
 
-Is sabda nitya or karya? This was examined in detail in the work Sangraha whether sabda is eternal or noneternal. Merits and demerits on both sides were mentioned. This is the conclusion arrived at there, that, irrespective of sabda being nitya or karya, grammar is to be written.
+NOTE. Sangraha is a work written by Vyādi in 100,000 verses. It is unfortunate that the work is almost lost. Mahābhāṣyakāra has already suggested that, if śabda refers to sphota, it is nitya and that, if it refers to dhvani-the sound that is produced by the vocal organs-it is kārya.
 
-NOTE. Sangraha is a work written by Vyadi in 100,000 verses. It is unfortunate that the work is almost lost. Mahābhāṣyakara has already suggested that, if sabda refers to sphota, it is nitya and that, if it refers to dhvani-the sound that is produced by the vocal organs-it is kārya.
+* एवम् is another reading.
 
-is another reading.
+Cf. येनोच्चारितेन साम्रालाङ्गुलककुदखुरविषाणिनां सम्प्रत्ययो भवति स शब्दः, अथवा प्रतीतपदार्थको लोके ध्वनिः शब्दः ॥
 
-Cf. येनोच्चारितेन सास्नालाङ्गूलककुदखुरविषाणिनां सम्प्रत्ययो भवति स शब्दः अथवा प्रतीतपदार्थको लोके ध्वनिः शब्दः ॥
+**VII.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

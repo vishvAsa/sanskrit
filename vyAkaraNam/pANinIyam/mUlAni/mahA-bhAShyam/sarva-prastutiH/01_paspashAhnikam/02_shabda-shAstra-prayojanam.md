@@ -21,85 +21,75 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**IV.**
-
 Unless one is informed of the advantages to be derived from doing a thing, one is not generally inclined to do it.*
 
 So the question arises
 
 कानि पुनः शब्दानुशासनस्य प्रयोजनानि ?
 
-What then are the advantages derived from the study of grammar and what is the authority that enjoins it? Here the word agree, though it means 'of grammar," should be taken to mean 'of the study of grammar (GTध्ययनस्य.)
+What then are the advantages derived from the study of grammar and what is the authority that enjoins it? Here the word शब्दानुशासनस्य, though it means 'of grammar," should be taken to mean 'of the study of grammar' (शब्दानुशासना-
 
-The word means not only the benefits' but also the authorities that enjoin' (a). In both the meanings the derivation of the word प्रयोजनम् is प्रयुज्यते अनेन. Kāiyaṭa under this line says
+ध्ययनस्य.)
+
+The word means not only 'the benefits' but also 'the authorities that enjoin' (प्रयोजकानि). In both the meanings the derivation of the word is प्रयुज्यते अनेन. Kaiyata under this line says
 
 किं सन्ध्योपासनादिवत् व्याकरणाध्ययनं नित्यं कर्म अथ काम्यमिति प्रश्नः
 
-It means that the question is whether the study of grammar is a nitya-karma like morning and evening ablutions (sandhyopasana) or kamya-karma. Nitya-karma is that, the performance of which is not considered to bear positive fruit and the non-performance of which is considered to produce demerit. Kamya-karma, on the other hand, is that,
+It means that the question is whether the study of grammar is a nitya-karma like morning and evening ablutions (sandhyopāsana) or kāmya-karma. Nitya-karma is that, the performance of which is not considered to bear positive fruit and the non-performance of which is considered to produce demerit. Kāmya-karma, on the other hand, is that,
 
-प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते ।
+* प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते ।
 
 (Even a fool does not attempt a thing for nothing).
 
 the performance of which bears the desired fruit and the non-performance does not bring any demerit.
 
-The above question is answered thus:--
+The above question is answered thus :-
 
 रक्षोहागमलध्वसन्देहाः प्रयोजनम्
 
-The advantages are (1) [protection (of the Vedas)], (2)[modification (of Vedic mantras)], (3) [easy means (of acquiring the knowledge of words)], and (4) area: (absence of ambiguity) and the authority is : (Vedas).
+The advantages are (1) रक्षा [protection (of the Vedas)],
 
-It is worthy of note that the compound word रक्षोहागमलघ्वसन्देहाः is in the plural and the word प्रयोजनम् is in the singular. Such a usage is sanctioned by the statement एकवच अस्य अन्यतरस्याम् (its use in singular is optional) in the sutra
+(2) ऊह: [modification (of Vedic mantras)], (3) लघु [easy means (of acquiring the knowledge of words)], and (4) असन्देहः (absence of ambiguity) and the authority is आगम: (Vedas). It is worthy of note that the compound word रक्षोहागम- लध्वसन्देहाः is in the plural and the word प्रयोजनम् is in the singular. Such a usage is sanctioned by the statement एकवच अस्य अन्यतरस्याम् (its use in singular is optional) in the sūtra
 
-रक्षा
+नपुंसकमनपुंसकेनैकवचास्यान्यतरस्याम् ।
 
-नपुंसकमनपुंसकेनैकवच्चास्यान्यतरस्याम् ।
+(P. I. 2. 69).
 
-(P. I. 2.69).
+रक्षारक्षार्थ वेदानामध्येयं व्याकरणम् । लोपागमवर्णविकारज्ञो हि सम्यग्वेदान्परिपालयिष्यतीति ॥
 
-रक्षार्थं वेदानामध्येयं व्याकरणम् । लोपागमवर्णविकारज्ञो हि सम्यग्वेदान्परिपालयिष्यतीति ॥
+To protect the Vedas, grammar is to be studied. For, only he who has a correct knowledge of the elision, the augmentation and the substitution of sounds is thoroughly capable of preserving the Vedas intact. For instance, in the Vedic expression देवा अदुह (gods milked), the regular form अदुहत is replaced by अदुह where त has been elided and र has been augmented. Similarly in the expression उद्ग्राभं च निग्राभं च (V. S. 17, 64) भू is substituted for ह.* One who is not conversant with the rules of grammar which sanction such usages may have a tendency to correct them.
 
-To protect the Vedas, grammar is to be studied. For, only he who has a correct knowledge of the elision, the augmentation and the substitution of sounds is thoroughly capable of preserving the Vedas intact. For instance, in the Vedic expression erg (gods milked), the regular form अदुहत is replaced by अदुह where त has been elided and been augmented. Similarly in the expression 3 has far
+* This is according to the descriptive grammar; for according to the historical grammar had as one of its sources.
 
-(V. S. 17, 64) is substituted for . One who is not con- versant with the rules of grammar which sanction such usages may have a tendency to correct them.
+ऊहः खल्वपिन सर्वैर्लिङ्गैर्न च सर्वाभिर्विभक्तिभिर्वेदे मन्त्रा निगदिताः । ते चावश्यं यज्ञगतेन पुरुषेण यथायथं विपरिणमयितव्याः, तान्नावैयाकरणः शक्नोति यथायथं विपरिणमयितुम् ।
 
-*This is according to the descriptive grammar; for according to the historical grammar had as one of its sources.
-
-ऊहः खल्बपि -
-
-न सर्वैर्लिङ्गेन च सर्वाभिर्विभक्तिभिर्वेदे मन्त्रा निगदिताः । ते चावश्यं यज्ञगतेन पुरुषेण यथायथं विपरिणमयितव्याः, तान्नावैयाकरणः शक्नोति यथायथं विपरिणमयितुम् । तस्मादध्येयं व्याकरणम् ।
+तस्मादध्येयं व्याकरणम् ।
 
 Modification also (is one of the advantages). Mantras are not mentioned in the Vedas in all genders and cases. They have to be necessarily modified by the priest in a sacrifice according to the context (i.e.) to suit the particular god or gods invoked. It is not possible for a non-grammarian to suitably modify them. Hence is the need to study grammar.
 
-For instance there is a mantra अग्नये त्वा जुटं निर्वपामि (V. S. I. 13. 2) in the Yajurveda. It is evident that this mantra should be pronounced when the deity to be invoked is Agni. If one is eager of getting ब्रह्मवर्चसम् (lustre of Brahman), there is an injunction that the oblation must be offered to the sun. Cf : सौर्य चरुं निर्वपेत् ब्रह्मवर्चसकामः । In that case the word अग्नये will have to be replaced by the word सूर्याय. This is possible only if he knows that the dative case singular of सूर्य is सूर्याय. Hence the knowledge of ऊह is necessary for the correct performance of Vedic ceremonies. From this one can understand that helps the яr or the sacrificer to reap the desired fruit and the for the priest to become happy through the fee he is paid for officiating as priest. Nāgöji Bhatta seems to think of the latter alone. Cf. ऊहज्ञस्य हि आर्त्विज्यलाभेन द्रव्यप्राप्तिद्वारा ऐहिकसुखसिद्धिः फलमिति बोध्यम्
+For instance there is a mantra अझये त्वा जुष्टं निर्वपामि (V. S. I. 13. 2) in the Yajurveda. It is evident that this mantra should be pronounced when the deity to be invoked is Agni. If one is eager of getting ब्रह्मवर्चसम् (lustre of Brahman), there is an injunction that the oblation must be offered to the sun. Cf: सौर्य चरुं निर्वपेत् ब्रह्मवर्चसकामः । In that case the word अझये will have to be replaced by the word सूर्याय. This is possible only if he knows that the dative case singular of सूर्य is सूर्याय. Hence the knowledge of ऊह is necessary for the correct performance of Vedic ceremonies. From this one can understand that ऊह helps the यजमान or the sacrificer to reap the desired fruit and the क्रत्विक् or the priest to become happy through the fee he is paid for officiating as priest. Nāgōji Bhatta seems to think of the latter alone. Cf.
 
-आगमः खल्वपि
+उद्दज्ञस्य हि आर्त्विज्यलभेन द्रव्यप्राप्तिद्वारा ऐहिकसुखसिद्धिः फलमिति बोध्यम् आगमः खल्वपिब्राह्मणेन निष्कारणो धर्मः पडङ्गो वेदोऽध्येयो ज्ञेयश्च । प्रधानं च पडङ्गोपु व्याकरणम् । प्रधाने च कृतो यतः फलवान्भवति ॥
 
-ब्राह्मणेन निष्कारणो धर्मः षडङ्गो वेदोऽध्येयो ज्ञेयश्च । प्रधानं च षडङ्गेषु व्याकरणम्। प्रधाने च कृतो यत्नः फलवान्भवति ॥
+Agama also [forms a (प्रयोजकम्)].
 
-āgama also [forms a प्रयोजनम् (प्रयोजकम् )].
+Veda with six angas shall be studied and understood by a Brāhmaṇa without expecting any reward. Of the six angas, grammar is important. Effort directed towards the prominent bears rich fruit.
 
-Věda with six angas shall be studied and understood by a Brāhmaṇa without expecting any reward. Of the six angas, grammar is important. Effort directed towards the prominent bears rich fruit.
+The word suggests that the study of grammar is a nitya-karma to Brāhmaṇas and a kāmya-karma to others. The word in means not cause, but fruit. The six angas are (Phonetics), (Grammar), :
 
-The word a suggests that the study of grammar is a nitya-karma to Brāhmaṇas and a kamya-karma to others. The word in for: means not cause, but fruit. The six angas are शिक्षा (Phonetics), व्याकरणम् (Grammar), छन्दः (Prosody), निरुक्तम् (Vedic interpretation), ज्योतिषम् (Astronomy) and : (The made-easies for the performance of rituals).
+(Prosody), (Vedic interpretation), (Astronomy) and: (The made-easies for the performance of rituals). Grammar is said to be important since, without its study, one is not capable of understanding the meaning of sentences.
 
-Grammar is said to be important since, without its study, one is not capable of understanding the meaning of sen- tences.
+The word agama has been taken to mean vēda and hence the word prayojana has to be interpreted as prayojaka. Since agama means also study and it is used in that sense by Mahābhāṣyakāra himself (आगमकालेन I. 1. 1.) and the study of Vyakaraṇa is considered to be a nitya-karma to Brāhmaṇas, it seems to me to be worthy of consideration whether Mahābhāṣyakāra intends that the study of Vyākaraṇa for its own sake is one of the prayojanas.
 
-The word agama has been taken to mean veda and hence the word prayojana has to be interpreted as prayojaka. Since agama means also study and it is used in that sense by Mahābhāṣyakāra himself (
+लघुलध्वर्थ चाध्येयं व्याकरणम् । ब्राह्मणेनावश्यं शब्दा ज्ञेया इति । न चान्तरेण व्याकरणं लघुनोपायेन शब्दाः शक्या विज्ञातुम् ।
 
-I. 1. 1.) and the study of Vyakarana is considered to be a nitya-karma to Brahmanas, it seems to me to be worthy of consideration whether Mahābhāṣyakāra intends that the study of Vyakarana for its own sake is one of the prayojanas.
-
-लघु-
-
-लघ्वर्थं चाध्येयं व्याकरणम् । ब्राह्मणेनावश्यं शब्दा ज्ञेया इति । न चान्तरेण व्याकरणं लघुनोपायेन शब्दाः शक्या विज्ञातुम् ।
-
-For easy grasp of words is grammar to be studied. Words should necessarily be understood by Brahmanas. There is no easy means of learning words other than grammar.
+For easy grasp of words is grammar to be studied. Words should necessarily be understood by Brāhmaṇas. There is no easy means of learning words other than grammar.
 
 If the paradigm of one noun is known, the case-forms of similar nouns are also known and hence there is no need to get by heart the forms of all nouns. Similarly if the conjugational forms of one verb is known, those of similar verbs are also known.
 
-असन्देहः-
+असन्देहःअसन्देहार्थ चाप्यव्येयं व्याकरणम् । याज्ञिकाः पठन्ति – स्थूलपृषतीमामिवाख्यीमनड्वाहीमालभेत इति । तस्यां सन्देहः - स्थूला चासौ पृषती च स्थूलपृषती, स्थूलानि वा पृषन्ति यस्याः सेयं स्थूलपृषतीति । तां नावैयाकरणः स्वरतोऽध्यवस्यतियदि पूर्वपदप्रकृतिस्वरत्वं ततो बहुव्रीहिः, अथ समासान्तोदात्तत्वं ततस्तत्पुरुष इति ॥
 
-असन्देहार्थं चाप्यध्येयं व्याकरणम् । याज्ञिकाः पठन्ति-स्थूलपृषतीमाग्निवारुणीमनड्वाहीमालभेत इति । तस्यां सन्देहः –— स्थूला चासौ पृषती च स्थूलपृपती, स्थूलानि वा पृषन्ति यस्याः सेयं स्थूलपृषतीति । तां नावैयाकरणः स्वरतोऽध्यवस्यतियदि पूर्वपदप्रकृतिस्वरत्वं ततो बहुव्रीहिः, अथ समासान्तोदात्तत्वं ततस्तत्पुरुष इति ॥
+For the absence of ambiguity is grammar to be studied. Mantras dealing with sacrifices are read thus :- Tie to the stake to propitiate Agni and Varuna a cow which is स्थूलपृषती. Here is the doubt whether the word स्थूलपृषती means 'stout and spotted,' or 'having big spots.' The correct meaning cannot be understood by a non-grammarian from its svara. If it has the udātta at the usual place of the first member of the compound, it should be taken as bahuvrihi when, it means 'having big spots'; if, on the other hand, it has the udatta at the final syllable, it should be taken as tatpuruṣa when, it means 'stout and spotted.' Having dealt with the advantages of the study of grammar in a general way, Mahabhasyakara enumerates them in detail. Kāiyaṭa says:
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -244,39 +234,37 @@ If there is preservation of the original accent of the prior member, then it is 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-For the absence of ambiguity is grammar to be studied. Mantras dealing with sacrifices are read thus:-
+"Having mentioned the important benefits, he mentions those that are accessory.* Nagōji Bhatta explains that they
 
-Tie to the stake to propitiate Agni and Varuna a cow which is quat. Here is the doubt whether the word * means 'stout and spotted,' or 'having big spots.' The correct meaning cannot be understood by a non-grammarian from its svara. If it has the udattu at the usual place of the first member of the compound, it should be taken as bahuvrihi when, it means 'having big spots'; if, on the other hand, it has the udatta at the final syllable, it should be taken as tatpuruṣa when, it means stout and spotted.'
+* मुख्यानि प्रयोजनानि प्रदश्यानुषङ्गिकाणि प्रदर्शयति are important because they are intended to get a knowledge of words and their meanings and the others are accessory since they deal with incorrect words and the usage of words in proper places etc.*
 
-Having dealt with the advantages of the study of grammar in a general way, Mahābhāṣyakāra enumerates them in detail. Kaiyaṭa says:
+इमानि च भूयः शब्दानुशासनस्य प्रयोजनानि – तेऽसुराः । दुष्टः शब्दः ।
 
-Having mentioned the important benefits, he mentions those that are accessory." Nāgōji Bhatta explains that they
+यदधीतम् । यस्तु प्रयुङ्क्ते । अविद्वांसः । विभक्ति कुर्वन्ति । यो वा इमाम् । चत्वारि ।
 
-# मुख्यानि प्रयोजनानि प्रदश्यनुषङ्गिकाणि प्रदर्शयति are important because they are intended to get a knowledge of words and their meanings and the others are accessory since they deal with incorrect words and the usage of words in proper places etc.*
-
-इमानि च भूयः शब्दानुशासनस्य प्रयोजनानि - तेऽसुराः । दुष्टः शब्दः । यदधीतम् । यस्तु प्रयुङ्क्ते । अविद्वांसः । विभक्तिं कुर्वन्ति । यो वा इमाम् । चत्वारि उत त्वः । सक्तुमिव । सारस्वतीम् । दशम्यां पुत्रस्य । सुदेवो असि वरुण । इति
+उत त्वः । सक्तुमिव | सारस्वतीम् । दशम्यां पुत्रस्य | सुदेवो असि वरुण । इति
 
 These also are the benefits to be accrued by the study of grammar, तेऽसुराः etc.
 
-The expression तेऽसुराः etc., are generally at the com - mencement of some Vedic texts which are explained in detail below. They are thirteen in number.
+The expression तेऽसुराः etc., are generally at the commencement of some Vedic texts which are explained in detail below. They are thirteen in number.
 
-तेऽसुराः-
+तेऽसुराःतेऽसुरा हेऽलयो हेऽलय इति कुर्वन्तः पराबभूवुः । तस्माद् ब्राह्मणेन न म्लेच्छितवै, नापभाषितवै, म्लेच्छो ह वा एप यदपशब्दः । म्लेच्छा मा भूमेत्यध्येयं व्याकरणम् ।
 
-तेऽसुरा हेऽलयो हेऽलय इति कुर्वन्तः पराबभूवुः । तस्माद् ब्राह्मणेन न म्लेच्छितवै, नापभाषितवै, म्लेच्छो ह वा एष यदपशब्दः । म्लेच्छा मा भूमेत्यध्येयं व्याकरणम् । [तेऽसुराः] +
+[तेऽसुराः] t
 
-Those asuras pronouncing helayah helayah baffled in their attempt. Hence no mleccha word is to be pronounced by a Brahmana; (i.e.) no word not sanctioned by grammar is to be pronounced; mleccha means word which is not sanctioned by grammar. In order that we may not become mlecchas (the users of corrupt words), grammar is to be studied.
+Those asuras pronouncing helayah helayah were baffled in their attempt. Hence no mleccha word is to be pronounced by a Brāhmaṇa; (i.e.) no word not sanctioned by grammar is to be pronounced; mleccha means word which is not sanctioned by grammar. In order that we may not become mlecchas (the users of corrupt words), grammar is to be studied.
 
-तेषां प्रधानत्वं च पदपदार्थज्ञानाधीनत्वेनान्तरङ्गत्वात् । वक्ष्यमाणानां च बहिरङ्गशब्दापशब्दप्रयोगविधिनिषेधविषयत्वादानुषङ्गिकत्वं बोध्यम् ।
+* तेषां प्रधानत्वं च पदपदार्थज्ञानाधीनत्वेनान्तरज्ञत्वात् । यक्ष्यमाणानां च बहिरङ्गशब्दापशब्दप्रयोगविधिनिषेधविषयत्वादानुपङ्गिकत्वं बोध्यम् ।
 
-+ ते अमुराः indicates that the topic dealing with it is closed. The same method is followed in दुष्टः शब्दः etc.
+† ते असुराः indicates that the topic dealing with it is closed. The same method is followed in दुष्टः शब्द: etc.
 
-The expression हेऽलयो हेऽलयः is the incorrect one that is referred to. The mistakes here are according to some, the non-use of pluta and prakrtibhāva (i.e.) हेऽलयो हेऽलयः should have been pronounced as हे ३ अलयः हे ३ अलयः Others think that the correct form is हे हे अरयः
+The expression हेऽलयो हेऽलयः is the incorrect one that is referred to. The mistakes here are according to some, the non-use of pluta and prakrtibhāva (i.e.) हेऽलयो हेऽलय: should have been pronounced as हे ३ अलयः हे ३ अलयः Others think that the correct form is हे हे अरयः *
 
-On considering the use of the word it appears that the statement
+On considering the use of the word म्लेच्छितवै it appears that the statement
 
-तेऽसुरा हेऽलयो हेऽलय इति कुर्वन्तः परावभूवुः । तस्माद् ब्राह्मणेन न म्लेच्छितवै ।
+तेऽसुरा हेऽलयो हेऽलय इति कुर्वन्तः पराबभूवुः । तस्माद् ब्राह्मणेन न म्लेच्छितवै ।
 
-is a quotation from some previous work. The expression a म्लेच्छितवै is explained by Mahābhāsyakāra by न अपभाषितवै. The reason for such an interpretation is said that the word म्लेच्छः is freely used to denote ungrammatical word or expression. The word म्लेच्छाः may also mean 'censured beings.' Bhartrhari in his Pradipikā says that तेऽसुराः ... is an arthavāda and म्लेच्छा मा भूम means, according to some, मा पराभूम.
+is a quotation from some previous work.t The expression न म्लेच्छितवै is explained by Mahābhāṣyakāra by न अपभाषितवै. The reason for such an interpretation is said that the word म्लेच्छ: is freely used to denote ungrammatical word or expression. The word म्लेच्छा: may also mean 'censured beings.' Bhartrhari in his Pradīpikā says that तेऽसुराः ... is an arthavāda and म्लेच्छा मा भूम means, according to some, मा
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -336,33 +324,31 @@ Grammar must be studied so that we do not become barbarians.
 
 <details><summary>Subrahmanya Sastri</summary>
 
+पराभूम.
+
 दुष्टः शब्दः ।
 
-दुष्टः शब्दः स्वरतो वर्णतो वा मिथ्याप्रयुक्तो न तमर्थमाह । स वाग्वज्रो यजमानं हिनस्ति यथेन्द्रशत्रुः स्वरतोऽपराधात् ॥ इति दुष्टान् शब्दान् मा प्रयुक्ष्महीत्यध्येयं व्याकरणम् [दुष्टः शब्दः ]
+दुष्टः शब्दः स्वरतो वर्णतो वा मिथ्याप्रयुक्तो न तमर्थमाह ।
 
-Word that is incorrectly pronounced either from the standpoint of svara (accent) or varna ( letter) gives the nondesired meaning and hence is not able to convey the desired
+स वाग्वज्रो यजमानं हिनस्ति यथेन्द्रशत्रुः स्वरतोऽपराधात् ॥ इति दुष्टान् शब्दान् मा प्रयुक्ष्महीत्यध्येयं व्याकरणम् [दुष्टः शब्द:]
 
-तत्र केचिदाहुः " है हेप्रयोगे हैहयोः" इति लुते प्रकृतिभावे च कर्तव्ये तदकरणं म्लेच्छन-
+Word that is incorrectly pronounced either from the standpoint of svara (accent) or varna (letter) gives the non-desired meaning and hence is not able to convey the desired
 
-मिति । पदद्विवंचने कार्ये वाक्यद्विर्वचनं त्वं च म्लेच्छनमित्यपरे ।
+* तत्र केचिदाहुः "हेहेप्रयोगे हेहयोः" इति लुते प्रकृतिभावे च कर्तव्ये तदकरणं म्लेच्छनमिति । पदद्विर्वचने कार्ये वाक्यद्विर्वचनं लवं च म्लेच्छनमित्यपरे ।
 
-Cf. 1 हेलो हेऽलव इति वदन्तः पराबभूवुः तस्मान्न ब्राह्मणो म्लेच्छेत्
+Cf. + हेऽलयो हेऽलय इति वदन्तः पराबभूवुः ... तस्मान्न ब्राह्मणो म्लेच्छेत्
 
-Satapatha III. 2, 1, 23 & 24).
+S'ntapatha III. 2, 1, 23 & 24).
 
 meaning. It serves as speech-thunderbolt and brings out the ruin of the sacrificer as the word which was pronounced with a wrong accent. In order that we may not use wrong words, grammar is to be studied.
 
-The allusion referred to is this:-Vrtra, an asura, wanted to bring forth a son who could kill Indra, his foe. So he performed a sacrifice in which he pronounced the mantra which means may you, Indrasatru flourish.' Here the word is capable of giving two meanings:the slayer of Indra and one who could be slain by Indra. If it should convey the former meaning, the last syllable is to be accented and if it is the latter, the word should be accented in its usual place. Vrtra wanted only the slayer of Indra. But, while pronouncing the mantra, he pronounced the word : in hot haste by accenting it on the first syllable of the word Indra. The result was that he got a son who could be slain by Indra.
+The allusion referred to is this:—Vrtra, an asura, wanted to bring forth a son who could kill Indra, his foe. So he performed a sacrifice in which he pronounced the mantra which means 'may you, Indraśatru flourish.' Here the word is capable of giving two meanings :- the slayer of Indra and one who could be slain by Indra. If it should convey the former meaning, the last syllable is to be accented and if it is the latter, the word should be accented in its usual place. Vrtra wanted only the slayer of Indra. But, while pronouncing the mantra, he pronounced the word in hot haste by accenting it on the first syllable of the word Indra. The result was that he got a son who could be slain by Indra.
 
-This stanza seems to be an adaptation of the following stanza found in the पाणिनीयशिक्षा ।
+This stanza seems to be an adaptation of the following stanza found in the पाणिनीयशिक्षा |
 
 मन्त्रो हीनः स्वरतो वर्णतो वा मिथ्याप्रयुक्तो न तमर्थमाह ।
 
-स वाग्वज्रो यजमानं हिनस्ति यथेन्द्रशत्रुः स्वरतोऽपराधात् ॥
-
-A doubt may arise why the incorrect pronunciation of words should bring out the destruction of the sacrificer and not the officiating priest though it is the latter who actually mispronounces the word. Since the priest is only paid for it, neither the gain accrued by the correct pronunciation, nor the loss accrued by the incorrect pronunciation is considered to affect him.
-
-The enumeration of तेऽसुराः and दुष्टः शब्दः is to make the Brahmanas realise that, if they are ignorant of grammar, they will be disqualified to officiate as priests in sacrifices, If, in spite of their ignorance, they are chosen, they will be instrumental in bringing ruin to the sacrificer who chooses them.
+स वाग्वज्रो यजमानं हिनस्ति यथेन्द्रशत्रुः स्वरतोऽपराधात् ||
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -418,25 +404,15 @@ Grammar must be studied so that we do not employ flawed words.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-यदधीतम् —
+A doubt may arise why the incorrect pronunciation of words should bring out the destruction of the sacrificer and not the officiating priest though it is the latter who actually mispronounces the word. Since the priest is only paid for it, neither the gain accrued by the correct pronunciation, nor the loss accrued by the incorrect pronunciation is considered to affect him.
 
-यदधीतमविज्ञातं निगदेनैव शब्द्यते 1
+The enumeration of and : is to make the Brāhmanas realise that, if they are ignorant of grammar, they will be disqualified to officiate as priests in sacrifices. If, in spite of their ignorance, they are chosen, they will be instrumental in bringing ruin to the sacrificer who chooses them.
 
-अनग्नाविव शुष्कैधो न तज्ज्वलति कर्हिचित् ॥
+यदधीतम्यदधीतमविज्ञातं निगदेनैव शब्द्यते ।
 
-तस्मादनर्थकं माधिगीष्महीत्यध्येयं व्याकरणम् [ यदधीतम् ] ।
+अनग्नाविव शुष्कैधो न तज्ज्वलति कर्हिचित् ||
 
-That which is studied (at the feet of the preceptor) and is often repeated as was taught by him without its meaning being understood does not shine (i.e. is of no practical utility) like dry fuel thrown on ashes. In order that we may not study anything without advantage, the knowledge of grammar is necessary.
-
-From this it is evident that there is no use of studying anything without understanding its sense. Much more is it so with respect to the study of the Vedas. That Mahabhāṣyakāra cites this only with special reference to the study of the Vedas is seen from the fact that this stanza with a slight modification forms the supplement, in Nirukta, to the stanza
-
-स्थाणुरयं भारहारः किलाभूदेवीत्य वेदं न विजानाति योऽर्थम् ।
-
-योऽर्थज्ञ इत्सकलं भद्रमश्नुते नाकमेति ज्ञानविधूतपाप्मा । ( N. I. 6. 2.)
-
-It means this:-He who studies Veda without knowing its meaning is evidently a pillar serving as rest for loads; but, on the other hand, he who understands the meaning gets all kinds of happiness and reaches Heaven after having his sins removed with his knowledge.
-
-The Nirukta reading is यद्गृहीतम् instead of यदधीतम्.
+तस्मादनर्थकं माधिगीप्महीत्यध्येयं व्याकरणम् [यदधीतम्] |
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -489,67 +465,85 @@ Therefore, grammar must be studied so that we do not study fruitlessly.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-यस्तु प्रयुक्ते-
+That which is studied (at the feet of the preceptor) and is often repeated as was taught by him without its meaning being understood does not shine (i.e. is of no practical utility) like dry fuel thrown on ashes. In order that we may not study anything without advantage, the knowledge of grammar is necessary.
 
-यस्तु प्रयुङ्क्ते कुशलो विशेषे शब्दान्यथावद् व्यवहारकाले ।
+From this it is evident that there is no use of studying anything without understanding its sense. Much more is it so with respect to the study of the Vedas. That Mahābhāṣyakāra cites this only with special reference to the study of the Vedas is seen from the fact that this stanza with a slight modification forms the supplement, in Nirukta, to the stanza
 
-सोऽनन्तमाप्नोति जयं परत्र वाम्योगविद् दुष्यति चापशब्दैः ||
+स्थाणुरयं भारहारः किलाभूदेधीत्य वेदं न विजानाति योऽर्थम् ।
+
+योऽर्थञ्च इत्सकलं भद्रमश्नुते नाकमेति ज्ञानविधूतपाप्मा । (N. I. 6. 2.)
+
+It means this :-He who studies Veda without knowing its meaning is evidently a pillar serving as rest for loads; but, on the other hand, he who understands the meaning gets all kinds of happiness and reaches Heaven after having his sins removed with his knowledge.
+
+The Nirukta reading is instead of यदधीतम्.
+
+यस्तु प्रयुङ्क्तेयस्तु प्रयुङ्क्ते कुशलो विशेषे शब्दान्यथावद् व्यवहारकाले ।
+
+सोऽनन्तमाप्नोति जयं परत्र वाग्योगविद् दुष्यति चापशब्दैः ॥
 
 The learned grammarian who uses the right word in the right place gets unbounded success elsewhere, while the other man (the non-grammarian) fares ill by the use of incorrect words.
 
-Mahābhāṣyakāra evokes a discussion on the subject of the verb दुष्यति. The पूर्वपक्ष is that वाग्योगवित् which immediately precedes दुष्यति is its subject and the सिद्धान्त is that अवारयोगवित् is understood before दुष्यति and it alone can form its subject. The discussion runs as follows:-
-
-कःWho?
+Mahābhāṣyakāra evokes a discussion on the subject of the verb दुष्यति. The पूर्वपक्ष is that वाग्योगवित् which immediately precedes दुष्यति is its subject and the सिद्धान्त is that अवाग्योगवित् is understood before दुष्यति and it alone can form its subject. The discussion runs as follows :- कः – Who ?
 
 वाग्योगविदेव – Evidently the grammarian !
 
-कुत एतत् - On what authority is this?
+कुत एतत् – On what authority is this ?
 
-यो हि शब्दान् जानाति अपशब्दानप्यसौ जानाति यथैव हि शब्दज्ञाने धर्मः एवम् अपशब्दज्ञानेऽपि अधर्मः । अथ वा भूयानधर्मः प्राप्नोति — भूयांसोऽपशब्दाः, अल्पीयांसः शब्दाः, एकैकस्य हि शब्दस्य बहवोऽपभ्रंशाः । तद्यथा गौरित्यस्य शब्दस्य गावी गोणी गोता गोपोतलिका इत्येवमादयो अपभ्रंशाः ॥
+यो हि शब्दान् जानाति अपशब्दानप्यसौ जानाति; यथैव हि शब्दज्ञाने धर्मः एवम् अपशब्दज्ञानेऽपि अधर्मः । अथ वा भूयानधर्मः प्राप्नोति - भूयांसोऽपशब्दाः, अल्पीयांस: शब्दाः, एकैकस्य हि शब्दस्य बहवोऽपभ्रंशाः । तद्यथा - गौरित्यस्य शब्दस्य गावी गोणी गोता गोपोतलिका इत्येवमादयो अपभ्रंशाः ॥
 
-For he who knows the correct words knows also incorrect ones. As merit accrues with the knowledge of correct words, demerit also accrues with that of incorrect words. Or, the greater becomes the demerit since the incorrect words are greater in number; for every correct word is mispronounced in many ways; for instance the correct word : (which denotes cow) is mispronounced in many ways like गावी, गोणी, गोता, गोपोतलिका etc. (It must be borne in mind that the word off when it means a sack is correct).
+For he who knows the correct words knows also incorrect ones. As merit accrues with the knowledge of correct words, demerit also accrues with that of incorrect words. Or, the greater becomes the demerit since the incorrect words are greater in number; for every correct word is mispronounced in many ways; for instance the correct word गौ: (which denotes cow) is mispronounced in many ways like गावी:
 
-अथ योऽवाम्योगवित् ? – Then what about the non-grammarian ?
+गोणी, गोता, गोपोतलिका etc. (It must be borne in mind that the word गोणी when it means a sack is correct).
+
+अथ योऽवाम्योगवित् ? - Then what about the non-grammarian ?
 
 अज्ञानं तस्य शरणम् – Ignorance is his resort.
 
 विषम उपन्यासः । नात्यन्ताय अज्ञानं शरणं भवितुमर्हति । यो ह्यजानन् वै ब्राह्मणं हन्यात् सुरां वा पिवेत्, सोऽपि मन्ये पतितः स्यात् ।
 
-Illogical is the argument. Ignorance cannot completely serve as a resort. He who murders a Brāhmaṇa, or who drinks liquor without knowing that either brings forth sin is, I think, a sinner.
+Illlogical is the argument. Ignorance cannot completely serve as a resort. He who murders a Brāhmaṇa, or who drinks liquor without knowing that either brings forth sin is, I think, a sinner.
 
-एवं तर्हि, सोऽनन्तमाप्नोति जयं परत्र वाग्योगवित् ; दुप्यति चापशब्दैः ।
+एवं तर्हि, सोऽनन्तमाप्नोति जयं परत्र वाग्योगवित्; दुष्यति चापशब्दैः ।
 
-(Here it must be understood that he reads it in such a way as to stop after an so that it may be taken as the subject of arrafa in the previous line).
+(Here it must be understood that he reads it in such a way as to stop after वाग्योगवित् so that it may be taken as the subject of आप्नोति in the previous line).
 
-If so सोऽनन्तम् ............अपशब्दः ।
+If so सोऽनन्तम्
 
-5:? Who?
+कः ? Who?
 
 अवाग्योगविदेव – Evidently the non-grammarian.
 
-अथ यो वाग्योगवित् ? Then, what about the grammarian ? विज्ञानं तस्य शरणम् – Knowledge is his resort.
+अथ यो वाग्योगवित् ? Then, what about the grammarian?
 
-क पुनरिदं पठितम् – Is there any book where this is said ? भ्राजा नाम श्लोकाः – The slokas named bhrāja.
+विज्ञानं तस्य शरणम् – Knowledge is his resort.
 
-किं च भोः श्लोका अपि प्रमाणम् ? Oh sir, do ślōkas also stand as authority ?
+अपशब्दैः ।
 
-किं चातः ? What if ?
+क पुनरिदं पठितम् – Is there any book where this is said?
 
-यदि श्लोका अपि प्रमाणम्, अयमपि प्रमाणं भवितुमर्हति-
+आजा नाम श्लोकाः – The ślokas named bhrāja.
 
-यदुदुम्बरवर्णानां घटीनां मण्डलं महत् ।
+किं च भोः श्लोका अपि प्रमाणम् ? Oh sir, do ślokas also stand as authority ?
 
-पीतं न गमयेत्स्वर्ग किं तत्क्रतुगतं नयेत् ॥ इति
+किं चातः ? What if?
 
-If ślōkas also stand as authority, this ślōka which meanswhen jars of red liquor drunk cannot lead to Heaven, how can a drop of the same drink in sacrifices do it?-also may serve as authority.
+यदि श्लोका अपि प्रमाणम्, अयमपि प्रमाणं भवितुमर्हतियदुदुम्बरवर्णानां घटीनां मण्डलं महत् ।
 
-प्रमत्तगीत एष तत्रभवतः This is the expression of the revered when he is not in right mood.
+पीतं न गमयेत्स्वर्ग किं तत्कतुगतं नयेत् ॥ इति
 
-यस्तु अप्रमत्तगीतस्तत् प्रमाणम् [ यस्तु प्रयुङ्क्ते ]. That which is said when he is in right mood is an authority.
+If ślokas also stand as authority, this śloka which meanswhen jars of red liquor drunk cannot lead to Heaven, how can a drop of the same drink in sacrifices do it?-also may serve as authority.
 
-The sentence क्व पुनरिदं पठितम् ? means के एप यत्र पुनरिदं Tag? The slokas named bhrāja are ascribed to Katyayana. Kaiyaţa says that, though this verse in question (E) is one among bhrāja ślōkas, it is still taken to be authority since it agrees in meaning with the Vedic text':: सम्याज्ञातः सुष्ठु प्रयुक्तः स्वर्गे लोके कामधुग्भवति.'
+प्रमत्तगीत एष तन्नभवतः This is the expression of the revered when he is not in right mood.
 
-He again says that gufa is taken to be the predicate of अवारयोगवित् and not वाग्योगवित् on the authority of the maxim प्रकरणात् सामर्थ्यं बलीयः (Capacity to qualify is stronger than proximity); here the word ur means only fafa (proximity) (i.e.) the word gera is capable of being taken only with अवारयोगवित् though the word वाग्योगवित् is near it.
+यस्तु अप्रमत्तगीतस्तत् प्रमाणम् [यस्तु प्रयुङ्क्ते]. That which is said when he is in right mood is an authority.
+
+The sentence क पुनरिदं पठितम् ? means क एप यत्र पुनरिदं
+
+पठितम् ? The ślokas named bhrāja are ascribed to Katyayana. Kaiyata says that, though this verse in question (यस्तु प्रयुङ्क्ते) is one among bhrāja ślokas, it is still taken to be authority since it agrees in meaning with the Vedic text 'एकः शब्दः
+
+सम्यग्ज्ञातः सुष्ठु प्रयुक्तः स्वर्गे लोके कामधुरभवति.'
+
+He again says that दुष्यति is taken to be the predicate of अवारयोगवित् and not वाग्योगवित् on the authority of the maxim प्रकरणात् सामर्थ्य बलीय: (Capacity to qualify is stronger than proxinity); here the word प्रकरण means only सन्निधि (proximity) (i.e.) the word दुष्यति is capable of being taken only with अवारयोगवित् though the word वाग्योगवित् is near it. From this it is evident that one gets all happiness only when he is capable of using the right word in the right place. This suggests that only such persons will be chosen to officiate as priests. This can be done only with the knowledge of grammar. Hence grammar helps Brāhmaṇas to get fees in the sacrifices and success elsewhere.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -702,15 +696,11 @@ but that which was sung without error is an authoritative means of knowledge.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-From this it is evident that one gets all happiness only when he is capable of using the right word in the right place. This suggests that only such persons will be chosen to officiate as priests. This can be done only with the knowledge of grammar. Hence grammar helps Brāhmaṇas to get fees in the sacrifices and success elsewhere.
+अविद्वांसः अविद्वांसः प्रत्यभिवादे नाम्नो ये न प्लुतिं विदुः ।
 
-अविद्वांसः-
+कामं तेषु तु विप्रोष्य स्त्रीप्विवायमहं वदेत् ॥
 
-अविद्वांसः प्रत्यभिवादे नाम्नो ये न प्लुतिं विदुः ।
-
-कामं तेषु तु विप्रोप्य स्त्रीविवायमहं वदेत् ॥
-
-अभिवादे स्त्रीवन्मा भूमेत्यध्येयं व्याकरणम् [ अविद्वांसः ]
+अभिवादे स्त्रीवन्मा भूसेत्यध्येयं व्याकरणम् [ अविद्वांसः ]
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -769,7 +759,7 @@ Grammar must be studied so that we do not become like women in returning a salut
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - 0.4.6 विभक्तिं कुर्वन्ति</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - 0.4.6 विभक्तिं कुर्वन्ति याज्ञिकाः</summary>
 
 - **विभक्तिं कुर्वन्ति** - याज्ञिकाः पठन्ति- '+++(अग्निहोत्रे कुक्षिपीडादाव् अग्निदैवतेष्टिमन्त्राः)+++ प्रयाजाः सविभक्तिकाः कार्याः' इति । न चान्तरेण व्याकरणं प्रयाजाः सविभक्तिकाः शक्याः कर्तुम् ॥ (विभक्तिं कुर्वन्ति ॥)
 </details>
@@ -778,15 +768,13 @@ Grammar must be studied so that we do not become like women in returning a salut
 
 <details><summary>Subrahmanya Sastri</summary>
 
-Those illiterate persons who do not know that pluti (the use of three matras) must be made use of while blessing a man who prostrates, must be prostrated in the same way as women after one returns to his place after some time and be told by him that he is such by name. Grammar is to be studied lest we should be treated like women in abhivadana.
+Those illiterate persons who do not know that pluti (the use of three matrās) must be made use of while blessing a man who prostrates, must be prostrated in the same way as women after one returns to his place after some time and be told by him that he is such by name. Grammar is to be studied lest we should be treated like women in abhivādana. From this we learn that knowledge of grammar is needed to keep up one's dignity as a learned Brāhmaṇa.
 
-From this we learn that knowledge of grammar is needed to keep up one's dignity as a learned Brahmana.
+विभक्ति कुर्वन्तियानिकाः पठन्ति " प्रयाजाः सविभक्तिकाः कार्याः " इति ।
 
-विभक्ति कुर्वन्ति-
+न चान्तरेण व्याकरणं प्रयाजाः सविभक्तिकाः शक्याः कर्तुम् ।
 
-याज्ञिकाः पठन्ति “ प्रयाजाः सविभक्तिकाः कार्याः " इति ।
-
-न चान्तरेण व्याकरणं प्रयाजाः सविभक्तिकाः शक्याः कर्तुम् । [विभक्तिं कुर्वन्ति ]
+[विभक्ति कुर्वन्ति]
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -829,19 +817,17 @@ And without grammar the fore-offerings cannot be performed with case affixes.
 
 <details><summary>Subrahmanya Sastri</summary>
 
-Chapters dealing with sacrifices read that the prayāja mantras should be recited with the proper cases. But for the knowledge of grammar, it is not possible to do.
+Chapters dealing with sacrifices read that the prayāja mantras should be recited with the proper cases. But for the knowledge of grammar, it is not possible to do. Prayājas are the subsidiary homas in the Darśapūrṇamāsa sacrifice. It is a duty enjoined by the Vedas to be performed by a house-holder in the same way as sthalipaka enjoined by the Smrtis to be performed by the same person. Even though the mantras for prayāja homas are completely read, yet he is allowed to perform an isti if the yajamana is attacked of stomach-ache after adhana or meets with a great disaster within a year, where the deity to be invoked is Agni. Hence while performing it, he is to change the mantras in such a way as to suit it.
 
-Prayajas are the subsidiary hōmas in the Darsapurṇamasa sacrifice. It is a duty enjoined by the Vedas to be performed by a house-holder in the same way as sthalipaka enjoined by the Smṛtis to be performed by the same person. Even though the mantras for prayāja hōmas are completely read, yet he is allowed to perform an iṣti if the yajamāna is attacked of stomach-ache after adhana or meets with a great disaster within a year, where the deity to be invoked is Agni. Hence while performing it, he is to change the mantras in such a way as to suit it.
+This is the same as the ऊह mentioned before. Hence it is clear that the second set of prayojanas mentioned is quotation from previous author or authors.
 
-This is the same as the mentioned before. Hence it is clear that the second set of prayojanas mentioned is quotation from previous author or authors.
+यो वा इमाम्यो वा इमां पदशः स्वरशोऽक्षरशश्च वाचं विदधाति, स आर्विजीनो भवति ।
 
-यो वा इमाम्-
-
-यो वा इमां पदशः स्वरशोऽक्षरशश्च वाचं विदधाति स आर्त्विजीनो भवति । आर्त्विजीनाः स्याम इत्यध्येयं व्याकरणम् । यो वा इमाम् ॥
+आर्विजीनाः स्याम इत्यध्येयं व्याकरणम् । यो वा इमाम् ॥
 
 He who is capable of pronouncing the mantras correctly with respect to words, accent and letters is fit to become a sacrificer or to officiate as priest in sacrifices. Grammar is to be studied so that we may be qualified to become priests or to perform sacrifices.
 
-The word आर्त्विजीनः means a sacrificer if it is split as ऋत्विजमर्हति on the strength of the sutra यशत्विग्भ्यां घखत्री (P.). It means a priest if it is split as ऋत्विक्कर्म अर्हति on the strength of the Vārttika यज्ञत्विग्भ्यां तत्कर्माहतीत्युपसङ्ख्यानम्.
+The word आर्विजीनः means a sacrificer if it is split as ऋत्विजमर्हति on the strength of the sutra यज्ञत्विरभ्यां घखत्रौ (P.). It means a priest if it is split as ऋत्विक्कर्म अर्हति on the strength of the Vārttika यज्ञत्विरभ्यां तत्कर्मार्हतीत्युपसङ्ख्यानम्.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -895,57 +881,55 @@ The word आर्त्विजीनः means a sacrificer if it is split as 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-This is also more or less the same as mentioned in यस्तु प्रयुङ्क्ते कुशलो विशेषे etc.
+This is also more or less the same as mentioned in यस्तु
 
-चत्वारि-
+प्रयुङ्क्ते कुशलो विशेषे etc.
 
-चत्वारि शृङ्गा त्रयो अस्य पादा द्वे शीर्षे सप्त हस्तासो अस्य ।
+चत्वारिचत्वारि शृङ्गा त्रयो अस्य पादा द्वे शीर्षे सप्त हस्तासो अस्य ।
 
-त्रिधा बद्धो वृषभो रोरवीति महो देवो मर्त्यां आविवेश || इति
+त्रिधा बद्धो वृषभो रोरवीति महो देवो मर्त्या आविवेश || इति चत्वारि शृङ्गाणि – चत्वारि पदजातानि, नामाख्यातोपसर्गनिपाताश्च । त्रयो अस्य पादाः - त्रयः कालाः, भूतभविष्यद्वर्तमानाः । द्वे शीर्षे — द्वौ शब्दात्मानौ, नित्यः कार्यश्च ।
 
-चत्वारि शृङ्गाणि चत्वारि पदजातानि नामाख्यातोपसर्गनिपाताश्च । त्रयो अस्य पादाः——-त्रयः कालाः, भूतभविष्यद्वर्तमानाः । द्वे शीर्षे — द्वौ शब्दात्मानौ, नित्यः कार्यश्च । सप्त हस्तासो अस्य - सप्त विभक्तयः । त्रिधा बद्धः, त्रिषु स्थानेषु बद्धः, उरसि कण्ठे शिरसीति । वृषभो, वर्षणात् । रोरवीति, शब्दं करोति । कुत एतत् ? रौतिः शब्दकर्मा। महो देवो मर्त्यां आविवेशेति महान् देवः, शब्दः मर्त्याः, मरणधर्माणो मनुष्याः ; तान् आविवेश । महता देवेन नः साम्यं यथा स्यात् इत्यध्येयं व्याकरणम् ॥
+सप्त हस्तासो अस्य – सप्त विभक्तयः । त्रिधा बद्धः, त्रिषु स्थानेषु बद्धः, उरसि कण्ठे शिरसीति । वृषभो, वर्षणात् । रोरवीति, शब्दं करोति । कुत एतत् ? रौतिः शब्दकर्मा | महो देवो मर्त्या आविवेशेति – महान् देवः, शब्दः; मर्त्याः, मरणधर्माणो मनुष्याः; तान् आविवेश | महता देवेन नः साम्यं यथा स्यात् इत्यध्येयं व्याकरणम् ||
 
-The Vrsabha which has four horns, three feet, two heads and seven hands and which is bound in three places cries that the Great God entered the mortals. The four horns-the four parts of speech-noun, verb, upasarga (preposition) and nipata. Its three feet-the three tenses, past, future and present. Two heads-the two kinds of sabda, nitya (eternal) and karya (non-eternal). Its seven hands-the seven cases. It is bound three-fold-It is bound at three placeschest, neck and head. The word vrsabha is derived from the root vrs (4). The word reffa means 'makes noise.' Whence is it? The root means to make noise. The Great God entered the mortals-the Great God is sabda; the word H: literally means mortals and hence men; He entered them, Grammar is to be studied so that we may become one with the Great God.
+The Vṛṣabha which has four horns, three feet, two heads and seven hands and which is bound in three places cries that the Great God entered the mortals. The four horns-the four parts of speech-noun, verb, upasarga (preposition) and nipāta. Its three feet-the three tenses, past, future and present. Two heads-the two kinds of śabda, nitya (eternal) and karya (non-eternal). Its seven hands-the seven cases. It is bound three-fold-It is bound at three placeschest, neck and head. The word vṛṣabha is derived from the root vrş (वृष). The word रोरवीति means 'makes noise.' Whence is it? The root means to make noise. The Great God entered the mortals-the Great God is śabda; the word मर्त्याः literally means mortals and hence men; He entered them. Grammar is to be studied so that we may become one with the Great God.
 
-महो देवः here refers to शब्दब्रह्म. It has already been mentioned that Indian Grammarians recognise four phases of speech-sound, of which is considered to be nitya and the other three पश्यन्ती, मध्यमा and वैखरी are kārya. The word arfa in the Bhāṣya text refers, in the opinion of Nagōji Bhatta, to the four phases of speech-sound, since, otherwise at the end dedaqar: cannot be appropriate. But from the following reading of Nirukta चत्वारि पदजातानि नामाख्याते चोपसर्गनिपाताश्च I think Mahābhāsyakāra also may have had the same reading. Though upasargas are only nipatas at a particular setting, yet they have been mentioned following the maxim called गोबलीवर्दन्याय. साम्यम् is interpreted by Nāgōji Bhatta to refer to on the strength of the Karika of Bhartṛhari,
+महो देव: here refers to शब्दब्रह्म. It has already been mentioned that Indian Grammarians recognise four phases of speech-sound, of which परा is considered to be nitya and the other three पश्यन्ती, मध्यमा and वैखरी are karya. The word पदजातानि in the Bhasya text refers, in the opinion of Nagōji Bhatta, to the four phases of speech-sound, since, otherwise च at the end नामाख्यातोपसर्गनिपाताः cannot be appropriate. But from the following reading of Nirukta चत्वारि पदजातानि नामाख्याते चोपसर्गनिपाताश्च I think Mahābhāṣyakāra also may have had the same reading. Though upasargas are only nipātas at a particular setting, yet they have been mentioned following the maxim called गोबलीवर्दन्याय. साम्यम् is interpreted by Nāgōji Bhatta to refer to सायुज्यम् on the strength of the Karika of Bhartrhari,
 
-अपि प्रयोक्तुरात्मानं शब्दमन्तरवस्थितम् । प्राहुर्महान्तमृषभं येन सायुज्यमिप्यते ॥
+अपि प्रयोक्तुरात्मानं शब्दमन्तरवस्थितम् ।
 
-The Rkaf...is the third Rk in the 58th Sukta of the fourth mandala in Rgvēda. Sāyaṇācārya, in his Bhāṣya, says that since the presiding deity of this Rk is one of five deities, this Rk is interpreted in five ways : Cf.
+प्राहुर्महान्तमृषभं येन सायुज्यमिष्यते ॥
 
-सूक्तस्य अग्निसूर्यादिपञ्चदेवतात्मकत्वात् पञ्चधा अयं मन्त्रो व्याख्येयः । तथापि निरुक्ता क्तरीत्या यज्ञात्मकाग्नेः सूर्यस्य च प्रकाशकत्वेन तत्परतया व्याख्यायते
+The Rk चत्वारि शृङ्गा...is the third Rk in the 58th Sūkta of the fourth mandala in Rgveda. Sayanacarya, in his Bhasya, says that since the presiding deity of this Rk is one of five deities, this Rk is interpreted in five ways: Cf.
 
-The same Rk is commented upon in Yaska's Nirukta XIII, 1-7. The expression चत्वारि, Mahābhāsyakāra says, is taken by others to refer to the following Rk. This clearly shows that this set of prayojanas was in vogue long before the time of Mahābhāṣyakāra.
+सूक्तस्य अग्निसूर्यादिपञ्चदेवतात्मकत्वात् पञ्चधा अयं मन्त्रो व्याख्येयः । तथापि निरुक्तात्करीत्या यज्ञात्मकाग्नेः सूर्यस्य च प्रकाशकत्वेन तत्परतया व्याख्यायते ....
 
-अपर आह-
+The same Rk is commented upon in Yaska's Nirukta XIII, 1-7. The expression चत्वारि, Mahābhāṣyakāra says, is taken by others to refer to the following Rk. This clearly shows that this set of prayojanas was in vogue long before the time of Mahābhāṣyakāra.
 
-चत्वारि वाक्परिमिता पदानि तानि विदुर्ब्राह्मणा ये मनीषिणः ।
+अपर आहचत्वारि वाक्परिमिता पदानि तानि विदुर्ब्राह्मणा ये मनीषिणः ।
 
 गुहा त्रीणि निहिता नेङ्गयन्ति तुरीयं वाचो मनुष्या वदन्ति ।
 
-चत्वारि वाक्परिमिता पदानि चत्वारि पदजातानि, नामाख्यातोपसर्गनिपाताश्च । तानि विदुर्ब्राह्मणा ये मनीषिणः । मनस ईषिणो, मनीषिणः । गुहा त्रीणि निहिता नेङ्गयन्ति, गुहायां त्रीणि निहितानि नेङ्गयन्ति, न चेष्टन्ते, न निमिषन्तीत्यर्थः । तुरीयं वाचो मनुष्या वदन्ति । तुरीयं वा एतद्वाचो यन्मनुष्येषु वर्तते चतुर्थमित्यर्थः ॥ चत्वारि ॥
+चत्वारि वाक्परिमिता पदानि – चत्वारि पदजातानि, नामाख्यातोपसर्गनिपाताश्च ।
 
-Others say :-
+तानि विदुर्ब्राह्मणा ये मनीषिणः | मनस ईषिणो, मनीषिणः । गुहा त्रीणि निहिता नेङ्गयन्ति, गुहायां त्रीणि निहितानि नेङ्गयन्ति, न चेष्टन्ते, न निमिषन्तीत्यर्थः । तुरीयं वाचो मनुष्या वदन्ति । तुरीयं वा एतद्वाचो यन्मनुष्येषु वर्तते चतुर्थमित्यर्थः ॥ चत्वारि ॥
+
+Others say:
 
 There are four kinds of speech-sound, which are seen by those Brāhmaṇas who have controlled their mind. Three of them are not cognizable since they are inside the body. Men speak out only the fourth.
 
 The four kinds of speech-sound-the four kinds are noun, verb, upasarga and nipāta. They are seen by manisins-manisins are those who have controlled their mind.
 
-Three do not exhibit themselves being kept in guha-three are kept in guha-the meaning of a is, they do not operate (i.e.) exhibit. Men speak out the fourth-that which is among men is the fourth phase of the speech-sound.
+Three do not exhibit themselves being kept in guhã-three are kept in guha-the meaning of is, they do not operate (i.e.) exhibit. Men speak out the fourth-that which is among men is the fourth phase of the speech-sound. The same Rk is commented upon in Yaska's Nirukta XIII. 1. 9., where चत्वारि पदानि is explained thus :-
 
-The same Rk is commented upon in Yaska's Nirukta XIII. 1. 9., where rf rf is explained thus:-
+चत्वारि पदानि ओंकारो महाव्याहृतयश्चेत्यार्ष, नामाख्याते च उपसर्गनिपाताश्च इति वैयाकरणाः, मन्त्रः कल्पो ब्राह्मणं चतुर्थो व्यावहारिकीति याज्ञिकाः, ऋचो यजूंषि सामानि चतुर्थो व्यावहारिकीति नैरुक्ताः । etc.
 
-चत्वारि पदानि ओंकारो महाव्याहृतयश्चेत्यार्थ, नामाख्याते च उपसर्गनिपाताश्च इति वैयाकरणाः, मन्त्रः कल्पो ब्राह्मणं चतुर्थो व्यावहारिकीति याज्ञिकाः, ऋचो यजूंषि सामानि चतुर्थो व्यावहारिकीति नैरुक्ताः । etc.
-
-It means this:-
-
-The four padas are, in the opinion of seers, praṇava and three vyahṛtis; they are, in the opinion of grammarians, noun, verb, upasarga and nipata; etc.; according to sacrificers they are mantra, kalpa, brahmana and the fourth that is in vogue; they according to Nairuktas, are Rk, yajus, Saman and those that are in vogue. It appears as the 45th Rk in 164th Sukta of the first Mandala in Rgveda. Sāyaṇa in his commentary mentions in addition to what has been mentioned in Nirukta,
+It means this :- The four padas are, in the opinion of seers, pranava and three vyāhṛtis; they are, in the opinion of grammarians, noun, verb, upasarga and nipāta; etc.; according to sacrificers they are mantra, kalpa, brāhmaṇa and the fourth that is in vogue; they according to Nairuktas, are Rk, yajus, Saman and those that are in vogue. It appears as the 45th Rk in 164th Sūkta of the first Mandala in Rgveda. Sayana in his commentary mentions in addition to what has been mentioned in Nirukta,
 
 अपरे मान्त्रिकाः प्रकारान्तरेण प्रतिपादयन्ति परा पश्यन्ती मध्यमा वैखरीति चत्वारि ।
 
-Other māntrikas think that the four are (परा, पश्यन्ती, मध्यमा and वैखरी). Nagoji Bhatta explains पदजातानि thus :-परापश्यन्तीमध्यमावैखर्यः नामादीनि च। He seems to have added परापश्यन्ती-
+Other mantrikas think that the four are (परा, पश्यन्ती, मध्यमा and वैखरी). Nagoji Bhatta explains पदजातानि thus: - परापश्यन्ती-
 
-: since it is said that three of them are not cognizable and since it was recognised by grammarians that, of the four phases of speech-sound, परा, पश्यन्ती and मध्यमा are not cognizable to those other than Yögins.
+मध्यमावैखर्यः नामादीनि च । He seems to have added परापश्यन्तीमध्यमावैखर्य: since it is said that three of them are not cognizable and since it was recognised by grammarians that, of the four phases of speech-sound, परा, पश्यन्ती and मध्यमा are not cognizable to those other than Yogins.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1043,37 +1027,27 @@ Other māntrikas think that the four are (परा, पश्यन्ती, �
 
 उत त्वः पश्यन्न ददर्श वाचमुतत्वः शृण्वन्न शृणोत्येनाम् ।
 
-उतो त्वस्मै तन्वं विसले जायेव पत्य उशती सुवासाः ॥
+उतो त्वस्मै तन्वं विससे जायेव पत्य उशती सुवासाः ॥
 
-।।
+अपि खल्वेकः पश्यन्नपि न पश्यति वाचम्, अपि खल्वेकः शृण्वन्नपि न शृणोत्येनाम् ; इति अविद्वांसमाह अर्धम् । उतो त्वस्मै, तन्वं विससे – तनुं विवृणुते ।
 
-अपि खल्वेकः पश्यन्नपि न पश्यति वाचम् अपि खल्वेकः शृण्वन्नपि न शृणोत्येनाम्; इति अविद्वांसमाह अर्धम् । उतो त्वस्मै तन्वं विसले तनुं विवृणुते । जायेव पत्य उशती सुवासाः - तद्यथा, जाया पत्ये कामयमाना सुवासाः स्वमात्मानं विवृणुते। एवं वाग् वाग्विदे स्वात्मानं विवृणुते । वाङ्नो विवृणुयादात्मानम् इत्यध्येयं
+जायेव पत्य उशती सुवासाः – तद्यथा, जाया पत्ये कामयमाना सुवासाः स्वमात्मानं विवृणुते । एवं वाग् वाग्विदे स्वात्मानं विवृणुते । बाङ्नो विवृणुयादात्मानम् इत्यध्येयं व्याकरणम् ॥ उत त्वः ॥
 
-व्याकरणम् ॥ उत त्वः ॥
+One, though he sees vāk (speech), does not see her; one, though he hears her, does not hear her. Thus the first half of the stanza speaks of one who is not learned in grammar. She discloses her body to some one in the same way as a lady opens herself to her husband when she is in clean dress and wants his company. So speech opens herself to the grammarian. In order that vak may open herself to us, grammar is to be studied.
 
-One, though he sees vale (speech), does not see her; one, though he hears her, does not hear her. Thus the first half of the stanza speaks of one who is not learned in grammar. She discloses her body to some one in the same way as a lady opens herself to her husband when she is in clean dress and wants his company. So speech opens herself to the grammarian. In order that vak may open herself to us, grammar is to be studied.
+The word means 'though' and the word : means ‘one.' The expression पश्यन्नपि न पश्यति वाचम् means 'though he sees, he does not see speech.' The word उत qualifies
 
-The word a means though' and the word : means ‘one.' 'The expression पश्यन्नपि न पश्यति वाचम् means though he sees, he does not see speech.' The word a qualifies पश्यन् and not त्वः. The expression अपि खल्वेकः शृण्वन्नपि न शृणोत्येनाम् means though one hears, he does not hear her. The word तन्वम् is the earlier form of तनुम् (which means body). The word विसत्रे means 'discloses. The expression जायेव पत्ये उशती सुवासाः means it is like the wife who, being in clean dress and eager to meet her husband, opens herself. The word may here be taken to mean both mind and body. (The body and mind of vak is evidently her meaning). It is clear that the latter half of the stanza speaks of the learned grammarian.
+पश्यन् and not त्वः. The expression अपि खल्वेकः शृण्वन्नपि न शृणोत्येनाम् means 'though one hears, he does not hear her.' The word is the earlier form of तनुम् (which means body). The word means 'discloses.' The expression जायेव पत्ये उशती सुवासाः means 'it is like the wife who, being in clean dress and eager to meet her husband, opens herself. The word may here be taken to mean both mind and body. (The body and mind of vak is evidently her meaning). It is clear that the latter half of the stanza speaks of the learned grammarian.
 
-The word in two places and in the latter half suggest that one in, say, hundred takes to study grammar, one in, say, thousand studies to understand it, and one in, say, ten thousand or so is able to completely master it.
+The word in two places and in the latter half suggest that one in, say, hundred takes to study grammar, one in, say, thousand studies to understand it, and one in, say, ten thousand or so is able to completely master it. The word suggests, as is stated in Yaska's Nirukta, that she is in her rtukāla. Rtukāla is the period of sixteen days beginning with the commencement of her monthly period and it, excluding the first three or four days, is considered to be the period of conception. It deserves to be noted that the injunction (one should meet his wife in Rtukāla) found in Dharmasūtras is taken to be a niyama-vidhi for those who have not given birth to a son; (i.e.) if they do not meet their wives in that period, they will meet with demerit.
 
-The word सुवासाः suggests, as is stated in Yāska's Nirukta, that she is in her rtukala. Ṛtukala is the period of sixteen days beginning with the commencement of her monthly period and it, excluding the first three or four days, is considered to be the period of conception. It deserves to be noted that the injunction ऋतौ उपेयात् (one should meet his wife in Rtukala) found in Dharmasutras is taken to be a niyama-vidhi for those who have not given birth to a son; (i.e.) if they do not meet their wives in that period, they will meet with demerit.
+This Rk "उत त्वः... सुवासा: " is found in the Rgveda as the fourth Rk in the 71st sūkta of the 10th Mandala. In commenting upon it Sāyaṇācārya explains the following words thus :-
 
-This R: “उत त्वः... सुवासाः " is found in the Rgveda as the fourth Rk in the 71st sukta of the 10th Mandala. In commenting upon it Sayaṇācārya explains the following words. thus :-
-
-पश्यन्नपि - मनसा पर्यालोचयन्नपि
-
-न ददर्श दर्शनफलाभावान्न पश्यति
-
-उशती - सम्भोगं कामयमाना
+पश्यन्नपि मनसा पर्यालोचयन्नपि न ददर्श दर्शनफलाभावान्न पश्यति उशती - सम्भोगं कामयमाना
 
 The same Rk is commented upon in Nirukta (I. 6. 3) thus :-
 
-अप्येकः पश्यन्न पश्यति वाचम् । अपि च शृण्वन्न शृणोत्येनाम् इत्यविद्वांसमाहार्थम् — अप्येकस्मै तन्वं विसत्र इति स्मात्मानं विवृणुते ज्ञानं प्रकाशनमर्थस्याहानया वाचोपमोत्तमया वाचा जायेव पत्ये, कामयमाना ऋतुकालेषु सुवासाः
-
-कामयमाना ऋतुकालेषु । यथा स एनां पश्यति स शृणोत्यर्थज्ञप्रशंसा ||
-
-कल्याणवासाः
+अप्येकः पश्यन्न पश्यति वाचम् । अपि च शृण्वन्न शृणोत्येनाम् इत्यविद्वांसमाहार्धम् – अप्येकस्मै तन्वं विसन्न इति स्मात्मानं विवृणुते ज्ञानं प्रकाशनमर्थस्याहानया वाचोपमोत्तमया वाचा जायेव पत्ये, कामयमाना ऋतुकालेषु सुवासाः कल्याणवासाः कामयमाना ऋतुकालेषु । यथा स एनां पश्यति स शृणोत्यर्थज्ञप्रशंसा ||
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1139,41 +1113,33 @@ The same Rk is commented upon in Nirukta (I. 6. 3) thus :-
 
 <details><summary>Subrahmanya Sastri</summary>
 
-सक्तुमिव —
+सक्तुमिवसक्तुमिव तितउना पुनन्तो यत्र धीरा मनसा वाचमकंत ।
 
-सक्तुमिव तितउना पुनन्तो यत्र धीरा मनसा वाचमकत ।
+अत्रा सखायः सख्यानि जानते भद्रैषां लक्ष्मीर्निहिताधिवाचि ||
 
-अत्रा सखायः सख्यानि जानते भद्वैषां लक्ष्मीर्निहिताधिवाचि ॥
+सक्तुः सचतेर्दुर्घवो भवति, कसतेर्वा विपरीताद्विकसितो भवति । तितउ परिपवनं भवति – ततवद्वा, तुलवद्वा | धीराः – ध्यानवन्तः । मनसा - प्रज्ञानेन । वाचमकतवाचमकृषत । अत्रा सखायः सख्यानि जानते – अत्र सखायः सन्त. सख्यानि जानते ।
 
-सक्तुः सचतेर्दुर्भावो भवति, कसतेर्वा विपरीताद्विकसितो भवति । तितउ परिपवनं भवति ततवद्वा, तुन्नवद्वा । धीराः — ध्यानवन्तः । मनसा प्रज्ञानेन । वाचमक्रत-
+क ? | य एष दुर्गो मार्ग: एकगम्यो बाग्विषयः । के पुनस्ते ? वैयाकरणाः । कुत एतत् ? भद्रैषां लक्ष्मीर्निहिताधिवाचि – एषां वाचि भद्रा लक्ष्मीर्निहिता भवति । लक्ष्मीलक्षणाद्वासनात्परिवृढा भवति ॥ सक्तुमिव ||
 
-वाचमकूषत । अत्रा सखायः संख्यानि जानते – अत्र सखायः सन्त, सख्यानि जानते । क। य एष दुर्गे मार्गः एकगम्यो वाग्विषयः । के पुनस्ते ? वैयाकरणाः । कुत एतत् ? भद्रैषां लक्ष्मीर्निहिताधिवाचि एषां वाचि भद्रा लक्ष्मीर्निहिता भवति । लक्ष्मीलक्षणाद्भासनात्परिवृढा भवति ॥ सक्तुमिव ॥
+Where learned men sift correct words from incorrect ones through knowledge as people the flour of barley meal through sieve, there they, being friends of words or having unblemished knowledge throughout are able to see the true meaning; for the propitious Goddess Lakşmi resides in their speech.
 
-Where learned men sift correct words from incorrect ones through knowledge as people the flour of barley meal through sieve, there they, being friends of words or having unblemished knowledge throughout are able to see the true meaning; for the propitious Goddess Laksmi resides in their speech.
+The word is derived from the root and hence literally means that which can be cleaned only with difficulty. Or it is derived from the root has by metathesis, assumed this form and means 'that which is spread.' The word means 'sieve' and it is so since it is wide or perforated. The word means 'learned men.' The word means 'through knowledge.' The expression means 'made words' (i.e.) sifted correct words from incorrect ones. In the expression अत्रा सखायः सख्यानि जानते the word सन्तः is understood after सखायः. अत्र is lengthened to for the sake of metre. Where? (i.e.) to which place does the word refer? That which is difficult of access and which can be achieved only through speech. Who are they? (i.e.) to whom does the word refer? Grammarians. Why is it so? For the propitious Goddess Lakşmi resides in their speech. The word Lakşmi is derived from the root lakṣ which means to shine and hence she becomes the lord. This Rk is found in the Rgveda as the second Rk of 71st sūkta of the 10th Mandala and it is commented upon in Yaska's Nirukta (IV. 2. 1 & 2). The expression सखायः सख्यानि जानते is interpreted in different ways. Sāyaṇācārya gives two interpretations :—(1) They possessing the knowledge of the śastra are able to understand the contents of the śāstra correctly. (2) They being friends, get the fruits to be obtained by the knowledge of speech.
 
-The word सक्तुः is derived from the root सच् and hence literally means that which can be cleaned only with difficulty. Or it is derived from the root, has by metathesis, assumed this form and means that which is spread.' The word faas means 'sieve' and it is so since it is wide or perforated. The word fr: means learned men.' The word मनसा means 'through knowledge. The expression वाचमकत means ‘made words' (i.e.) sifted correct words from incorrect ones. In the expression अन्वा सखायः सख्यानि जानते the word सन्तः is understood after सखायः अत्र is lengthened to अत्रा for the sake of metre. Where ? (i.e.) to which place does the word a refer? That which is difficult of access and which can be achieved only through speech. Who are they ? (i.e.) to whom does the word : refer? Grammarians. Why is
+सखायः समानख्यानाः शास्त्रादिविषयज्ञानाः, ते सख्यानि तेषु भवानि ज्ञानानि जानते जानन्ति, यद्वा सखायः वाचा बद्धसख्याः ... सख्यानि जानन्ति वाक्ययुक्तानभ्युदयान् लभन्ते ||
 
-सखायः it so? For the propitious Goddess Laksmi resides in their speech. The word Lakṣmi is derived from the root laks which means to shine and hence she becomes the lord.
+(Sāyaṇa) Durgācārya, the commentator on Nirukta interprets it thus: they having the same knowledge as others are able to gaugc the merits of their partners. Cf.
 
-This Rk is found in the Rgvéda as the second Rk of 71st sukta of the 10th Mandala and it is commented upon in Yaska's Nirukta (IV. 2. 1 & 2). The expression सखायः सख्यानि a is interpreted in different ways. Sāyaṇācārya gives two interpretations:-(1) They possessing the knowledge of the sustra are able to understand the contents of the sastra correctly. (2) They being friends, get the fruits to be obtained by the knowledge of speech.
+समानख्यानानामेव समानेषु शास्त्रेषु कृतश्रमाणां... सख्यानि - विज्ञानानि...
 
-सखायः समानख्यानाः शास्त्रादिविषयज्ञानाः, ते सख्यानि तेषु भवानि ज्ञानानि जानते जानन्ति, यद्वा सखायः वाचा बद्धसख्याः सख्यानि जानन्ति वाक्ययुक्तानभ्युदयान् लभन्ते ॥
+इतरेतरस्य यो विज्ञानप्रकर्षः, तं जानते ॥
 
-(Sáyana)
-
-Durgācārya, the commentator on Nirukta interprets it thus: they having the same knowledge as others are able to gauge the merits of their partners. Cf.
-
-समानख्यानानामेव समानेषु शास्त्रेषु कृतश्रमाणां संख्यानि - विज्ञानानि ...
-
-इतरेतरस्य यो विज्ञानप्रकर्षः तं जानते ॥
-
-Nāgoji Bhatta, on the other hand, interprets it thus :They knowing that everything is Brahman become one with Brahman. Cf.
+Nagōji Bhatta, on the other hand, interprets it thus:—They knowing that everything is Brahman become one with Brahman. Cf.
 
 सखायः समानख्यातयः समानज्ञानाः तच्छब्दे ब्रह्मैकत्वज्ञानवन्तस्तेनैव दृष्टान्तेन सर्वपदार्थेषु ब्रह्मनिरूपिताभेदज्ञानवन्तः सख्यानि सायुज्यानि जानते प्राप्नुवन्तीत्यथः ॥
 
-Nāgōji Bhaṭṭa is of opinion that the rks
+Nagōji Bhatta is of opinion that the rks
 
-चत्वारि शृङ्गा.... चत्वारि वाक्परिमिता पदानि उत त्वः and सक्तुमिव show that the study of grammar enables one to attain mōksa.
+चत्वारि शृङ्गा.... चत्वारि वाक्परिमिता पदानि, उत त्व: and सक्तुमिव show that the study of grammar enables one to attain mokşa.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1248,9 +1214,7 @@ Nāgōji Bhaṭṭa is of opinion that the rks
 
 <details><summary>Subrahmanya Sastri</summary>
 
-सारस्वतीम् -
-
-याज्ञिकाः पठन्ति “आहिताग्निरपशब्द प्रयुज्य प्रायश्चित्तीयां सारस्वतीमिष्टिं निर्वपेदिति । प्रायश्चित्तीया मा भूमेत्यध्येयं व्याकरणम् ॥ सारस्वतीम् ॥
+सारस्वतीम्याज्ञिकाः पठन्ति – “आहिताग्निरपशब्दं प्रयुज्य प्रायश्चित्तीयां सारस्वतीमिष्टिं निर्वपेदिति”। प्रायश्चित्तीया मा भूमेत्यध्येयं व्याकरणम् ॥ सारस्वतीम् ॥
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1291,19 +1255,15 @@ Nāgōji Bhaṭṭa is of opinion that the rks
 
 <details><summary>Subrahmanya Sastri</summary>
 
-Scriptures dealing with sacrifices read thus:-If a householder performing agnihotra mispronounces a word, he will have to perform an expiatory ceremony (iṣti) called sarasvati isti. In order that we may not be put to the necessity of performing expiatory ceremonies, grammar is to be studied.
+Scriptures dealing with sacrifices read thus:-If a householder performing agnihōtra mispronounces a word, he will have to perform an expiatory ceremony (isti) called sūrasvati isti. In order that we may not be put to the necessity of performing expiatory ceremonies, grammar is to be studied.
 
-दशम्यां पुत्रस्य-
+दशम्यां पुत्रस्य - याज्ञिकाः पठन्ति – “दंशम्युत्तरकालं पुत्रस्य जातस्य नाम विदध्याद् घोषवदाचन्तरन्तःस्थमवृद्धं त्रिपुरुपानूक्मनरिप्रतिष्ठितम् । तद्धि प्रतिष्ठितमं भवति । द्वयक्षरं चतुरक्षरं वा नाम कृते कुर्यान्न तद्धितम्" इति । न चान्तरेण व्याकरणं कृतस्तद्धिता वा शक्या विज्ञातुम् ॥ दशम्यां पुत्रस्य ||
 
-याज्ञिकाः पठन्ति — “दंशम्युत्तरकालं पुत्रस्य जातस्य नाम विदध्याद् घोषवदाद्यन्तरन्तः स्थमवृद्धं त्रिपुरुषानूकमनरिप्रतिष्ठितम् । तद्धि प्रतिष्टिततमं भवति । द्वयक्षरं चतुरक्षरं वा नाम कृतं कुर्यान्न तद्धितम्" इति । न चान्तरेण व्याकरणं कृतस्तद्धिता वा शक्या विज्ञातुम् ॥ दशम्यां पुत्रस्य ॥
+Scriptures dealing with sacrifices read thus :- On the day following the tenth from the birth of a son*, a name should be given to him. The name should have for its initial a voiced letter, should have the semi-vowels in the middle, should not have a vrddhi letter as the first of its vowels, should have been current within three generations and should not be one very popular among his enemies' families. Only such a name enables him to have long life, success in life etc. It should contain two or four letters, should be made of a stem and a primary suffix and not a secondary suffix. Without the knowledge of grammar one does not know whether a suffix is primary or secondary. A
 
-Scriptures dealing with sacrifices read thus:-
+*This is the meaning given by the Mahābhāṣyakāra to the expression दशम्यां पुत्रस्य found in Dharmas'astras.
 
-On the day following the tenth from the birth of a son, a name should be given to him. The name should have for its initial a voiced letter, should have the semi-vowels in the middle, should not have a vrddhi letter as the first of its vowels, should have been current within three generations and should not be one very popular among his enemies' families. Only such a name enables him to have long life, success in life etc. It should contain two or four letters, should be made of a stem and a primary suffix and not a secondary suffix. Without the knowledge of grammar one does not know whether a suffix is primary or secondary. A
-
-*This is the meaning given by the Mahabhaṣyakára to the expression दशम्यां पुत्रस्य found in Dharmas'astras.
-
-study of Dharmasutras enables one to understand that the expression द्वयक्षरं चतुरक्षरं वा is उपलक्षण and should be taken to mean even number of letters.
+study of Dharmasūtras enables one to understand that the expression द्वयक्षरं चतुरक्षरं वा is उपलक्षण and should be taken to mean even number of letters.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1345,21 +1305,23 @@ study of Dharmasutras enables one to understand that the expression द्वय
 
 <details><summary>Subrahmanya Sastri</summary>
 
-It should be noted here that the names of men should contain even number of letters and those of women should contain odd number of letters. Since Mahābhāṣyakāra repeats the opinion of Dharmasutrakāras that a word should not have its first vowel a vrddhi letter, is it possible to assume that the names like रामः, नारायणः were not given to men in his time or before him?
+It should be noted here that the names of men should contain even number of letters and those of women should contain odd number of letters. Since Mahābhāṣyakāra repeats the opinion of Dharmasūtrakāras that a word should not have its first vowel a vrddhi letter, is it possible to assume that the names like रामः, नारायण: were not given to men in his time or before him?
 
-सुदेवो असि—
+सुदेवो असिसुदेवो असि वरुण यस्य ते सप्त सिन्धवः ।
 
-सुदेवो असि वरुण यस्य ते सप्त सिन्धवः ।
+अनु क्षरन्ति काकुदं सूर्य सुषिरामिव ||
 
-अनु क्षरन्ति काकुदं सुम्र्म्यं सुषिरामिव ।।
+• सुदेवो असि, वरुण, सत्यदेवोऽसि । यस्य ते, सप्त सिन्धवः, सप्त विभक्तयः अनुक्षरन्ति काकुदम् । काकुदं तालु – काकुर्जिह्वा, सा अस्मिन्नुद्यत इति काकुदम् ।
 
-सुदेवो असि, वरुण, सत्यदेवोऽसि । यस्य ते, सप्त सिन्धवः, सप्त विभक्तयः अनुक्षरन्ति काकुदम् । काकुदं तालु — काकुर्जिहा, सा अस्मिन्नुद्यत इति काकुदम् । सूम्यै सुषिरामिव । तद्यथा शोभनाभूमिं सुषिरामम्निरन्तः प्रविश्य दहति एवं ते सप्त सिन्धवः सप्त विभक्तयः ताल्वनुक्षरन्ति । तेनासि सत्यदेव । सत्यदेवाः स्यामेत्यध्येयं व्याकरणम् || सुदेवो असि ||
+सूर्य सुषिरामिव । तद्यथा शोभनामूर्मि सुषिरामग्निरन्तः प्रविश्य दहति, एवं ते सप्त सिन्धवः सप्त विभक्तयः ताल्वनुक्षरन्ति । तेनासि सत्यदेव : । + सत्यदेवाः स्यामेत्यध्येयं व्याकरणम् || सुदेवो असि ॥
 
-Oh Varuna! you are a true God since the seven oceans (of cases) spirt out of your palate like fire through the holes from within a perforated iron image.
+Oh Varuna! you are a true God since the seven oceans (of cases) spirit out of your palate like fire through the holes from within a perforated iron image.
 
-सुदेवो असि means सत्यदेवोऽसि । Your seven oceans are the seven cases. The word means palate. The word काकुः means tongue. Since the tongue acts upon the palate,
+सुदेवो असि means सत्यदेवोऽसि । Your seven oceans are the seven cases. The word काकुदम् means palate. The word काकु: means tongue. Since the tongue acts upon the palate,
 
-↑ सत्यदेवः स्याम् is another reading. Considering म्लेच्छा मा भूम, दुष्टान् शब्दान् मा प्रयुक्ष्महि... सत्यदेवाः स्याम is the better reading.
++ सत्यदेव: स्याम् is another reading. Considering म्लेच्छा मा भूम, दुष्टान्
+
+शब्दान् मा प्रयुक्ष्महि ... सत्यदेवाः स्याम is the better reading.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -1439,29 +1401,35 @@ Oh Varuna! you are a true God since the seven oceans (of cases) spirt out of you
 
 <details><summary>Subrahmanya Sastri</summary>
 
-it is called काकुदम्. Just as fire from within & perforated well-made iron image spirts out, so also the seven caseoceans spirt out of your palate. Hence you are satyadeva. Grammar is to be studied so that we may become satyadevas.
+it is called काकुदम्. Just as fire from within a perforated well-made iron image spirits out, so also the seven caseoceans spirit out of your palate. Hence you are satyadēva. Grammar is to be studied so that we may become satyadévas.
 
-This Rk is the 12th Rk of the 58th sukta of the eighth Mandala in Rgvēda. Sāyaṇācārya in his commentary takes the word fera: to mean rivers. The same Rk is commented upon in Nirukta V. 4-9.
+This Rk is the 12th Rk of the 58th sūkta of the eighth Mandala in Rgveda. Sāyaṇācārya in his commentary takes the word सिन्धवः to mean rivers. The same Rk is commented upon in Nirukta V. 4-9.
 
-किं पुनरिदं व्याकरणमेवाविजिगांसमानेभ्यः प्रयोजनमन्वाख्यायते, न पुनरन्यदपि किंचित् ? ओम् इत्युक्त्वा वृत्तान्तशः शमित्येवमादीन् शब्दान् पठन्ति ॥
+किं पुनरिदं व्याकरणमेवाधिजिगांसमानेभ्यः प्रयोजनमन्वाख्यायते, न पुनरन्यदपि किंचित् ? ओम् इत्युक्त्वा वृत्तान्तशः शमित्येवमादीन् शब्दान् पठन्ति ||
 
-Why is the enumeration of benefits accruing from the study of Vyakarana alone made and not from that of any other (like the study of the Vedas etc.) ? They say 'ōm' and begin to repeat chapter by chapter the Vedic words commencing from शम्.
+Why is the enumeration of benefits accruing from the study of Vyakaraṇa alone made and not from that of any other (like the study of the Vedas etc.)? They say 'om' and begin to repeat chapter by chapter the Vedic words commencing from शम्.
 
-पुरा कल्प एतदासीत्— संस्कारोत्तरकालं ब्राह्मणा व्याकरणं स्माधीयते । तेभ्यस्ततत्स्थानकरणनादानुप्रदानज्ञेभ्यो वैदिकाः शब्दा उपदिश्यन्ते । तदद्यत्वे न तथा । वेदमधीत्य त्वरिता वक्तारो भवन्ति वेदान्नो वैदिकाः शब्दाः सिद्धाः, लोकाच्च लौकिकाः, अनर्थकं व्याकरणमिति । तेभ्य एवं विप्रतिपन्नबुद्धिभ्योऽध्येतृभ्यः सुहृद् भूत्वा आचार्य इदं शास्त्रमन्वाचष्टे इमानि प्रयोजनान्यध्येयं व्याकरणमिति ॥
+पुरा कल्प एतदासीत् – संस्कारोत्तरकालं ब्राह्मणा व्याकरणं स्माधीयते । तेभ्यस्ततत्स्थानकरणनादानुप्रदानज्ञेभ्यो वैदिकाः शब्दा उपदिश्यन्ते । तद्यत्वे न तथा ।
 
-Annambhatta in his uddyotona says that the correct reading is वृत्तान्तम् and it governs पठन्ति so that it means thoroughly (i.e.) in such a way that they can be pronounced without another's help. Cf.
+वेदमधीत्य त्वरिता वक्तारो भवन्ति - वेदान्नो वैदिकाः शब्दाः सिद्धाः, लोकाच लौकिकाः, अनर्थकं व्याकरणमिति । तेभ्य एवं विप्रतिपन्नबुद्धिभ्योऽध्येतृभ्यः सुहृद् भूत्वा आचार्य इदं शास्त्रमन्वाचष्टे इमानि प्रयोजनान्यध्येयं व्याकरणमिति ॥
 
-वृत्तान्तमिति क्रियाविशेषणम्, स्वाधीनोच्चारणक्षमं यथा भवति तथा पठन्तीत्यर्थः । एतेन 'वृत्तान्तं शमित्येवमादीन् इति भाव्यपाठः प्रामाणिकः, 'वृत्तान्तशः इति शसन्तपाठः प्रामादिक इति ज्ञेयम्.
+* Annambhatta in his uddyotana says that the correct reading is वृत्तान्तम् and it governs पठन्ति so that it means thoroughly (i.e.) in such a way that they can be pronounced without another's help. Cf.
 
-Bharthari in his Pradipika seems to have preferred वृत्तान्ततः to वृत्तान्तशः Cf. तत्राद्यादित्वात्तसिः अन्येषां वृत्तान्तशः इति पाठः and takes that वृत्तान्त means प्रपाठक.
+वृत्तान्तमिति क्रियाविशेषणम्, स्वाधीनोच्चारणक्षमं यथा भवति तथा पठन्तीत्यर्थः । एतेन 'वृत्तान्तं शमित्येवमादीन्' इति भाष्यपाठ: प्रामाणिकः, 'वृत्तान्तशः...' इति शसन्तपाठः प्रामादिक इति ज्ञेयम्.
 
-†The word : is omitted in some editions.
+Bhartṛhari in his Pradipika seems to have preferred वृत्तान्ततः to
 
-This was in the old Kalpa that the Brahmaṇas studied grammar after their upanayana. The Vedas were then taught to them who had a knowledge of the place of production and the effort, internal and external, of sounds. But now it is not so. After studying the Vedas, they hasten to become teachers thinking that, since they know Vedic words from the study of the Vedas and the laukika words from their contact with the world, the study of grammar is unnecessary. The Acārya (Mahābhāsyakāra) out of affection towards such scholars with wrong notions, narrates this portion containing the benefits accruing from the study and hence the need of the study of Grammar.
+वृत्तान्तशः Cf. तत्राद्यादित्वात्तसिः... अन्येषां वृत्तान्तशः इति पाठ: and takes that वृत्तान्त means प्रपाठक.
 
-उक्तः शब्दः । स्वरूपमप्युक्तम् । प्रयोजनान्यप्युक्तानि ॥
+↑ The word शब्दाः is omitted in some editions.
+
+This was in the old Kalpa that the Brāhmaṇas studied grammar after their upanayana. The Vedas were then taught to them who had a knowledge of the place of production and the effort, internal and external, of sounds. But now it is not so. After studying the Vedas, they hasten to become teachers thinking that, since they know Vedic words from the study of the Vedas and the laukika words from their contact with the world, the study of grammar is unnecessary. The Acarya (Mahabhasyakara) out of affection towards such scholars with wrong notions, narrates this portion containing the benefits accruing from the study and hence the need of the study of Grammar.
+
+उक्तः शब्दः । स्वरूपमप्युक्तम् । प्रयोजनान्यप्युक्तानि ||
 
 (The classification of) word has been said; its definition has been given and the benefits have been narrated.
+
+**V.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

@@ -15,31 +15,29 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**VII.**
+Having now decided that व्याकरणम् should be written, Mahābhāṣyakāra may have dealt with the topic-the meaning of व्याकरणम्. Without doing it, he deals with the purpose served by व्याकरण. The reason for doing so is that he wants to observe in the discussion of topics, the order followed by the Vārttikakāra, since his Bhasya is an elaborate commentary on not only Pāṇini's sutras but also on Kātyāyana's vārttikas.
 
-Having now decided that a should be written, Mahābhāṣyakāra may have dealt with the topic-the meaning of cum. Without doing it, he deals with the purpose served by . The reason for doing so is that he wants to observe in the discussion of topics, the order followed by the Varttikakara, since his Bhasya is an elaborate commentary on not only Panini's sutras but also on Katyayana's varttikas.
+कथं पुनरिदं भगवतः पाणिनेराचार्यस्य लक्षणं प्रवृत्तम्
 
-कथं पुनरिदं भगवतः पाणिनेराचार्यस्य लक्षणं प्रवृत्तम् "
+How has the Acārya Pāṇini proceeded in his work ?
 
-How has the Acarya Panini proceeded in his work?
+This serves as an introduction to the first vārttika which runs as follows:-
 
-This serves as an introduction to the first varttika which runs as follows:-
+सिद्धे शब्दार्थसम्बन्धे लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः, यथा लौकिकवैदिकेषु ||
 
-सिद्धे शब्दार्थसम्बन्धे लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः, यथा लौकिकवैदिकेषु ॥
+When word, its meaning and their relation (or word and the relation with its meaning) are learnt to be nitya from the world and word is used only in such meanings as are current there, the śāstra enjoins (the use of correct words) for the sake of dharma as in the case of incidents, lankika and vaidika.
 
-When word, its meaning and their relation (or word and the relation with its meaning) are learnt to be nitya from the world and word is used only in such meanings as are current there, the sastra enjoins (the use of correct words) for the sake of dharma as in the case of incidents, laukika and vaidika.
+* Prabhat Chandra Chakravarti translates this in the Indian Historical Quarterly Vol. I, 1925 thus :-Why, again, the grammatical treatise of the venerable Pāṇini has been made? (If words are held to be eternal, what is the use of grammar?) Since the previous sentence is उभयथापि लक्षणं शब्दर्थम्, the legitimate question that follows is, what doctrine Pāṇini holds in his work. This is clear from Kaiyata's statement
 
-Prabhat Chandra Chakravarti translates this in the Indian Historical Quarterly Vol. I, 1925 thus:-Why, again, the grammatical treatise of the venerable Panini has been made? (If words are held to be eternal, what is the use of grammar?) Since the previous sentence is, the legitimate question that follows is, what doctrine Panini holds in his work. This is clear from Kāiyata's statement किमाचार्य एवं स्वष्टा शब्दार्थसम्बन्धानाम् अथ स्मर्ता इति प्रश्नः
+किमाचार्य एव सष्टा शब्दार्थसम्बन्धानाम् अथ स्मर्ता इति प्रश्नः
 
-Here Mahabhaṣyakara deals in detail with the meanings of (1) सिद्धे, (2) अर्थः and (3) धर्मः and elucidates the expressions लोकतः and लौकिकवैदिकेषु and takes लोकतः twice, once along with शब्दार्थसम्बन्धे and once with अर्थप्रयुक्ते.
+Here Mahābhāṣyakāra deals in detail with the meanings of (1) सिद्धे, (2) अर्थ: and (3) धर्म: and elucidates the expressions लोकतः and लौकिकवैदिकेषु and takes लोकतः twice, once along with शब्दार्थसम्बन्धे and once with अर्थप्रयुक्ते.
 
-सिद्ध शब्दार्थसम्बन्धे-
+सिद्धे शब्दार्थसम्बन्धे सिद्धे शब्देऽर्थे सम्बन्धे चेति
 
-सिद्धे शब्देऽर्थे सम्बन्धे चेति
+Here Mahābhāṣyakāra suggests that the vigraha of
 
-Here Mahabhaṣyakara suggests that the vigraha of
-
-शब्दार्थसम्बन्धे is शब्दच अर्थश्च सम्बन्धश्च एतेषां समाहारः, शब्दार्थसम्बन्धम्, तस्मिन् ।
+शब्दार्थसम्बन्धे is शब्दश्च अर्थश्च सम्बन्धश्च एतेषां समाहारः, शब्दार्थसम्बन्धम्, तस्मिन् ।
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -129,71 +127,83 @@ Since it applies to created things as well, why then is it taken here as a synon
 
 <details><summary>Subrahmanya Sastri</summary>
 
-अथ सिद्धशब्दस्य कः पदार्थः नित्यपर्यायवाची सिद्धशब्दः । कथं ज्ञायते ? यत्कूटस्थेषु अविचालिषु भावेषु वर्तते; तद्यथा, सिद्धा द्यौः सिद्धा पृथिवी, सिद्धमाकाशम् इति ।
+अथ सिद्धशब्दस्य कः पदार्थः ? नित्यपर्यायवाची सिद्धशब्दः । कथं ज्ञायते ?
 
-Now what is the meaning of the word fer? It is the synonym of the word nitya. How is it so? Since it is used along with objects which do not move and which do not change. Ex. सिद्धा द्यौः (the Heaven is nitya), सिद्धा पृथिवी (the earth is nitya) and सिद्धमाकाशम् (the sky is nitya).
+यत्कूटस्थेषु अविचालिषु भावेषु वर्तते ; तद्यथा, सिद्धा द्यौः, सिद्धा पृथिवी, सिद्धमाकाशम् इति ।
 
-NOTE. The expressions fear at: etc., are not based upon the conception that द्यौः पृथिवी etc., are eternal, but upon the conception that they are relatively permanent.*
+Now what is the meaning of the word सिद्ध ? It is the synonym of the word nitya. How is it so? Since it is used along with objects which do not move and which do not change. Ex. सिद्धा द्यौः (the Heaven is nitya), सिद्धा पृथिवी (the earth is nitya) and सिद्धमाकाशम् (the sky is nitya).
 
-Mahābhāṣyakāra then quotes instances where the word सिद्ध means अनित्य.
+NOTE. The expressions सिद्धा द्यौ: etc., are not based upon the conception that द्यौः, पृथिवी etc., are eternal, but upon the conception that they are relatively permanent.*
 
-ननु च भोः कार्येष्वपि वर्तते तद्यथा — सिद्ध ओदनः, सिद्धः सूपः, सिद्धा यवागूः इति । यावता कार्येष्वपि वर्तते, तत्र कुत एतन्नित्यपर्यायवाचिनो ग्रहणम्, न पुनः
+Mahābhāṣyakāra then quotes instances where the word
 
-* Cf. Nagojibhatta's statement
+सिद्ध means अनित्य.
+
+ननु च भोः कार्येप्वपि वर्तते; तद्यथा – सिद्ध ओदनः, सिद्धः सूपः, सिद्धा यवागूः इति । यावता कार्येप्वपि वर्तते, तत्र कुत एतन्नित्यपर्यायवाचिनो ग्रहणम्, न पुनः
+
+* Cf. Nagōjibhatta's statement
 
 भाष्ये द्यावापृथिव्याद्यपि व्यावहारिकनित्यत्वाभिप्रायेण दृष्टान्तितम्, आकाशस्यापि व्यावहारिकनित्यत्वमेवाचार्याभिमतम् ॥
 
-कार्ये यः सिद्धशब्द इति ॥ सङ्ग्रहे तावत् कार्य प्रतिद्वन्द्विभावान्मन्यामहे नित्यपर्यायवाचिनो ग्रहणमिति इहापि तदेव ||
+कार्ये यः सिद्धशब्द इति ॥ सङ्ग्रहे तावत् कार्यप्रतिद्वन्द्विभावान्मन्यामहे नित्यपर्यायवाचिनो ग्रहणमिति ; इहापि तदेव ||
 
-Oh Sir, the word fer is used also in connection with transient objects; Ex. सिद्ध ओदनः (Food is ready); सिद्धः सूपः (Dhal is ready): fear : (the yavāgū preparation is ready). Since the word is used in connection with transient objects also, how can it be said that it means nitya and not karya? Since the word is used in the Sangraha as antonym to karya, we infer that it means nitya there; so also here.
+Oh Sir, the word is used also in connection with transient objects; Ex. : (Food is ready); : (Dhal is ready) : (the yavagú preparation is ready). Since the word is used in connection with transient objects also, how can it be said that it means nitya and not kārya?
 
-Since the word is used in Sangraha as an antonym to karya, it is but right that it means nitya there. Since there is no criterion here to decide its meaning one way or the other, Mahābhāṣyakara suggests another way to come to the same conclusion.
+Since the word is used in the Sangraha as antonym to kārya, we infer that it means nitya there; so also here. Since the word is used in Sangraha as an antonym to kārya, it is but right that it means nitya there. Since there is no criterion here to decide its meaning one way or the other, Mahabhasyakara suggests another way to come to the same conclusion.
 
-अथवा सन्त्येकपदान्यपि अवधारणानि । तद्यथा अव्मक्षो वायुभक्ष इति, अप एव भक्षयति, वायुमेव भक्षयति इति गम्यते; एवमिहापि सिद्ध एव न साध्य इति ॥
+अथवा सन्त्येकपदान्यपि अवधारणानि । तद्यथा- अब्भक्षो वायुभक्ष इति, अप एव भक्षयति, वायुमेव भक्षयति इति गम्यते; एवमिहापि सिद्ध एव, न साध्य इति ॥
 
-Or even single words have the restrictive sense. Ex. rer: and ar. They respectively mean, 'one who feeds himself only on water' and one who feeds himself only on air.' Similarly the word fe here means only fee and not sadhya.
+Or even single words have the restrictive sense. Ex. अब्भक्षः and वायुभक्षः. They respectively mean, 'one who feeds himself only on water' and 'one who feeds himself only on air.' Similarly the word here means only and not sadhya. The defect that underlies this explanation is this. The words and are compound words, while the word is a single word. In splitting the compound the word which denotes restriction may be brought in. Such is not the case with single words. Hence Mahabhasyakara tries to explain it thus.
 
-The defect that underlies this explanation is this. The words: and age are compound words, while the word fra is a single word. In splitting the compound the word which denotes restriction may be brought in. Such is not the case with single words. Hence Mahābhāṣyakāra tries to explain it thus.
+अथवा पूर्वपदलोपोऽत्र द्रष्टव्यः – अत्यन्तसिद्धः सिद्ध इति; तद्यथा देवदत्तो दत्तः, सत्यभामा भामा इति ॥
 
-अथवा पूर्वपदलोपोऽत्र द्रष्टव्यः - अत्यन्तसिद्धः सिद्ध इति तद्यथा देवदत्तो दत्तः, सत्यभामा भामा इति ॥
-
-Or it may be considered that a word which preceded fe has been dropped, its original form being arrafe in the same way as दत्तः is the shortened form of देवदत्तः; and भामा of सत्य-
+Or it may be considered that a word which preceded सिद्ध has been dropped, its original form being अत्यन्तसिद्ध in the same way as दत्तः is the shortened form of देवदत्तः; and भामा of सत्य-
 
 भामा.
 
-The defect that underlies this explanation is this. In the case of the words दत्तः and भामा standing respectively for देवदत्तः and सत्यभामा, it should be noted that देवदत्तः and सत्यभामा are mentioned at the first instance and only later on for the sake of brevity : and war are used. The same is not the case here. Besides there is nothing to suggest that the word सिद्ध is used here to denote अत्यन्तसिद्ध.
+The defect that underlies this explanation is this. In the case of the words दत्त: and भामा standing respectively for देवदत्त: and सत्यभामा, it should be noted that देवदत्त: and सत्यभामा are mentioned at the first instance and only later on for the sake of brevity दत्त: and भामा are used.* The same is not the case here. Besides there is nothing to suggest that the word सिद्ध is used here to denote अत्यन्तसिद्ध.
 
-Hence Mahabhāṣyakāra suggests the final solution thus :-
+Hence Mahābhāṣyakāra suggests the final solution thus :-
 
-अथवा व्याख्यानतो विशेषप्रतिपत्तिः न हि सन्देहादलक्षणम् इति नित्यपर्यायवाचिनो ग्रहणमिति व्याख्यास्यामः ॥
+अथवा व्याख्यानतो विशेषप्रतिपत्तिः न हि सन्देहादलक्षणम् इति, नित्यपर्यायवाचिनो ग्रहणमिति व्याख्यास्यामः ॥
 
-If so, we explain that the word fea means fa since a text cannot be thrown away on the ground that it is not clear. Its correct sense should be understood from the commentaries or the interpretation given by the commentators.
+If so, we explain that the word सिद्ध means नित्य since a text cannot be thrown away on the ground that it is not clear. Its correct sense should be understood from the commentaries or the interpretation given by the commentators.
 
-किं पुनरनेन वर्थेन किं न महता कण्ठेन नित्यशब्द एवोपात्तः, यस्मिन्नुपादीयमानेऽसन्देहः स्यात् ?
+किं पुनरनेन वर्ण्यन ? किं न महता कण्ठेन नित्यशब्द एवोपात्तः, यस्मिन्नुपादीयमानेऽसन्देहः स्यात् ?
 
-Why should he give room for this kind of interpretation? Why should he not, with his open mouth, have given expression to the word nitya, when there would be no ambiguity ?
+Why should he give room for this kind of interpretation?
 
-* Cf. नतु अनुचारितस्य देवदत्तशब्दस्य पाणिनिरन्यो वा कश्चित् समर्थो लोपं कर्तुंम्
+Why should he not, with his open mouth, have given expression to the word nitya, when there would be no ambiguity?
 
-(Bhartrhari's Pradipika.)
+* Cf. नतु अनुच्चारितस्य देवदत्तशब्दस्य पाणिनिरन्यो वा कश्चित् समर्थो लोपं कर्तुम्
+
+(Bhartṛhari's Pradipikā.)
 
 मङ्गलार्थम् । माङ्गलिक आचार्यो महतः शास्त्रौघस्य मङ्गलार्थ सिद्धशब्दमादितः प्रयुङ्क्ते । मङ्गलादीनि हि शास्त्राणि प्रथन्ते, वीरपुरुषाणि च भवन्ति आयुष्मत्पुरुषाणि च, अध्येतारश्च सिद्धार्था यथा स्युः इति ॥
 
-For the sake of mangala (auspiciousness). The Acarya (Katyāyana), eager of reaping the fruit of mangala said fera for the sake of mangala at the commencement of his great work. The works which start with mangala shine well and enable the scholars to become heroic and long-lived and to have their objects fully accomplished.
+For the sake of mangala (auspiciousness). The Acarya (Katyayana), eager of reaping the fruit of mangala said सिद्ध for the sake of mangala at the commencement of his great work. The works which start with mangala shine well and enable the scholars to become heroic and long-lived and to have their objects fully accomplished.
 
-NOTE: It deserves notice that the appellationer is applied by Patañjali not only to Panini but also to Katya- yana.
+NOTE: It deserves notice that the appellation is applied by Patañjali not only to Panini but also to Kātyāyana.
 
-Then the author begins to show that even if the word nitya is used instead of siddha, it is not free from ambiguity—
+Then the author begins to show that even if the word nitya is used instead of siddha, it is not free from ambiguity-
 
-अयं खलु नित्यशब्दः नावश्यं कूटस्थेप्वविचालिषु भावेषु वर्तते । किं तर्हि ? आभीक्ष्ण्येऽपि वर्तते, तद्यथा नित्यप्रहसितो नित्यप्रजल्पित इति । यावता आमीक्ष्ण्येऽपि वर्तते तत्राप्यनेनैवार्थः स्यात्, ‘व्याख्यानतो विशेषप्रतिपत्तिः न हि सन्देहादलक्षणम् ' इति । पश्यति तु आचार्यो मङ्गलार्थश्चैव सिद्धशब्द आदितः प्रयुक्तो भविष्यति, शक्ष्यामि चैनं नित्यपर्यायवाचिनं । वर्णयितुमिति । अतः सिद्धशब्द एवोपात्तो न नित्यशब्दः ।
+अयं खलु नित्यशब्दः नावश्यं कूटस्थेष्वविचालिषु भावेषु वर्तते । किं तर्हि?
 
-Even this word nitya does not invariably connote eternity. What then? It is used to connote repetition also. Ex. नित्यप्रहसितः (One who ever laughs) and नित्यप्रजल्पितः (one who ever prattles). Since it connotes repetition also, it should be
+आभीक्ष्ण्येऽपि वर्तते, तद्यथा नित्यप्रहसितो नित्यप्रजल्पित इति । यावता आभीक्ष्ण्येऽपि वर्तते तत्राप्यनेनैवार्थः स्यात्, 'व्याख्यानतो विशेषप्रतिपत्तिः न हि सन्देहादलक्षणम्' इति । पश्यति तु आचार्यो मङ्गलार्थश्चैव सिद्धशब्द आदितः प्रयुक्तो भविष्यति, शक्यामि चैनं नित्यपर्यायवाचिनं वर्णयितुमिति । अतः सिद्धशब्द एवोपात्तो न नित्यशब्दः ।
 
-* वीरपुरुषकाणि is another reading + आयुष्मत्पुरुषकाणि is another reading.
+Even this word nitya does not invariably connote eternity. What then? It is used to connote repetition also. Ex. नित्य- प्रहसित: (One who ever laughs) and नित्यप्रजल्पित: (one who ever prattles). Since it connotes repetition also, it should be
 
-5 नित्यप्रज्वलितः is another reading. + नित्यपययम् is another reading.
+* वीरपुरुषकाणि is another reading
 
-free from ambiguity only by the interpretation of the commentators. The Acarya thinks that the word siddha is used at the commencement for the sake of mangala and I am able to interpret that it means nitya. Hence is the use of the word siddha and not nitya.
++ आयुष्मत्पुरुषकाणि is another reading.
+
+§ नित्यप्रज्वलित: is another reading.
+
++ नित्यपर्यायम् is another reading.
+
+free from ambiguity only by the interpretation of the commentators. The Acārya thinks that the word siddha is used at the commencement for the sake of mangala and I am able to interpret that it means nitya. Hence is the use of the word siddha and not nitya.
+
+Having thus discussed the meaning of the word सिद्धे, the author begins to deal with the statement शब्दे अर्थे सम्बन्धे and discusses whether the word artha denotes genus or individaality.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

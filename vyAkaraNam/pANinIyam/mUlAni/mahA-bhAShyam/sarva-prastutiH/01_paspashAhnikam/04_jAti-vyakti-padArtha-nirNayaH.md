@@ -13,15 +13,15 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**VI.**
+Having thus decided that Grammar formulating general rules and exceptions is necessary to enable one to understand correct words, Mahābhāṣyakāra discusses briefly whether the meaning of words is (genus) or व्यक्ति (species) and whether the words are nitya or karya.
 
-Having thus decided that Grammar formulating general rules and exceptions is necessary to enable one to understand correct words, Mahabhāṣyakāra discusses briefly whether the meaning of words is जाति (genus) or व्यक्ति (species) and whether the words are nitya or kārya.
+किं पुनराकृतिः पदार्थः, आहोस्वित् द्रव्यम् ? उभयमित्याह । कथं ज्ञायते ?
 
-किं पुनराकृतिः पदार्थः, आहोस्वित् द्रव्यम् उभयमित्याह । कथं ज्ञायते ? उभयथा ह्याचार्येण सूत्राणि पठितानि । आकृति पदार्थ मत्वा 'जात्याख्यायामेकस्मिन् बहुवचनमन्यतरस्याम्' इत्युच्यते । द्रव्यं पदार्थं मत्वा 'सरूपाणामेकशेष एकविभक्तौ ' इत्येकशेष आरभ्यते ॥
+उभयथा ह्याचार्येण सूत्राणि पठितानि । आकृतिं पदार्थ मत्वा 'जात्याख्यायामेकस्मिन् बहुवचनमन्यतरस्याम्' इत्युच्यते । द्रव्यं पदार्थ मत्वा 'सरूपाणामेकशेष एकविभक्तौ ' इत्येकशेष आरभ्यते ॥
 
-Does a word connote genus or species? Both ' says he. How is it? For, sutras conceding both the views are written by the Acarya (Panini). The sutra arenenfen is read on the idea that the connotation of the word is genus and the sutra ... is read on the idea that it is individuality.
+Does a word connote genus or species? 'Both' says he. How is it? For, sūtras conceding both the views are written by the Acarya (Pāṇini). The sutra 'जात्याख्यायामेकस्मिन्...' is read on the idea that the connotation of the word is genus and the sutra 'सरूपाणाम्...' is read on the idea that it is individuality.
 
-NOTE. It is worth noting that genus cannot exist without vyakti and the latter cannot without the former. Still there are two classes of schools, one holding that word connotes only genus and vyakti comes along with it, and the other holding that word connotes only vyakti since the former cannot exist away from the latter. But the Acarya Panini clearly shows in his work that he holds both the views, one in one context and the other in another.
+NOTE. It is worth noting that genus cannot exist without vyakti and the latter cannot without the former. Still there are two classes of schools, one holding that word connotes only genus and vyakti comes along with it, and the other holding that word connotes only vyakti since the former cannot exist away from the latter. But the Acarya Pāṇini clearly shows in his work that he holds both the views, one in one context and the other in another.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>

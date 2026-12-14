@@ -17,159 +17,139 @@ unicode_script = "devanagari"
 
 <details><summary>Subrahmanya Sastri</summary>
 
-**I.**
+अथ शब्दानुशासनम् । अथेत्ययं शब्दोऽधिकारार्थ: प्रयुज्यते, शब्दानुशासनं नाम शास्त्रमधिकृतं वेदितव्यम् ॥
 
-अथ शब्दानुशासनम् । अथेत्ययं शब्दोऽधिकारार्थः प्रयुज्यते, शब्दानुशासनं
+The expression 'अथ शब्दानुशासनम्' is a sutra-like sentence of the Mahābhāṣyakāra and it is explained by the following sentences
 
-नाम शास्त्रमधिकृतं वेदितव्यम् ॥
+अथेत्ययं शब्दः अधिकारार्थ: प्रयुज्यते – शब्दानुशासनं नाम शास्त्रमधिकृतं वेदितव्यम्
 
-The expression 'अथ शब्दानुशासनम्' is a sutra-like sentence of the Mahabhāṣyakāra and it is explained by the following sentences
+It means 'the S'abdānuśāsanam commenceth.' The S'abdānuśāsanam means the science wherein the derivation of words is explained.
 
-अथेत्ययं शब्दः अधिकारार्थः प्रयुज्यते— शब्दानुशासनं नाम शास्त्रमधिकृतं वेदितव्यम्
+What is the meaning of the word here? Its meanings are stated by the author of Amarakośa thus:
 
-The
+मङ्गलानन्तरारम्भप्रश्नकात्स्येष्वथो अथ
 
-It means the Sabdanusāsanam commenceth.': Sabdanusāsanam means the science wherein the derivation of words is explained.
-
-What is the meaning of the word are here? Its meanings are stated by the author of Amarakosa thus:
-
-मङ्गलानन्तरारम्भप्रश्नकात्न्यैष्वथो अथ
-
-Here it means आरम्भः (commencement). Then arises the question whether the word a denotes commencement or suggests it, i. e., in other words, whether the word ar is आरम्भवाचक or आरम्भद्योतक. Kaiyata the author of the प्रदीप on महाभाष्य, and Bhattoji Diksit, the author of the Siddhāntakāumudi, Manorama, Sabdakāustubha etc., hold the former view and Nageśabhaṭṭa, the author of the Uddyota on Mahabhaṣya holds the latter view. The authorities for Nāgesa's view are the kārikā of Bhartṛhari
+Here it means (commencement). Then arises the question whether the word denotes commencement or suggests it, i. e., in other words, whether the word is or. Kaiyaṭa the author of the on महाभाष्य, and Bhattōji Dikṣit, the author of the Siddhāntakāumudi, Manorama, Sabdakāustubha etc., hold the former view and Nageśabhaṭṭa, the author of the Uddyota on Mahābhāṣya holds the latter view. The authorities for Nageśa's view are the kārikā of Bhartrhari
 
 निपाता द्योतकाः केचित्पृथगर्थाभिधायिनः ।
 
-आगमा इव केऽपि स्युः सम्भूयार्थस्य वाचकाः ॥ ( V. II 194)
+आगमा इव केऽपि स्युः सम्भूयार्थस्य वाचकाः ॥ (V. II 194) and the under the sutra
 
-आगमाइव and the under the sutra
+अव्ययं विभक्ति समीप........ साकल्यान्तवचनेषु (P. II 1.6) When the word in 'अथातो धर्मजिज्ञासा', 'अथातो ब्रह्मजिज्ञासा' means (immediate succession), why should not the same word have the same meaning here? धर्मविचार invariably requires the knowledge of the Vedas and hence it follows the study of the Vedas. Similarly ब्रह्मविचार must invariably be preceded by the possession of four requisites :- नित्यानित्यवस्तुविवेक: (discriminating the eternal from the non-eternal), इहामुत्रार्थफलभोगविराग: (averseness from enjoyment here or elsewhere), शमदमादिसम्पत् (control of the senses etc.) and मुमुक्षुत्वम् (desire to be relieved of this bondage of mortal life). Hence there has to be taken to mean 'immediate succession.' But, on the other hand, the study of Grammar does not invariably need anything before it. One may doubt the veracity of this statement since the knowledge of literature is considered necessary before one begins to study Grammar. Though it is right to think so, yet he should be made to remember that it is not always the case. If the word suggests commencement, one may think that it may be discarded since the word शब्दानुशासनम् alone may suggest it. This is answered by Kaiyaṭa thus-
 
-अव्ययं विभक्ति समीप... साकल्यान्तवचनेषु
+अनेक क्रियाविषयस्यापि शब्दानुशासनस्य प्रारभ्यमाणता अथशब्दसन्निधाने प्रतीयते
 
-(P. II 1.6)
-
-When the word अथ in 'अथातो धर्मजिज्ञासा', 'अथातो ब्रह्मजिज्ञासा' means आनन्तर्यम् (immediate succession), why should not the same word have the same meaning here? धर्मविचार invariably requires the knowledge of the Vedas and hence it follows the study of the Vedas. Similarly afar must invariably be preceded by the possession of four requisites:नित्यानित्यवस्तुविवेकः (discriminating the eternal from the noneternal), इहामुत्रार्थफलभोगविरागः (averseness from enjoyment here or elsewhere), f (control of the senses etc.) and (desire to be relieved of this bondage of mortal life). Hence there has to be taken to mean immediate succession. But, on the other hand, the study of Grammar does not invariably need anything before it. One may doubt the veracity of this statement since the knowledge of literature is considered necessary before one begins to study Grammar. Though it is right to think so, yet he should be made to remember that it is not always the case.
-
-If the word ar suggests commencement, one may think that it may be discarded since the word gareng alone may suggest it. This is answered by Kāiyata thus-
-
-यते
-
-अनेकक्रियाविषयस्यापि शब्दानुशासनस्य प्रारभ्यमाणता अथशब्दसन्निधाने प्रती-
-
-(The use of the word sabdanusāsanam alone may enable one to interpret it as sabdānusāsanam śruyate, kriyate etc.) The word अथ shows that it means शब्दानुशासनमारभ्यते. If one thinks that the above doubt may be cleared by the expression अधिकृतं in the विवरणभाष्य, he may be answered that the word not only serves this purpose but also indicates another meaning.
+(The use of the word śabdānuśāsanam alone may enable one to interpret it as śabdānuśāsanam śrūyate, kriyate etc.) The word अथ shows that it means शब्दानुशासनमारभ्यते. If one thinks that the above doubt may be cleared by the expression अधिकृतं in the विवरणभाष्य, he may be answered that the word अथ not only serves this purpose but also indicates another meaning.
 
 It indicates auspiciousness (mangala). It has been the practice of Indian writers to invoke the blessings of God at the commencement of their work so that the work may see its end without any difficulty. This is done either by writing verses in the form of prayer or by using word or words that indicate it. Just as the sound of drums indicates the marriage in a house, so also the word atha is taken to indicate mangala since it is considered to be one of the two words that first emanated from the mouth of Brahma, the Creator. Cf.
 
 ओंकारश्चाथशब्दश्च द्वावेतौ ब्रह्मणः पुरा ।
 
-कण्ठं भित्त्वा विनिर्यातौ तस्मान्माङ्गलिकावुभौ ||
+कण्ठं मित्त्वा विनिर्यातौ तस्मान्माङ्गलिकावुभौ ॥
 
-The reason why Patañjali indicated mangala without actually giving expression to it in the form of prayer may be that Panini, the Sutrakāra and Vararuci, the Vartikakāra have indicated mangala and not expressed it by the words वृद्धिः and सिद्ध respectively in the first sutra वृद्धिरादैच् and the first vārtika
+The reason why Patañjali indicated mangala without actually giving expression to it in the form of prayer may be that Pāṇini, the Sūtrakāra and Vararuci, the Vārtikakāra have indicated mangala and not expressed it by the words वृद्धिः and सिद्ध respectively in the first sutra वृद्धिरादैच् and the first vārtika
 
-सिद्धे शब्दार्थसम्बन्धे लोकतोऽर्थत्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः
+सिद्धे शब्दार्थसम्बन्धे लोकतोऽर्थप्रयुक्ते शब्दप्रयोगे शास्त्रेण धर्मनियमः
 
 It was stated that the expression
 
-अथेत्ययं शब्दोऽधिकारार्थः प्रयुज्यते, शब्दानुशासनं नाम शास्त्रमधिकृतं वेदितव्यम् is विवरणभाष्यम्. The word इति is used here so that the word atha here means the word and not its meaning. Cf.
+अथेत्ययं शब्दोऽधिकारार्थ: प्रयुज्यते, शब्दानुशासनं नाम शास्त्रमधिकृतं
+
+वेदितव्यम् is विवरणभाष्यम्. The word इति is used here so that the word atha here means the word and not its meaning.
+
+Cf.
 
 इतिशब्दः पदार्थविपर्यासकृत्.
 
-When one says रामः रावणं जघान, the word Ramal means the person Rāma ; but, on the other hand, if one says
+When one says रामः रावणं जघान, the word Rāmah means the person Rāma; but, on the other hand, if one says
 
-राम इति तस्य नाम the word Rama means the word Rama made up of the two letters and #.
+राम इति तस्य नाम the word Rāma means the word Rāma made up of the two letters रा and म.
 
-Since Panini, the Sutrakāra has stated in his sutra
+Since Pāṇini, the Sūtrakāra has stated in his sutra
 
-स्वं रूपं शब्दस्याशब्दसंज्ञा (P. I.1, 68)
+स्वं रूपं शब्दस्याशब्दसंज्ञा (P. I 1, 68)
 
-(that in his work a word means its form and not its meaning) and since the Mahabhaṣya is a work on grammar, one may think that the word 'iti' in the Vivarana bhashya is not necessary. But Patañjali by his use of iti here suggests that Panini's tenet
+(that in his work a word means its form and not its meaning) and since the Mahābhāṣya is a work on grammar, one may think that the word 'iti' in the Vivarana bhāshya is not necessary. But Patañjali by his use of iti here suggests that Pāṇini's tenet.
 
 स्वं रूपं शब्दस्याशब्दसंज्ञा does not hold good here.
 
-The use of the word ayam after the word iti is to make the readers think of atha in the preceding sentence atha sabdanusasanam and not elsewhere as in atha yoganusasanam. Patanjali is not sparing in words. Though the word sabda is not necessary since the word iti suggests that atha denotes the word atha, he has used it so that it may be easily understood by the readers.
+The use of the word ayam after the word iti is to make the readers think of atha in the preceding sentence atha śabdānuśāsanam and not elsewhere as in atha yogānuśāsanam. Patañjali is not sparing in words. Though the word śabda is not necessary since the word iti suggests that atha denotes the word atha, he has used it so that it may be easily understood by the readers.
 
-The word adhikara means commencement. The derivation of sabdanusāsanam is sabdānām anusasanam and that of anusasanam is
+The word adhikara means commencement. The derivation of śabdānuśāsanam is śabdānām anuśāsanam and that of anuśāsanam is
 
 अनुशिष्यन्ते, असाधुशब्देभ्यो विविच्य ज्ञाप्यन्ते, साधुशब्दाः अनेन
 
-The suffix ana in sabdanusasanam denotes instrument and hence the word sabdanusasanam means Grammar. The use of the sixth case in sabdānām anusasanam is on the authority of the sutra
+The suffix ana in śabdānuśāsanam denotes instrument and hence the word śabdānuśāsanam means Grammar. The use of the sixth case in śabdānām anuśāsanam is on the authority of the sutra
 
-कर्तृकर्मणोः कृति (P. II. 3. 65 ) and not, since otherwise the samāsa sabdaānuśāsanam would be prevented by the sutra कर्मणि च.
+कर्तृकर्मणोः कृति (P. II. 3. 65) and not उभयप्राप्तो कर्मणि, since otherwise the samāsa śabdānuśāsanam would be prevented by the sutra कर्मणि च. Hence the sentence atha śabdānuśāsanam means 'the Grammar commenceth'. Its statement instead of Vyākaraṇaśāstram arabhyatē serves the following purposes:
 
-Hence the sentence atha sabdanusasanam means 'the Grammar commenceth'. Its statement instead of Vya- karanasāstram arabhyate serves the following purposes: (1) mangalam is indicated by atha (2) sabda is the visaya (topic for discussion) in this work (3) the knowledge of the derivation of sabda by the readers is the aim of this work and (4) those who are eager to learn Grammar are fit to study it.
+(1) mangalam is indicated by atha (2) śabda is the viṣaya (topic for discussion) in this work (3) the knowledge of the derivation of śabda by the readers is the aim of this work and (4) those who are eager to learn Grammar are fit to study it.
 
-Readers can completely comprehend the meaning of the sentence atha sabdanusāsanam only if they are fully aware of the connotation and the denotation of the words which make it up. The meaning of atha has been explained by the Bhāṣyakara himself and the meaning of anusasanam is learnt from the meaning of the root sus which is found in the dhatupatha and the meaning of the suffix ana from the sutra.
+Readers can completely comprehend the meaning of the sentence atha śabdānuśāsanam only if they are fully aware of the connotation and the denotation of the words which make it up. The meaning of atha has been explained by the Bhāṣyakāra himself and the meaning of anuśāsanam is learnt from the meaning of the root śūs which is found in the dhātupatha and the meaning of the suffix ana from the sūtra.
 
-करणाधिकरणयोध (P. III, 3, 117).
+करणाधिकरणयोश्च (P. III, 3, 117).
 
-But neither the denotation nor the connotation of sabda is clear to the reader. Hence Mahābhāṣyakāra goes to the next topic which deals with the classification of sabda.
+But neither the denotation nor the connotation of śabda is clear to the reader. Hence Mahābhāṣyakāra goes to the next topic which deals with the classification of śabda.
 
 **II.**
 
-केषां शब्दानाम् ? लौकिकानां वैदिकानाञ्च ।
+केषां शब्दानाम् ? लौकिकानां वैदिकानाञ्च । तत्र लौकिकास्तावत्, गौरश्वः पुरुषो हस्ती शकुनिर्मृगो ब्राह्मण इति । वैदिका: खल्वपि - शन्नो देवीरभिष्टये; इषे त्वोर्जे त्वा ; अग्निमीले पुरोहितम् ; अग्न आयाहि वीतये इति ॥
 
-तत्र लौकिकास्तावत्, गौरवः पुरुषो हस्ती शकुनिर्मृगो ब्राह्मण इति । वैदिकाः खल्वपि शन्नो देवीरभिष्टये ; इवे त्वोर्जे त्वा ; अ॒ग्निर्मीले पुरोहितम् ; अन आयाहि वीतये इति ॥
+Of which śabdas? Of those current in the world and in the Vedas. Among them the laukika śabdas are गौ: (cow), अश्व: (horse), पुरुष: (person), हस्ती (elephant), शकुनिः (bird), मृगः (deer), ब्राह्मण: (brāhmaṇa) etc. The Vaidika śabdas are शन्नो देवीरभिष्टये [Let the waters bring us happiness (so that we may perform sacrifice)]; इषे त्वोर्जे त्वा [(I cut) you for food and vitality]; अग्निमीले पुरोहितम् (I invoke Agni, the divine priest);
 
-Of which sabdas? Of those current in the world and in the Vedas. Among them the laukika sabdas are : (cow), अश्वः (horse), पुरुषः (person), हस्ती ( elephant ), शकुनिः (bird), मृगः (deer), a: (brāhmaṇa) etc. The Vaidika sabdas are ra [Let the waters bring us happiness (so that we may perform sacrifice)]; [(I cut) you for food and vitality]; a gua (I invoke Agni, the divine priest); oblations).
+अग्न आयाहि वीतये । (Oh Agni, go over here to consume the oblations).
 
-afra (Oh Agni, go over here to consume the
+What is the need for this question केषां शब्दानाम् ? Kāiyata and Nāgōji Bhatta differ in their answer on this point. The former is of opinion that since the word śabda denotes not only the words of human speech but also cries of birds, animals etc., Mahābhāṣyakāra wants to inform the readers clearly that it denotes only speech-words here. In that case one may think that the answer मनुजशब्दानाम् would have been more appropriate. Had that answer been given, it may not make the readers understand clearly that sabda denotes Vaidika expressions also and it may even enable them to mistake that sabda denotes apaśabdas (incorrect expressions) also. Nāgōji Bhatta feels, on the other hand, that this question is intended to inform the readers that śabda here denotes not only the laukika śabda but also the Vaidika śabda, and thus enable them to understand that Pāṇini does not deal in his grammar only with laukika śabdas as in शाकटायनव्याकरणम्, nor only with Vaidika śabdas as in प्रतिशास्य, but with both.
 
-What is the need for this question hair? Kaiyaṭa and Nagōji Bhaṭṭa differ in their answer on this point. The former is of opinion that since the word sabda denotes not only the words of human speech but also cries of birds, animals etc., Mahabhaṣyakāra wants to inform the readers clearly that it denotes only speech-words here. In that case one may think that the answer gar would have been more appropriate. Had that answer been given, it may not make the readers understand clearly that sabda denotes Vaidika expressions also and it may even enable them to mistake that sabda denotes apasabdas (incorrect expressions) also. Nāgōji Bhaṭṭa feels, on the other hand, that this question is intended to inform the readers that sabda here denotes not only the laukika sabda but also the Vaidika sabda, and thus enable them to understand that Panini does not deal in his grammar only with laukika sabdas as in शाकटायनव्याकरणम्, nor only with Vaidika sabdas as in प्रातिशाख्य, but with both.
+Since the Vedas form part of the world, the Vaidika śabdas form a part of the laukika śabdas. Then what is the need for the expression Vaidikānām ca? The need is felt since the author wants to give prominence to the Vaidika śabda. The expression Vaidikānām ca here is similar to the expression Vasisthōpi in the sentence ब्राह्मणा आगताः वसिष्ठोऽप्यागत: (Brāhmaṇas have come and also Vasista). The expression Vasisthōpi does not preclude Vasista from being a Brāhmaṇa, but suggests that he is the Brāhmaṇa of Brāhmaṇas. The Vaidika śabdas are considered to be more prominent than the laukika śabdas, since the latter should not be mispronounced only in sacrifices (याज्ञे कर्मणि) and the former on no occasion. Or it may be taken that Mahābhāṣyakāra may have stated लौकिकानां वैदिकानां च similar to the statements of Pāṇini छन्दसि च (V. 1. 61), भाषायां सदवलश्रुवः (III. 2. 108).
 
-Since the Vedas form part of the world, the Vaidika sabdas form a part of the laukika sabdas. Then what is the need for the expression Vaidikānam ca? The need is felt since the author wants to give prominence to the Vaidika sabda. The expression Vaidikanam ca here is similar to the expression Vasisthopi in the sentence ब्राह्मणा आगताः वसिष्ठोऽप्यागतः (Brāhmanas have come and also Vasistha ). The expression Vasisthopi does not preclude Vasistha from being a Brahmana, but suggests that he is the Brahmana of Brahmaṇas. The Vaidika sabdas are considered to be more prominent than the laukika sabdas, since the latter should not be mispronounced only in sacrifices (for) and the former on no occasion. Or it may be taken that Mahabhāsyakāra may have stated लौकिकानां वैदिकानां च similar to the statements of Panini छन्दसि च (V. 1. 61), भाषायां सदवसश्रुवः (III. 2. 108).
+The laukika śabdas are illustrated by गौः, अश्वः, etc. It is worthy of note that the list of words given by Yaska in his Nirukta commences with the same words,
 
-The laukika sabdas are illustrated by :, :, etc. It is worthy of note that the list of words given by Yāska in his Nirukta commences with the same words,
+सत्वानामुपदेशः । गौरश्वः पुरुषो हस्तीति । (N. 1, 1,2)
 
-सत्वानामुपदेशः । गौरवः पुरुषो हस्तीति । (N. 1, 1,2)
+The Vaidika śabdas are illustrated by the sentences शन्नो देवीरभिष्टये etc. This clearly shows that, in Vedas, the order of words should not be changed, that they should be pronounced with their respective svara and that the sentence accent is more powerful than the word accent.
 
-The Vaidika sabdas are illustrated by the sentences ar afre etc. This clearly shows that, in Vedas, the order of words should not be changed, that they should be pronounced with their respective svara and that the sentence accent is more powerful than the word accent.
+The four sentences mentioned above शन्नो देवीरभिष्टये, इषे
 
-The four sentences mentioned above शनो देवीरभिष्ट॑ये, हुपे त्योर्जे त्या, अग्निमीले पुरोहितम्, अग्न आयाहि वीतये respectively represent the Atharvaveda, the Yajurvēda, the Rgveda and the Samaveda. It may be a surprise to the Brahmanas to see that the order is inverted here since they have been accustomed to repeat them in a different order while they perform their Brahmayajua. The order that they follow then is af पुरोहितम् इषे त्योर्जे त्या अग्न आर्याहि वीतये शनो देवीरभिष्ट॑ये. Hence it is necessary to infer some reason or other for this inversion.
+त्वोजें त्वा, अग्निमीले पुरोहितम्, अग्न आयाहि वीतये respectively represent the Atharvaveda, the Yajurveda, the Rgveda and the Samaveda. It may be a surprise to the Brāhmaṇas to see that the order is inverted here since they have been accustomed to repeat them in a different order while they perform their Brahmayajña. The order that they follow then is अग्निमीले
 
-From Dharmasutras it is plain that those that are authorised to study the Vedas have to study all the Vedas. If it is not practicable, they are allowed to study two or at least one. Cf.
+पुरोहितम्, इषे त्वोजें त्वा, अग्न आयाहि वीतये, शन्नो देवीरभिष्टये. Hence it is necessary to infer some reason or other for this inversion. From Dharmasūtras it is plain that those that are authorised to study the Vedas have to study all the Vedas. If it is not practicable, they are allowed to study two or at least one. Cf.
 
 वेदानधीत्य वेदौ वा वेदं वापि यथाक्रमम् ।
 
-fararaar गृहस्थाश्रममावसेत् ॥ (M. III. 2)
+अविप्लुतब्रह्मचर्यो गृहस्थाश्रममावसेत् || (M. III. 2)
 
 It may also be noted that there were people who studied all the four Vedas in forty-eight years. Cf.
 
 अष्टाचत्वारिंशद्वर्षाणि पौराणां वेदब्रह्मचर्यम् (B.D. I. 2. 1).
 
-அறுநான் கிரட்டி யிளமை கல்லியாண்டு ஆறினிற் கழிப்பிய வறனவில் கொள்கை
-
-இருபிறப் பாளர் பொழுதறிந்து நுவல
-
-B.. (179-82)
-
-If one is prepared to study all the Vedas the injunction
+அறுநான் கிரட்டி பிளமை நல்லியாண்டு ஆறினிற் கழிப்பிய வறனவில் கோள்கை இருபிறப் பாளர் பொழுதறிந்து நுவல் திரு.மு.(179-82) If one is prepared to study all the Vedas the injunction
 
 स्वाध्यायोऽध्येतव्यः says that he should first study the Veda which was first studied by his forefathers. Otherwise he is said to become a sinner. Cf.
 
-पारंपर्यागतो येषां वेदस्सपरिबृंहणः ।
+पारंपर्यागतो येषां वेदस्सपरिवृंहणः ।
 
 तच्छाखाकर्म कुर्वीत तच्छाखाध्ययनं तथा ॥
 
 यः स्वशाखां परित्यज्य पारक्यमधिगच्छति ।
 
-स शूद्रवद्बहिष्कार्य सर्वकर्मसु साधुभिः ॥ (Y.)
+स शूद्रवद्बहिष्कार्यसर्वकर्मसु साधुभिः ॥
 
-Hence it seems to me that Mahābhāṣyakāra studied the Atharvaveda first and then the Yajurveda, the Rgvéda and the Samaveda. This is also supported by the fact that on another occasion when he says that students repeat the Vedas as taught to them without questioning the why of it, he mentions
+(Y.) Hence it seems to me that Mahābhāṣyakāra studied the Atharvaveda first and then the Yajurveda, the Rgveda and the Samaveda. This is also supported by the fact that on another occasion when he says that students repeat the Vedas as taught to them without questioning the why of it, he mentions
 
-ओं इत्युक्त्वा वृत्तान्तशः शमित्येवमादीन् शब्दान् पठन्ति (M. B. I. 1. 1)
+ओं इत्युक्त्वा वृत्तान्तशः शमित्येवमादीन् शब्दान् पठन्ति (M.B.I.1.1)
 
-Mahamahopadhyaya Pandit Śivadatta D. Kudala, the editor of the Mahabhaṣya which was published by Tukarama Javaji writes in the foot-note under this portion that the Atharvaveda is mentioned first since the Brahma, one of the four principal priests of a sacrifice, is to be conversant with all the Vedas and he should know how to avert difficulties both from within and from without, for which the knowledge of the Atharvaveda is necessary. Since ar: is mentioned immediately after Brahma the Yajurveda is mentioned next and since the Sama is based upon, the Rgveda is mentioned next. He gives also an alternative explanation that the Atharvaveda is mentioned first since it is stated in Mundakopaniṣad that Brahma first taught his eldest son Atharva, the Brahmavidya. Cf.
+Mahamahopadhyaya Pandit Sivadatta D. Kudala, the editor of the Mahabhasya which was published by Tukarama Javaji writes in the foot-note under this portion that the Atharvaveda is mentioned first since the Brahma, one of the four principal priests of a sacrifice, is to be conversant with all the Vedas and he should know how to avert difficulties both from within and from without, for which the knowledge of the Atharvaveda is necessary. Since अध्वर्युः is mentioned immediately after Brahma the Yajurveda is mentioned next and since the Sama is based upon ऋक्, the Rgveda is mentioned next. He gives also an alternative explanation that the Atharvaveda is mentioned first since it is stated in Mundakopanişad that Brahma first taught his eldest son Atharva, the Brahmavidya. Cf.
 
-ब्रह्मा देवानां प्रथमं सम्बभूव विश्वस्य कर्ता भुवनस्य गोप्ता,
+ब्रह्मा देवानां प्रथमं सम्बभूव विश्वस्य कर्ता भुवनस्य गोप्ता, स ब्रह्मविद्यां सर्वविद्याप्रतिष्ठामथर्वाय ज्येष्ठपुत्राय प्राह ।
 
-स ब्रह्मविद्यां सर्वविद्याप्रतिष्ठामथर्वाय ज्येष्ठपुत्राय प्राह ।
+शन्नो देवीरभिष्टये which is generally stated to represent the Atharvaveda is only the first Rk of the sixth sūkta in the first kanda of the Atharvaveda; while
 
-शनो देवीरभिष्टये which is generally stated to represent the Atharvaveda is only the first Rk of the sixth sukta in the first kānda of the Atharvaveda; while
+ये त्रिपक्षाः परियन्ति विश्वा रूपाणि विभ्रतः ।
 
-ये त्रिषप्ताः परियन्ति विश्वा रूपाणि विभ्रतः ।
+वाचस्पतिर्वला तेषां तन्वोअद्य दधातु मे || happens to be the first Rk of the first sūkta in the Atharvaveda. I am unable to understand why शन्नो देवीरभिष्टये is preferred to ये त्रिपक्षाः परियन्ति, though इषे त्वोजें त्वा, अग्निमीले पुरोहितम्
 
-वाचस्पतिर्बला तेषां तन्वोअद्य दधातु मे ॥
-
-happens to be the first Rk of the first sukta in the Atharvavēda. I am unable to understand why at free is preferred to ये त्रिषप्ताः परियन्ति, though इषे त्वोर्जे त्वा, अग्निमीले पुरोहितम् अग्न आयाहि वीतये are at the commencement of the Yajurveda, the Rgveda and the Samaveda respectively.
+अग्न आयाहि वीतये are at the commencement of the Yajurveda, the Rgveda and the Samaveda respectively.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -308,85 +288,61 @@ Vedic words as well: "May the divine [waters] be auspicious for our help" (śam 
 
 <details><summary>Subrahmanya Sastri</summary>
 
-Having thus dealt with the denotation of the word sabda, Mahābhāṣyakara begins to deal with its connotation.
-
-स शब्दः
-
-शब्दः स शब्दः
-
-अथ गौरित्यत्र कः शब्दः
-
-नेत्याह, द्रव्यं नाम तत् । नेत्याह, क्रिया नाम सा ।
-
-नेत्याह, गुणो नाम सः ।
+Having thus dealt with the denotation of the word śabda, Mahābhāsyakāra begins to deal with its connotation.
 
 **III.**
 
-किं यत्तत्सास्नालाङ्गूलककुदखुरविषाण्यर्थरूपं यत्तर्हि तदिङ्गितं चेष्टितं निमिषितमिति स
+अथ गौरित्यत्र कः शब्द: ? किं यत्तत्साम्रालाङ्गलककुदखुरविषाण्यर्थरूपं स शब्द: ? नेत्याह, द्रव्यं नाम तत् । यतहि तदिङ्गितं चेष्टितं निमिषितमिति स शब्द: ? नेत्याह, क्रिया नाम सा । यतहिं तत् गुङ्गो नीलः कपिलः कपोत इति स शब्द: ? नेत्याह, गुणो नाम सः । यतहिं तद्विक्षेप्वमिन्नं छिन्नेप्वच्छिन्नं सामान्यभूतं स शब्द: ? नेत्याह, आकृतिर्नाम सा । कस्तर्हि शब्द: ? येनोच्चारितेन साम्रालाङ्गलककुदखुरविषाणिनां सम्प्रत्ययो भवति स शब्द: ; अथवा प्रतीतपदार्थको लोके ध्वनिः शब्द इत्युच्यते । तद्यथा, शब्दं कुरु, मा शब्दं कार्षी:, शब्दकार्यये माणवकः, इति ध्वनि कुर्वन्नेवमुच्यते । तस्मात् ध्वनिः शब्दः ।
 
-यतर्हि तत् शुक्को नीलः कपिलः कपोत इति यत्तर्हि तद्भिन्नेष्वभिन्नं छिन्नेष्वच्छिन्नं सामान्य-
+Now, when one says गौः, what is sabda? Is it the object which has the dew-lap, tail, hump, hoof, horns etc.? No, he says, it is called dravya. Is it then its gesture, movement or winking? No, he says, it is called kriya or action. Is it then the whiteness, blueness, brownness, or greyness?
 
-भूतं स शब्दः नेत्याह, आकृतिर्नाम सा । कस्तर्हि शब्दः येनोच्चारितेन साखालाङ्गूलककुदखुरविषाणिनां सम्प्रत्ययो भवति स शब्दः ; अथवा प्रतीतपदार्थको लोके ध्वनिः शब्द इत्युच्यते । तद्यथा, शब्दं कुरु मा शब्दं कार्षीः शब्दकार्यय माणवकः, इति ध्वनिं कुर्वन्नेवमुच्यते । तस्मात् ध्वनिः शब्दः ।
+No, he says; it is called guna. Is it then the sum-total of the qualities like sattā which ever exists even when the individuals are broken or destroyed? No, he says, it is called akrti. Then what is sabda? S'abda is that on whose manifestation the correct knowledge of the object which has dew-lap, tail, hump, hoof, horns etc., is produced; or, the sound which has a decisive meaning is said to be śabda in the world. It is clear from the fact that he who makes noise is told thus: 'Make śabda!' 'Do not make śabda.' 'This student is a maker of śabda.' Hence dhvani is śabda. When a word like गौ: is pronounced, the following concepts appear in the mind of the hearer:-the species cow, her action, her qualities, genus cow, the shape of the cow-and also the word made up of g, au and visarga strikes his ear. The hearer begins to doubt whether on pronouncing गौ: the
 
-Now, when one says nr:, what is sabda? Is it the object which has the dew-lap, tail, hump, hoof, horns etc.? No, he says, it is called dravya. Is it then its gesture, movement or winking? No, he says, it is called kriya or action. Is it then the whiteness, blueness, brownness, or greyness ? No, he says; it is called guna. Is it then the sum-total of the qualities like satta which ever exists even when the individuals are broken or destroyed ? No, he says, it is called akrti. Then what is sabda? Sabda is that on whose manifestation the correct knowledge of the object which has dew-lap, tail, hump, hoof, horns etc., is produced; or, the sound which has a decisive meaning is said to be sabda in the world. It is clear from the fact that he who makes noise is told thus : Make sabda!' 'Do not make sabda. student is a maker of sabda. Hence dhvani is sabda.
+Sabda refers to the species cow, her actions etc. It may seem absurd to some to think so since the species cow, her qualities etc., are seen by the eyes and the word is heard by the ear. But since the relation of and अर्थ, गुण and गुणिन् क्रिया and क्रियावान् in Sanskrit is identity according to the Sanskrit grammarians and there is a rule तदभिन्नाभिन्नस्य तदभिन्नत्वम्, it is quite natural to think so. Mahābhāṣyakāra says that they are not the connotation of sabda and the true connotation is स्फोट:-that, which, when manifested, enables the hearer to have a clear knowledge of the object cow. Is it not then the sound that strikes the ear? At first he says 'no' for the following reasons: In words made up of more than one letter, if one letter is capable of giving the sense of the whole word, the other letters are unnecessary. If, on the other hand, the whole made up of all letters is considered to be capable of giving the sense, it is not possible to have the whole pronounced at the same time. Hence the Sanskrit grammarians say that every letter that is pronounced makes an impression in the mind and the sumtotal of the impressions made by all the letters of the word suggest the sense. Hence sabda is not what we hear, but it is that which is manifested in the mind after the whole word is pronounced.
 
-This
+It may be useful in this context to mention that the Sanskrit grammarians state that sabda is of four phases :- परा, (parā), पश्यन्ती, (paśyanti), मध्यमा, (madhyamā) and वैखरी (vāikhari), para being that phase of the शब्दब्रह्मन्, the undifferentiated primordial sound manifested at मूलाधार, or sacral plexus, paśyanti being that phase which is manifested at the navel and which is cognisable to yogins, madhyamā being that phase which is manifested at the heart and vāikhari being that phase which is manifested out of the vocal organs as the articulated sound. These four phases are clearly suggested by the following Rk mentioned in the Mahabhasya and the following kārikā found in Bhartrhari's Vakyapadiya :-
 
-When a word like : is pronounced, the following concepts appear in the mind of the hearer:-the species cow, her action, her qualities, genus cow, the shape of the cow-and also the word made up of g, au and visarga strikes his ear. The hearer begins to doubt whether on pronouncing : the sabda refers to the species cow, her actions etc. It may seem absurd to some to think so since the species cow, her qualities etc., are seen by the eyes and the word : is heard by the ear. But since the relation of and ar, and गुणिन्, क्रिया and क्रियावान् in Sanskrit is identity according to the Sanskrit grammarians and there is a rule agrarfraer aafar, it is quite natural to think so. Mahabhāṣyakāra says that they are not the connotation of sabda and the true connotation is :-that, which, when manifested, enables the hearer to have a clear knowledge of the object cow.
+चत्वारि वाक्परिमिता पदानि तानि विदुर्ब्राह्मणा ये मनीषिणः ।
 
-Is it not then the sound that strikes the ear? At first he says 'no' for the following reasons:-In words made up of more than one letter, if one letter is capable of giving the sense of the whole word, the other letters are unnecessary. If, on the other hand, the whole made up of all letters is considered to be capable of giving the sense, it is not possible to have the whole pronounced at the same time. Hence the Sanskrit grammarians say that every letter that is pronounced makes an impression in the mind and the sumtotal of the impressions made by all the letters of the word suggest the sense. Hence sabda is not what we hear, but it is that which is manifested in the mind after the whole word is pronounced.
-
-It may be useful in this context to mention that the Sanskrit grammarians state that sabda is of four phases :परा, (para), पश्यन्ती, (pasyanti ), मध्यमा, (madhyama) and वैखरी (vaikhari), para being that phase of the e, the undifferentiated primordial sound manifested at rar, or sacral plexus, pasyanti being that phase which is manifested at the navel and which is cognisable to yōgins, madhyama being that phase which is manifested at the heart and vāikhari being that phase which is manifested out of the vocal organs as the articulated sound. These four phases are clearly suggested by the following Rk mentioned in the Mahabhāṣya and the following karika found in Bhartrhari's Vākyapadiya:-
-
-चत्वारि वाक्परिमिता पदानि तानि विदुर्ब्राह्मणा ये मनीषिणः । गुहा त्रीणि निहिता नेङ्गत्यन्ति तुरीयं वाचो मनुष्या वदन्ति ॥
-
-वैखर्या मध्यमायाश्च पश्यन्त्याश्चैतदद्भुतम् ।
+गुहा त्रीणि निहिता नेङ्गयन्ति तुरीयं वाचो मनुष्या वदन्ति ||
 
 (M. B. I. 1. 1.)
 
-अनेकतीर्थभेदायास्त्रय्या वाचः परं पदम् ॥ (V. I. 144).
+वैखर्या मध्यमायाश्च पश्यन्त्याश्चैतदभुतम् ।
 
-Nāgoji Bhaṭṭa says that the definition
+अनेकतीर्थभेदायास्त्रय्या वाचः परं पदम् || (V. I. 144).
 
-येनोच्चारितेन सास्नालाङ्गूलककुदखुरविषाणिनां सम्प्रत्ययो जायते स शब्दः applies to madhyamā and the definition प्रतीतपदार्थको ध्वनिः शब्दः applies to vaikhari. Cf.
+Nagōji Bhatta says that the definition
+
+येनोच्चारितेन साम्रालाङ्गलककुदखुरविषाणिनां सम्प्रत्ययो जायते स शब्दः applies to madhyamā and the definition प्रतीतपदार्थको ध्वनिः शब्द: applies to vāikhari. Cf.
 
 ध्वनिपदेनात्र वैखरी, स्फोटपदेनाभिव्यक्तकत्वादिको मध्यमावस्थ आन्तरः शब्द उच्यते
 
 Even though that
 
-येनोच्चारितेन सास्नालाङ्गूलककुदखुरविषाणिनां सम्प्रत्ययो जायते स शब्दः is the true definition of a word, yet Mahābhāṣyakāra suggests another definition also which is current in the world.
+येनोच्चारितेन साम्रालाङ्गलककुदखुरविषाणिनां सम्प्रत्ययो जायते स शब्दः is the true definition of a word, yet Mahābhāsyakāra suggests another definition also which is current in the world.
 
-The statements शब्दं कुरु मा शब्दं कार्षीः, शब्दकार्ययं माणवकः are taken by Kaiyata to be विधिः (injunction) निषेध, (prohibition), and वस्तुस्थितिकथनम् (statement of actual fact ). But all the three may be pronounced with the same purpose to silence a noisy boy. There is no doubt that in that case शब्दं कुरु and शब्दकार्ययं माणवकः will have to be pronounced in a particular tone, the former in a sarcastic tone and the latter in a complaining tone. If one begins to question why he should give expression to three sentences which have the same meaning, the answer is that Mahābhāṣyakāra takes pleasure in such statements :Cf.
+The statements शब्द कुरु, मा शब्द कार्षी:, शब्दकार्ययं माणवक: are taken by Kaiyaṭa to be विधि: (injunction) निषेध: (prohibition), and वस्तुस्थितिकथनम् (statement of actual fact). But all the three may be pronounced with the same purpose to silence a noisy boy. There is no doubt that in that case शब्द कुरु and शब्दकार्ययं माणवक: will have to be pronounced in a particular tone, the former in a sarcastic tone and the latter in a complaining tone. If one begins to question why he should give expression to three sentences which have the same meaning, the answer is that Mahābhāṣyakāra takes pleasure in such statements:—Cf.
 
-धर्माय नियमः, धर्मार्थो वा नियमः, धर्मप्रयोजनो वा नियमः
+धर्माय नियमः, धर्मार्थो वा नियमः, धर्मप्रयोजनो वा नियमः वृत्तये समवायः, वृत्त्यर्थो वा समवायः, वृत्तिप्रयोजनो वा समवायः (M.B. I. 1-1.)
 
-वृत्तये समवायः, वृत्त्यर्थो वा समवायः, वृत्तिप्रयोजनो वा समवायः
+The word atha in अथ गौरित्यत्र कः शब्दः introduces the question गौरित्यत्र कः शब्दः; hence Nāgōji Bhatta says पृच्छयते इति शेषः । यत्तत् is used in the sense of यत्. The use of the neuter in यत्तत् and the use of the masculine in सः is sanctioned by the statement
 
-(M.B. I. 1-1.)
+उद्दिश्यमानप्रतिनिदिश्यमानयोरेकत्वमापादयन्ति सर्वनामानि पर्यायेण तलिङ्गमुपाददते ।
 
-The word atha in अथ गौरित्यत्र कः शब्दः introduces the question गौरित्यत्र कः शब्दः ; hence Nāgoji Bhatta says पृच्छयते इति शेषः । यत्तत् is used in the sense of यत्. The use of the neuter in and the use of the masculine in : is sanctioned by the statement
+(K.I.1.1.) The statement भिन्नेष्वभिन्नम् suggests the oneness and the all-pervasiveness and छिन्नेष्वच्छिन्नम् suggests the perpetuity. The word सामान्यभूतम् is taken by Kaiyaṭa in the sense सामान्यमिव. But since the word सामान्य here denotes सत्ता the व्यापकजातिः, and आकृतिः is the व्याप्यजातिः and there can be no comparison between two things that are व्यापक and व्याप्य, Nagōji Bhatta takes it to mean सामान्यस्वरूपम्, and he quotes a similar use of bhūta in Mahābhāṣya प्रमाणभूत आचार्य:, (I. 1.3.) in support of his interpretation.
 
-उद्दिश्यमानप्रतिनिर्दिश्यमानयोरेकत्वमापादयन्ति सर्वनामानि पर्यायेण तल्लिङ्गमुपाददते ।
+The word आकृतिः here means not only genus, but also shape. Wherever Mahābhāṣyakāra deals with the word आकृतिः, he takes it in both the senses. Cf.
 
-(K. I. 1. 1.)
+आकृतिहि नित्या द्रव्यमनित्यम्... द्रव्यं हि नित्यम्, आकृतिरनित्या (M.B. I. 1. 1) आकृतिग्रहणात्सिद्धम् . . . रूपसामान्याद्वा
 
-The statement भिन्नेष्वभिनम् suggests the oneness and the all-pervasiveness and छिनेष्वच्छिन्नम् suggests the perpetuity.
-
-The word सामान्यभूतम् is taken by Kaiyata in the sense सामान्यमिव. But since the word सामान्य here denotes सत्ता the व्यापकजातिः, and आकृतिः is the व्याप्यजातिः and there can be no comparison between two things that are व्यापक and व्याप्य Nagöji Bhatta takes it to mean सामान्यस्वरूपम्, and he quotes a similar use of bhuta in Mahābhāsya प्रमाणभूत आचार्यः, (I. 1. 3.) in support of his interpretation,
-
-The word ara: here means not only genus, but also shape. Wherever Mahabhaṣyakara deals with the word आकृतिः, he takes it in both the senses. Cf.
-
-आकृतिर्हि नित्या द्रव्यमनित्यम् द्रव्यं हि नित्यम्, आकृतिरनित्या (M.B. I. 1. 1) आकृतिग्रहणात्सिद्धम्
-
-(M.B. I. 1. 2.)
-
-रूपसामान्याद्वा
-
-The authority for his taking shape also to be the sense of आकृति is the sūtra of Gāutama व्यक्त्याकृतिजातयः पदार्थः
+(M.B. I. 1. 2.) The authority for his taking shape also to be the sense of is the sūtra of Gautama व्यक्त्याकृतिजातयः पदार्थ:
 
 (II. 2. 63).
 
-The meaning of उच्चारितेन is अभिव्यक्तेन (by that which is manifested). is another reading. It is found in the enefafa of Acarya Mandana Miśra published by the University of Madras.
+The meaning of is (by that which is manifested). is another reading. It is found in the स्फोटसिद्धि of Acarya Mandana Miśra published by the University of Madras.
+
+**IV.**
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
