@@ -29,7 +29,7 @@ What is the meaning of the word here? Its meanings are stated by the author of A
 
 मङ्गलानन्तरारम्भप्रश्नकात्स्येष्वथो अथ
 
-Here it means (commencement). Then arises the question whether the word denotes commencement or suggests it, i. e., in other words, whether the word is or. Kaiyaṭa the author of the on महाभाष्य, and Bhattōji Dikṣit, the author of the Siddhāntakāumudi, Manorama, Sabdakāustubha etc., hold the former view and Nageśabhaṭṭa, the author of the Uddyota on Mahābhāṣya holds the latter view. The authorities for Nageśa's view are the kārikā of Bhartrhari
+Here it means आरम्भः (commencement). Then arises the question whether the word अथ denotes commencement or suggests it, i. e., in other words, whether the word अथ is आरम्भवाचक or आरम्भद्योतक. Kaiyaṭa the author of the प्रदीप on महाभाष्य, and Bhaṭṭōji Dīkṣit, the author of the Siddhāntakāumudi, Manōrama, Śabdakāustubha etc., hold the former view and Nāgeśabhaṭṭa, the author of the Uddyōta on Mahābhāṣya holds the latter view. The authorities for Nāgeśa's view are the kārikā of Bhartṛhari
 
 निपाता द्योतकाः केचित्पृथगर्थाभिधायिनः ।
 
@@ -298,7 +298,7 @@ Now, when one says गौः, what is sabda? Is it the object which has the dew-
 
 No, he says; it is called guna. Is it then the sum-total of the qualities like sattā which ever exists even when the individuals are broken or destroyed? No, he says, it is called akrti. Then what is sabda? S'abda is that on whose manifestation the correct knowledge of the object which has dew-lap, tail, hump, hoof, horns etc., is produced; or, the sound which has a decisive meaning is said to be śabda in the world. It is clear from the fact that he who makes noise is told thus: 'Make śabda!' 'Do not make śabda.' 'This student is a maker of śabda.' Hence dhvani is śabda. When a word like गौ: is pronounced, the following concepts appear in the mind of the hearer:-the species cow, her action, her qualities, genus cow, the shape of the cow-and also the word made up of g, au and visarga strikes his ear. The hearer begins to doubt whether on pronouncing गौ: the
 
-Sabda refers to the species cow, her actions etc. It may seem absurd to some to think so since the species cow, her qualities etc., are seen by the eyes and the word is heard by the ear. But since the relation of and अर्थ, गुण and गुणिन् क्रिया and क्रियावान् in Sanskrit is identity according to the Sanskrit grammarians and there is a rule तदभिन्नाभिन्नस्य तदभिन्नत्वम्, it is quite natural to think so. Mahābhāṣyakāra says that they are not the connotation of sabda and the true connotation is स्फोट:-that, which, when manifested, enables the hearer to have a clear knowledge of the object cow. Is it not then the sound that strikes the ear? At first he says 'no' for the following reasons: In words made up of more than one letter, if one letter is capable of giving the sense of the whole word, the other letters are unnecessary. If, on the other hand, the whole made up of all letters is considered to be capable of giving the sense, it is not possible to have the whole pronounced at the same time. Hence the Sanskrit grammarians say that every letter that is pronounced makes an impression in the mind and the sumtotal of the impressions made by all the letters of the word suggest the sense. Hence sabda is not what we hear, but it is that which is manifested in the mind after the whole word is pronounced.
+śabda refers to the species cow, her actions etc. It may seem absurd to some to think so since the species cow, her qualities etc., are seen by the eyes and the word गौः is heard by the ear. But since the relation of शब्द and अर्थ, गुण and गुणिन्, क्रिया and क्रियावान् in Sanskrit is identity according to the Sanskrit grammarians and there is a rule तदभिन्नाभिन्नस्य तदभिन्नत्वम्, it is quite natural to think so. Mahābhāṣyakāra says that they are not the connotation of śabda and the true connotation is स्फोटः—that, which, when manifested, enables the hearer to have a clear knowledge of the object cow. Is it not then the sound that strikes the ear? At first he says 'no' for the following reasons:—In words made up of more than one letter, if one letter is capable of giving the sense of the whole word, the other letters are unnecessary. If, on the other hand, the whole made up of all letters is considered to be capable of giving the sense, it is not possible to have the whole pronounced at the same time. Hence the Sanskrit grammarians say that every letter that is pronounced makes an impression in the mind and the sumtotal of the impressions made by all the letters of the word suggest the sense. Hence śabda is not what we hear, but it is that which is manifested in the mind after the whole word is pronounced.
 
 It may be useful in this context to mention that the Sanskrit grammarians state that sabda is of four phases :- परा, (parā), पश्यन्ती, (paśyanti), मध्यमा, (madhyamā) and वैखरी (vāikhari), para being that phase of the शब्दब्रह्मन्, the undifferentiated primordial sound manifested at मूलाधार, or sacral plexus, paśyanti being that phase which is manifested at the navel and which is cognisable to yogins, madhyamā being that phase which is manifested at the heart and vāikhari being that phase which is manifested out of the vocal organs as the articulated sound. These four phases are clearly suggested by the following Rk mentioned in the Mahabhasya and the following kārikā found in Bhartrhari's Vakyapadiya :-
 
@@ -336,11 +336,11 @@ The word आकृतिः here means not only genus, but also shape. Wherever 
 
 आकृतिहि नित्या द्रव्यमनित्यम्... द्रव्यं हि नित्यम्, आकृतिरनित्या (M.B. I. 1. 1) आकृतिग्रहणात्सिद्धम् . . . रूपसामान्याद्वा
 
-(M.B. I. 1. 2.) The authority for his taking shape also to be the sense of is the sūtra of Gautama व्यक्त्याकृतिजातयः पदार्थ:
+(M.B. I. 1. 2.) The authority for his taking shape also to be the sense of आकृति is the sūtra of Gāutama व्यक्त्याकृतिजातयः पदार्थः (II. 2. 63).
 
 (II. 2. 63).
 
-The meaning of is (by that which is manifested). is another reading. It is found in the स्फोटसिद्धि of Acarya Mandana Miśra published by the University of Madras.
+The meaning of उच्चारितेन is अभिव्यक्तेन (by that which is manifested). उच्चरितेन is another reading. It is found in the स्फोटसिद्धि of Ācārya Maṇḍana Miśra published by the University of Madras.
 
 **IV.**
 </details>

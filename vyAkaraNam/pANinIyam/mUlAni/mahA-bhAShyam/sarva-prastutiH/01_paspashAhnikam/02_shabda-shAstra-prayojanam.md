@@ -75,7 +75,7 @@ Agama also [forms a (प्रयोजकम्)].
 
 Veda with six angas shall be studied and understood by a Brāhmaṇa without expecting any reward. Of the six angas, grammar is important. Effort directed towards the prominent bears rich fruit.
 
-The word suggests that the study of grammar is a nitya-karma to Brāhmaṇas and a kāmya-karma to others. The word in means not cause, but fruit. The six angas are (Phonetics), (Grammar), :
+The word ब्राह्मणेन suggests that the study of grammar is a nitya-karma to Brāhmaṇas and a kāmya-karma to others. The word कारण in निष्कारणः means not cause, but fruit. The six aṅgas are शिक्षा (Phonetics), व्याकरणम् (Grammar), छन्दः (Prosody), निरुक्तम् (Vedic interpretation), ज्योतिषम् (Astronomy) and कल्पः (The made-easies for the performance of rituals).
 
 (Prosody), (Vedic interpretation), (Astronomy) and: (The made-easies for the performance of rituals). Grammar is said to be important since, without its study, one is not capable of understanding the meaning of sentences.
 
@@ -252,7 +252,7 @@ The expression तेऽसुराः etc., are generally at the commencement 
 
 [तेऽसुराः] t
 
-Those asuras pronouncing helayah helayah were baffled in their attempt. Hence no mleccha word is to be pronounced by a Brāhmaṇa; (i.e.) no word not sanctioned by grammar is to be pronounced; mleccha means word which is not sanctioned by grammar. In order that we may not become mlecchas (the users of corrupt words), grammar is to be studied.
+Those asuras pronouncing hēlayaḥ hēlayaḥ were baffled in their attempt. Hence no mlēccha word is to be pronounced by a Brāhmaṇa; (i.e.) no word not sanctioned by grammar is to be pronounced; mlēccha means word which is not sanctioned by grammar. In order that we may not become mlēcchas (the users of corrupt words), grammar is to be studied.
 
 * तेषां प्रधानत्वं च पदपदार्थज्ञानाधीनत्वेनान्तरज्ञत्वात् । यक्ष्यमाणानां च बहिरङ्गशब्दापशब्दप्रयोगविधिनिषेधविषयत्वादानुपङ्गिकत्वं बोध्यम् ।
 
@@ -349,6 +349,10 @@ This stanza seems to be an adaptation of the following stanza found in the प�
 मन्त्रो हीनः स्वरतो वर्णतो वा मिथ्याप्रयुक्तो न तमर्थमाह ।
 
 स वाग्वज्रो यजमानं हिनस्ति यथेन्द्रशत्रुः स्वरतोऽपराधात् ||
+
+A doubt may arise why the incorrect pronunciation of words should bring out the destruction of the sacrificer and not the officiating priest though it is the latter who actually mispronounces the word. Since the priest is only paid for it, neither the gain accrued by the correct pronunciation, nor the loss accrued by the incorrect pronunciation is considered to affect him.
+
+The enumeration of तेऽसुराः and दुष्टः शब्दः is to make the Brāhmaṇas realise that, if they are ignorant of grammar, they will be disqualified to officiate as priests in sacrifices. If, in spite of their ignorance, they are chosen, they will be instrumental in bringing ruin to the sacrificer who chooses them.
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
@@ -403,10 +407,6 @@ Grammar must be studied so that we do not employ flawed words.
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>Subrahmanya Sastri</summary>
-
-A doubt may arise why the incorrect pronunciation of words should bring out the destruction of the sacrificer and not the officiating priest though it is the latter who actually mispronounces the word. Since the priest is only paid for it, neither the gain accrued by the correct pronunciation, nor the loss accrued by the incorrect pronunciation is considered to affect him.
-
-The enumeration of and : is to make the Brāhmanas realise that, if they are ignorant of grammar, they will be disqualified to officiate as priests in sacrifices. If, in spite of their ignorance, they are chosen, they will be instrumental in bringing ruin to the sacrificer who chooses them.
 
 यदधीतम्यदधीतमविज्ञातं निगदेनैव शब्द्यते ।
 
@@ -891,7 +891,7 @@ This is also more or less the same as mentioned in यस्तु
 
 सप्त हस्तासो अस्य – सप्त विभक्तयः । त्रिधा बद्धः, त्रिषु स्थानेषु बद्धः, उरसि कण्ठे शिरसीति । वृषभो, वर्षणात् । रोरवीति, शब्दं करोति । कुत एतत् ? रौतिः शब्दकर्मा | महो देवो मर्त्या आविवेशेति – महान् देवः, शब्दः; मर्त्याः, मरणधर्माणो मनुष्याः; तान् आविवेश | महता देवेन नः साम्यं यथा स्यात् इत्यध्येयं व्याकरणम् ||
 
-The Vṛṣabha which has four horns, three feet, two heads and seven hands and which is bound in three places cries that the Great God entered the mortals. The four horns-the four parts of speech-noun, verb, upasarga (preposition) and nipāta. Its three feet-the three tenses, past, future and present. Two heads-the two kinds of śabda, nitya (eternal) and karya (non-eternal). Its seven hands-the seven cases. It is bound three-fold-It is bound at three placeschest, neck and head. The word vṛṣabha is derived from the root vrş (वृष). The word रोरवीति means 'makes noise.' Whence is it? The root means to make noise. The Great God entered the mortals-the Great God is śabda; the word मर्त्याः literally means mortals and hence men; He entered them. Grammar is to be studied so that we may become one with the Great God.
+The Vṛṣabha which has four horns, three feet, two heads and seven hands and which is bound in three places cries that the Great God entered the mortals. The four horns—the four parts of speech—noun, verb, upasarga (preposition) and nipāta. Its three feet—the three tenses, past, future and present. Two heads—the two kinds of śabda, nitya (eternal) and kārya (non-eternal). Its seven hands—the seven cases. It is bound three-fold—It is bound at three places—chest, neck and head. The word vṛṣabha is derived from the root vṛṣ (वृष्). The word रोरवीति means 'makes noise.' Whence is it? The root रु means to make noise. The Great God entered the mortals—the Great God is śabda; the word मर्त्याः literally means mortals and hence men; He entered them. Grammar is to be studied so that we may become one with the Great God.
 
 महो देव: here refers to शब्दब्रह्म. It has already been mentioned that Indian Grammarians recognise four phases of speech-sound, of which परा is considered to be nitya and the other three पश्यन्ती, मध्यमा and वैखरी are karya. The word पदजातानि in the Bhasya text refers, in the opinion of Nagōji Bhatta, to the four phases of speech-sound, since, otherwise च at the end नामाख्यातोपसर्गनिपाताः cannot be appropriate. But from the following reading of Nirukta चत्वारि पदजातानि नामाख्याते चोपसर्गनिपाताश्च I think Mahābhāṣyakāra also may have had the same reading. Though upasargas are only nipātas at a particular setting, yet they have been mentioned following the maxim called गोबलीवर्दन्याय. साम्यम् is interpreted by Nāgōji Bhatta to refer to सायुज्यम् on the strength of the Karika of Bhartrhari,
 
@@ -919,7 +919,7 @@ There are four kinds of speech-sound, which are seen by those Brāhmaṇas who h
 
 The four kinds of speech-sound-the four kinds are noun, verb, upasarga and nipāta. They are seen by manisins-manisins are those who have controlled their mind.
 
-Three do not exhibit themselves being kept in guhã-three are kept in guha-the meaning of is, they do not operate (i.e.) exhibit. Men speak out the fourth-that which is among men is the fourth phase of the speech-sound. The same Rk is commented upon in Yaska's Nirukta XIII. 1. 9., where चत्वारि पदानि is explained thus :-
+Three do not exhibit themselves being kept in guhā—three are kept in guhā—the meaning of नेङ्गयन्ति is, they do not operate (i.e.) exhibit. Men speak out the fourth—that which is among men is the fourth phase of the speech-sound. The same Ṛk is commented upon in Yāska's Nirukta XIII. 1. 9., where चत्वारि पदानि is explained thus :—
 
 चत्वारि पदानि ओंकारो महाव्याहृतयश्चेत्यार्ष, नामाख्याते च उपसर्गनिपाताश्च इति वैयाकरणाः, मन्त्रः कल्पो ब्राह्मणं चतुर्थो व्यावहारिकीति याज्ञिकाः, ऋचो यजूंषि सामानि चतुर्थो व्यावहारिकीति नैरुक्ताः । etc.
 
@@ -1123,7 +1123,7 @@ The same Rk is commented upon in Nirukta (I. 6. 3) thus :-
 
 Where learned men sift correct words from incorrect ones through knowledge as people the flour of barley meal through sieve, there they, being friends of words or having unblemished knowledge throughout are able to see the true meaning; for the propitious Goddess Lakşmi resides in their speech.
 
-The word is derived from the root and hence literally means that which can be cleaned only with difficulty. Or it is derived from the root has by metathesis, assumed this form and means 'that which is spread.' The word means 'sieve' and it is so since it is wide or perforated. The word means 'learned men.' The word means 'through knowledge.' The expression means 'made words' (i.e.) sifted correct words from incorrect ones. In the expression अत्रा सखायः सख्यानि जानते the word सन्तः is understood after सखायः. अत्र is lengthened to for the sake of metre. Where? (i.e.) to which place does the word refer? That which is difficult of access and which can be achieved only through speech. Who are they? (i.e.) to whom does the word refer? Grammarians. Why is it so? For the propitious Goddess Lakşmi resides in their speech. The word Lakşmi is derived from the root lakṣ which means to shine and hence she becomes the lord. This Rk is found in the Rgveda as the second Rk of 71st sūkta of the 10th Mandala and it is commented upon in Yaska's Nirukta (IV. 2. 1 & 2). The expression सखायः सख्यानि जानते is interpreted in different ways. Sāyaṇācārya gives two interpretations :—(1) They possessing the knowledge of the śastra are able to understand the contents of the śāstra correctly. (2) They being friends, get the fruits to be obtained by the knowledge of speech.
+The word सक्तुः is derived from the root सच् and hence literally means that which can be cleaned only with difficulty. Or it is derived from the root कस्, has by metathesis, assumed this form and means 'that which is spread.' The word तितउ means 'sieve' and it is so since it is wide or perforated. The word धीराः means 'learned men.' The word मनसा means 'through knowledge.' The expression वाचमक्रत means 'made words' (i.e.) sifted correct words from incorrect ones. In the expression अत्रा सखायः सख्यानि जानते the word सन्तः is understood after सखायः. अत्र is lengthened to अत्रा for the sake of metre. Where? (i.e.) to which place does the word अत्र refer? That which is difficult of access and which can be achieved only through speech. Who are they? (i.e.) to whom does the word सखायः refer? Grammarians. Why is it so? For the propitious Goddess Lakşmi resides in their speech. The word Lakşmi is derived from the root lakṣ which means to shine and hence she becomes the lord. This Rk is found in the Rgveda as the second Rk of 71st sūkta of the 10th Mandala and it is commented upon in Yaska's Nirukta (IV. 2. 1 & 2). The expression सखायः सख्यानि जानते is interpreted in different ways. Sāyaṇācārya gives two interpretations :—(1) They possessing the knowledge of the śastra are able to understand the contents of the śāstra correctly. (2) They being friends, get the fruits to be obtained by the knowledge of speech.
 
 सखायः समानख्यानाः शास्त्रादिविषयज्ञानाः, ते सख्यानि तेषु भवानि ज्ञानानि जानते जानन्ति, यद्वा सखायः वाचा बद्धसख्याः ... सख्यानि जानन्ति वाक्ययुक्तानभ्युदयान् लभन्ते ||
 

@@ -13,9 +13,9 @@ The sutras found in the first pada of the first adhyāya of Pāṇini's Aṣṭ�
 
 शब्दविधेव नो भाति राजनीतिरपस्पशा ||
 
-(Śi. II 112) The word is derived from the root which means to refute or to touch upon. This āhnika refutes the arguments of others and touches upon the preliminaries of the śāstra. The second āhnika is named since it deals with the pratyāhāra sutras, , etc.
+(Śi. II 112) The word पस्पशा is derived from the root स्पश् which means to refute or to touch upon. This āhnika refutes the arguments of others and touches upon the preliminaries of the śāstra. The second āhnika is named प्रत्याहाराह्निक since it deals with the pratyāhāra sūtras अइउण्, ऋऌक्, एओङ्, etc.
 
-From the third āhnika onwards discussions on the sutras commencing with are found.
+From the third āhnika onwards discussions on the sūtras commencing with वृद्धिरादैच् are found.
 
 The topics dealt with in the first āhnika are (1) the commencement of the Sastra, (2) the classification of words,
 

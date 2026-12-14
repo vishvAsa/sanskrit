@@ -502,6 +502,8 @@ We comment that all अण्'s except in अणुदित्सवर्ण�
 हैं कि अर्थात्
 
 द्वितीय माह्निक
+
+ञमङणनम् ||७|| झभव् ॥ ८॥
 </details>
 
 <details><summary>Gemini 3.8 Flash</summary>

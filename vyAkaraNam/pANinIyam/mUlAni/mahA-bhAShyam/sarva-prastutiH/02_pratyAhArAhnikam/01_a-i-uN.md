@@ -134,7 +134,7 @@ How is it that mention is made of the difference in abhyantaraprayatna alone and
 
 सत्यमेवमेतत्; वक्ष्यति “तुल्यास्यप्रयत्नं सवर्णम्" इत्यत्र आस्यग्रहणस्य प्रयोजनम् 'आस्ये येषां तुल्यो देशः प्रयत्नश्च ते सवर्णसंज्ञा भवन्ति इति ; बाह्यश्च पुनरास्यात्कालः, तेन स्यादेव कालभिन्नस्य ग्रहणं न पुनर्विवारभिन्नस्य ।
 
-True, so is it; Mahābhāṣyakāra is going to say in the bhāṣya under the sutra तुल्यास्यप्रयत्नं सवर्णम् that the need for the word आस्यम् in the sutra is to suggest that only such sounds as have the same place of articulation and the manner of articulation within the mouth become savarnas. Quantity of a sound is determined outside the mouth. Hence one sound can comprehend another having different quantity but not having different abhyantaraprayatna.
+True, so is it; Mahābhāṣyakāra is going to say in the bhāṣya under the sūtra तुल्यास्यप्रयत्नं सवर्णम् that the need for the word आस्यम् in the sūtra is to suggest that only such sounds as have the same place of articulation and the manner of articulation within the mouth become savarṇas. Quantity of a sound is determined outside the mouth. Hence one sound can comprehend another having different quantity but not having different ābhyantaraprayatna.
 
 किं पुनरिदं विवृतस्योपदिश्यमानस्य प्रयोजनमन्वाख्यायते, आहोस्वित् संवृतस्योपदिश्यमानस्य विवृतोपदेशश्रोद्यते ?
 

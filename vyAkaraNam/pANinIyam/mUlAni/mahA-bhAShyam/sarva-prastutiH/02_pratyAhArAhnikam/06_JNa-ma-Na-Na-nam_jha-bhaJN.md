@@ -113,8 +113,6 @@ Let such be the आगमs which have आगमिनs. Since झ and भू are
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
 
-ञमङणनम् ||७|| झभव् ॥ ८॥
-
 किमर्थमिमौ मुखनासिकावचनावुभावनुबध्येते, न अकार एवानु- बध्येत । कथं यानि मकारेण ग्रहणानि, सन्तु ञकारेण । कथं - 'हलो यमां यमि लोपः' इति । अस्तु ञकारेण । हलो यत्रां यञि लोपः इति । नैवं शक्यम् । झकारभकारपरयोरपि झकारभकारयोर्लोपः प्रसज्येत । न झकारभकारौ झकारभकारयोः स्तः । कथं - पुमः खय्यम्परे इति । एतद्- प्यस्तु ञकारेण 'पुमः खय्य परे' इति । नैवं शक्यम् । झकारभकारपरेऽपि हि खयि रुः प्रसज्येत । न झकारभकारपरः खयस्ति । कथं - 'ङमो ह्रस्वादचि ङमुनित्यम्' इति । एतदप्यस्तु ञकारेण 'ङजो हस्वादचि ङभुण्नित्यम्' इति । नैवं शक्यम् । झकारभकारयोरपि हि पदान्तयोर्झकारभकारावागमौ स्याताम् । न झकारभकारौ पदान्तौ' स्तः । एवमपि पञ्चागमास्त्रय आगमिनो छोड़कर अण प्रत्याहार पूर्व णकार से लिया जाता है और इण परले णकार से ही । ञमङणनम् ॥ ७ ॥ झभव् ॥ ८ ॥
 
 क्या कारण है कि यहाँ दो अनुनासिक म्, अ अनुबन्ध रूप से पढ़े हैं ? क्या एक ही प्रकार अनुबन्ध से काम न चलेगा ? जिन प्रत्याहारों में मकार अनुबन्ध है वहाँ कैसे होगा ? वहाँ भी मकार के स्थान में अकार अनुबन्ध रहे । उदाहरण — हलो यमां यमि लोपः यहाँ मकार प्रत्याहार-सम्पादक अनुबन्ध है, अब इस के हट जाने से शास्त्र कैसे प्रवृत्त होगा ? अकार अनुबन्ध लगा देंगे और हलो यहां यनि लोपः ऐसे पढ़ेंगे । ऐसा नहीं हो सकता । झ भ परे रहते भी पूर्व झ भ का लोप होने लगेगा ।
@@ -342,7 +340,7 @@ are the varttikas of a लोकवार्तिककार other than Katyay
 
 सोऽयमक्षरसमाम्नायो वाक्समाम्नायः पुष्पितः फलितः चन्द्रतारकवत्प्रतिमण्डितो वेदितव्यो ब्रह्मराशिः, सर्ववेदपुण्यफलावाप्तिश्चास्य ज्ञाने भवति, मातापितरौ चास्य स्वर्गे लोके महीयेते
 
-The śāstra through which the knowledge of is got has for its subject where resides ब्रह्मन्. For its sake, for knowing the needed ones and for the sake of simplicity is it (akṣarasamāmnāya) read. This collection of letters which is the collection of speech should be taken to be when it blossoms, fructifies and shines like moon and stars. Its knowledge leads one to realise the fruits realised by the study of all Vedas and his parents thrive well in Heaven.
+The śāstra through which the knowledge of वर्ण is got has for its subject वाक् where resides ब्रह्मन्. For its sake, for knowing the needed ones and for the sake of simplicity is it (akṣarasamāmnāya) read. This collection of letters which is the collection of speech should be taken to be ब्रह्मराशि when it blossoms, fructifies and shines like moon and stars. Its knowledge leads one to realise the fruits realised by the study of all Vēdas and his parents thrive well in Heaven.
 
 प्रत्याहाराह्निकम् ends.
 </details>

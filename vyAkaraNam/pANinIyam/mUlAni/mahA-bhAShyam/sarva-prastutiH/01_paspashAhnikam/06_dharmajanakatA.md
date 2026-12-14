@@ -153,7 +153,7 @@ Since the word is used in the Sangraha as antonym to kārya, we infer that it me
 
 अथवा सन्त्येकपदान्यपि अवधारणानि । तद्यथा- अब्भक्षो वायुभक्ष इति, अप एव भक्षयति, वायुमेव भक्षयति इति गम्यते; एवमिहापि सिद्ध एव, न साध्य इति ॥
 
-Or even single words have the restrictive sense. Ex. अब्भक्षः and वायुभक्षः. They respectively mean, 'one who feeds himself only on water' and 'one who feeds himself only on air.' Similarly the word here means only and not sadhya. The defect that underlies this explanation is this. The words and are compound words, while the word is a single word. In splitting the compound the word which denotes restriction may be brought in. Such is not the case with single words. Hence Mahabhasyakara tries to explain it thus.
+Or even single words have the restrictive sense. Ex. अब्भक्षः and वायुभक्षः. They respectively mean, 'one who feeds himself only on water' and 'one who feeds himself only on air.' Similarly the word सिद्ध here means only सिद्ध and not sādhya. The defect that underlies this explanation is this. The words अब्भक्षः and वायुभक्षः are compound words, while the word सिद्ध is a single word. In splitting the compound the word एव which denotes restriction may be brought in. Such is not the case with single words. Hence Mahābhāṣyakāra tries to explain it thus.
 
 अथवा पूर्वपदलोपोऽत्र द्रष्टव्यः – अत्यन्तसिद्धः सिद्ध इति; तद्यथा देवदत्तो दत्तः, सत्यभामा भामा इति ॥
 
@@ -279,8 +279,6 @@ I है । जैसे- नित्य ( = बार-बार ) हँस�
 ३. जब यह निश्चित हो चुका कि वार्तिक में सिद्ध शब्द नित्य का पर्यायवाची है तो प्रश्न होता है कि शब्दार्थसम्बन्धे इसका जो शब्देऽर्थे सम्बन्धे च ऐसा विग्रह किया गया है सो किसे पदार्थ मान कर किया गया है— जाति ( और आकृति ) अथवा द्रव्य । प्रश्नकर्ता जाति की सिद्धता ( नित्यता) को तो समझ सकता है पर उसे श्राकृति और द्रव्य की नित्यता खटकती है, उसे स्वीकार करने में संकोच है । शब्दार्थसम्बन्धे इस द्वन्द्व के समीप में स्थित सिद्धे इस पद का शब्द, अर्थ,
 
 अथ द्रव्ये पदार्थे कथं विग्रहः कर्तव्यः । सिद्धे शब्दे अर्थसम्वन्धे चेति । नित्यो ह्यर्थवतामर्थैरभिसम्बन्धेः ।
-
-अथवा द्रव्य एव पदार्थे एष विग्रहो न्याय्यः - सिद्धे शब्दे अर्थ सम्बन्धे चेति । द्रव्यं हि नित्यमाकृतिरनित्या । कथं ज्ञायते । एवं हि दृश्यते लोके मृत्कयाचिदाकृत्या युक्ता पिण्डो भवति, पिण्डाकृतिमुपमृद्य घटिकाः क्रियन्ते, घटिकाकृतिमुपमृद्य कुण्डिकाः क्रियन्ते । तथा सुवर्ण कयाचिदा- कृत्या युक्तं पिण्डो भवति, पिण्डाकृतिमुपमृद्य रुचकाः क्रियन्ते, रुचकाकृति- मुपमृद्य कटकाः क्रियन्ते, कटकाकृतिमुपमृद्य स्वस्तिकाः क्रियन्ते । पुनरा-
 </details>
 
 <details><summary>Gemini 3.8 Flash</summary>

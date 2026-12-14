@@ -92,7 +92,7 @@ This will be set aside by the vārttika ऐचोश्चोत्तरभू�
 
 If the view that it may be rejected is held, this too is rejected by the vārttika सिद्धमेङः सस्थानत्वात् + ननु चैडः सस्थानतरावर्ध एकारोऽर्ध ओकारश्च ?
 
-Is it not that 'half e' and 'half o' have their organ of articulation closer to that of and than i and u?
+Is it not that 'half e' and 'half o' have their organ of articulation closer to that of ē and ō than i and u?
 
 न तौ स्तः, यदि हि तौ स्यातां तावेवायमुपदिशेत्
 
@@ -246,8 +246,6 @@ What is the use of reading takāra? If it is to avoid doubt, dakāra also serves
 </details>
 
 <details><summary>चारुदेव-शास्त्री (हिन्दी)</summary>
-
-एओङ् ||३|| ऐ औच् ॥४॥
 
 इदं विचार्यते – इमानि सन्ध्यक्षराणि तपराणि वोपदिश्येरन् पत् ओत् ऐत् औत् च इति, अतपराणि वा यथान्यासम् इति । कश्चात्र विशेषः ।
 
