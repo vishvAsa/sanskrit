@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>&#43;Punctuation on संस्कृते विश्वासटिप्पन्यः</title>
+		<link>https://vishvAsa.github.io/sanskrit/lekhanam/punctuation/</link>
+		<description>Recent content in &#43;Punctuation on संस्कृते विश्वासटिप्पन्यः</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://vishvAsa.github.io/sanskrit/lekhanam/punctuation/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>pada-separation</title>
+				<link>https://vishvAsa.github.io/sanskrit/lekhanam/punctuation/pada-separation/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://vishvAsa.github.io/sanskrit/lekhanam/punctuation/pada-separation/</guid>
+				<description>&lt;h2 id=&#34;असमतपरभष&#34;&gt;अस्मत्परिभाषा&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;रिक्ता पङ्क्तिः = empty line, obtained by pressing Enter key twice.&lt;/li&gt;&#xA;&lt;li&gt;रिक्तस्थानम् = space, obtained by pressing &amp;ldquo;space bar&amp;rdquo; key.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;पदम&#34;&gt;पदम्&lt;/h2&gt;&#xA;&lt;p&gt;सुप्-तिङन्तम् पदम् इति पदसंज्ञा ऽवगन्तव्या। यथा रामः, हरिहरः, लोकेशः इति पदानि। &lt;code&gt;हरिह&lt;/code&gt;, &lt;code&gt;रा&lt;/code&gt;  इति न पदे।&#xA;पदमध्ये रिक्तावकाशो न स्यात्। यथा &lt;code&gt;रा मः&lt;/code&gt;, &lt;code&gt;हरि हरः&lt;/code&gt; इति न लेख्यम्।&lt;/p&gt;&#xA;&lt;p&gt;कदाचित् पदमध्ये &lt;strong&gt;ऽनुचित रिक्तस्थानाभावो&lt;/strong&gt; दृश्येत। यथा&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;मणिबन्धनिमग्नेनहस्तेनादायवैजलम्&lt;/code&gt; इत्य् अत्र&lt;/p&gt;&#xA;&lt;p&gt;&lt;code&gt;मणिबन्धनिमग्नेन हस्तेनादाय वै जलम्&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;इति स्यात्।&lt;br&gt;&#xA;एवं रिक्तस्थानाभावे समीकार्यम्।&lt;/p&gt;&#xA;&lt;p&gt;पदमध्ये रिक्तस्थानयोजने कदापि &lt;strong&gt;वर्णव्यत्यासः न&lt;/strong&gt; कार्यः।&lt;br&gt;&#xA;सन्धि-विभागो नैव कार्यः।  (म → म् अ इति तु न सन्धि-विभागः । यत्र व्याकरणशास्त्रोक्त-विभागः, तत्रैव &amp;ldquo;सन्धि-विभाग&amp;quot;संज्ञा।)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Whitespace</title>
+				<link>https://vishvAsa.github.io/sanskrit/lekhanam/punctuation/whitespace/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://vishvAsa.github.io/sanskrit/lekhanam/punctuation/whitespace/</guid>
+				<description>&lt;h2 id=&#34;उचचरणन-समबनध&#34;&gt;उच्चारणेन सम्बन्धः&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;प्रायः&lt;/strong&gt; सर्वत्र वस्तुतो वाक्यानां लेखने रिक्तस्थानेषु दर्शितेष्व् अपि,&lt;br&gt;&#xA;उच्चारणे तत्कारणाद् विरामो न लक्ष्यते।&lt;br&gt;&#xA;उदाहरणाय, गतवाक्यम् उक्त्वा पश्यतु, साधारण-रीत्या।&lt;br&gt;&#xA;केवलम्, &amp;lsquo;।॥&amp;rsquo; इति चिह्नेन &amp;lsquo;,&amp;rsquo; चिह्नेन च सूचितयोस् स्थानयोश् च विरामो ऽनुभूयते।&lt;br&gt;&#xA;स्वर-व्यत्ययस् तु यथा साधारणं भिन्नपदेषु दृश्यते -&lt;br&gt;&#xA;तत्र न किमप्य् उच्यते।&lt;br&gt;&#xA;कदाचित् तदृश-छिह्नाभावेऽपि विरामो लक्ष्येत, परन्तु &amp;ldquo;तद् रिक्तस्थानस्य कारणाद् एव&amp;rdquo; इति न वक्तुम् अर्हामः। प्रायः तत्र विरामचिह्नयोजनं श्रेयस इति वचनन्तु साधु स्यात्।&lt;/p&gt;&#xA;&lt;p&gt;आङ्ग्लिके ऽपि तथैव। &amp;ldquo;I went to hear the conference call. But it was so noisy that I quit.&amp;rdquo; इति वाक्यं सस्वरं यथासाधारणम् उक्त्वा परीक्षताम्। तत्रापि न कुत्रापि विरामो लक्ष्यते। एवं &amp;ldquo;रिक्तस्थानात् पृथक्पठनं&amp;rdquo; नाम विरामस्वीकृतिर् इति सूचिता चेत् तर्हि, &amp;ldquo;हरिर् आगतः&amp;rdquo; इत्यादौ पृथक्पठनस्य संभावना एव नास्ति।&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
