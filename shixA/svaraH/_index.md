@@ -58,6 +58,7 @@ unicode_script: devanagari
 - ऋग्वेदे शाङ्ख्यानपाठो बान्स्वाडानगरात्। नासदीयसूक्तम् [अत्र](https://www.youtube.com/watch?v=LpLmXwEXbjs) ।
   - सन्नतरम् अपि बहुत्र स्वरितवद् वदन्ति तस्मिन् सम्प्रदाये। यथा "प॒रो यत्" इत्य् [अत्र](https://www.youtube.com/watch?v=LpLmXwEXbjs) । किन्तु दीर्घस्वरितवन्न - यथा आनी॑दवा॒तं इत्य् [अत्र](https://www.youtube.com/watch?v=LpLmXwEXbjs) ।
   - दीर्घेषु दीर्घस्वरितः श्रूयते।
+- pronouncing 2 sannataras in सं॒मा॒तरः॑ is wrong - a consequence of modern likhita-paThana. Only the syllable before the udAtta is sannatara.
 
 
 ##### लिखितपाठजन्य-विकाराः प्रसिद्धाः
