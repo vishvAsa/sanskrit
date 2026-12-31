@@ -1,7 +1,7 @@
 +++
 title = "गीर्वाणपदमञ्जरी"
 unicode_script = "devanagari"
-text_extraction_tools = ["drive 20261230"]
+text_extraction_tools = ["drive 20261230", "chitrapathak 20261231"]
 +++
 
 > **Source**: `vv-pdfs:bhAShA/sanskrit/shAha-up_gIrvANa-pada-vAN-manjaryau.pdf` ([archive.org](https://archive.org/details/Girvana-Padamanjari-Of-Varadaraja-Girvana-Vangmanjari-Of-Dhundikavi-UP-Shah-1958-JOI-7.4/page/n1/mode/2up), ed. Umakant P. Shah, 1958, *JOI* 7.4, pp. 1–18).
@@ -11,8 +11,8 @@ text_extraction_tools = ["drive 20261230"]
 Paid-LLM / visual scan verification pending (do not treat as fully proofread).
 
 - Source: `vv-pdfs:bhAShA/sanskrit/shAha-up_gIrvANa-pada-vAN-manjaryau.pdf` (pp. 1–18; [archive.org](https://archive.org/details/Girvana-Padamanjari-Of-Varadaraja-Girvana-Vangmanjari-Of-Dhundikavi-UP-Shah-1958-JOI-7.4/page/n1/mode/2up)).
-- Done: Fresh per-page Google Drive OCR (`drive 20261230`), cross-checked with Archive.org Tesseract OCR and the `rupavali-works_girvanapadamanjari` witness; footnotes structured as page-scoped Markdown footnotes (page-scoped footnotes); Sanskrit hyphenation and clause soft-breaks applied.
-- Pending (paid vision / human): Visual scan verification against the PDF for pages 2–16 and 18 (especially critical-apparatus footnotes with manuscript sigla `B`, `C`, `N`, `O`, IAST diacritics, and doubtful `[[??]]` spans).
+- Done: Fresh per-page Google Drive OCR (`drive 20261230`) + Kaggle `Chitrapathak-2` VLM OCR (`chitrapathak 20261231`, `shruthiviswanath/chitrapathak-ocr-infer`, 18 pp.), spot-checked visually on pp. 1, 14, 17, and cross-checked with Archive.org Tesseract OCR and `rupavali-works_girvanapadamanjari`; footnotes structured as page-scoped Markdown footnotes; Sanskrit hyphenation and clause soft-breaks applied.
+- Pending (paid vision / human): Visual scan verification against the PDF for remaining pages 2–13, 15–16, 18 (especially critical-apparatus manuscript sigla `B`/`C`/`N`/`O` and IAST diacritics in footnotes).
 
 Remove this block only when the pending pass is completed.
 </details>
@@ -362,7 +362,7 @@ Remove this block only when the pending pass is completed.
 अपामार्ग-गुल्माः सन्ति ।  
 तुलसी-गुल्माः सन्ति ।
 
-[^4_4]: O - [[हातागुल्माः|??]]
+[^4_4]: O - एतागुल्माः
 
 [^4_5]: O - धतूर० B - धत्तूर
 
@@ -473,7 +473,7 @@ Remove this block only when the pending pass is completed.
 भोजनानन्तरम्—
 
 [^5_1]:
-    O - स्थूलरंभाप्रपात्रं दत्वा । पत्रपुटानिदत्वा सर्वसामग्री गृहीत्वा व्यंजनानि दापयित्वा ।
+    O - स्थूलरंभाग्रपात्रं दत्वा । पत्रपुटानिदत्वा सर्वसामग्री गृहीत्वा व्यंजनानि दापयित्वा ।
     B - स्थूलरंभाग्रपत्रं दशपत्रपुटानिदा सर्वसामग्रीसहितव्यञ्जनानि etc.
 
 "अरे स्वामिनां हस्त-प्रक्षालनार्थम् उदकं देयम्[^5_2] ।  
@@ -498,7 +498,7 @@ Remove this block only when the pending pass is completed.
 "भवद्भिः कम्बलोपरि उपविश्यताम् स्वामिनः ।"  
 "उपविश्यते ।"
 
-[^5_4]: C - नारायण नारायण नारायण अतीवसम्भ्रमो०
+[^5_4]: C - नारायण नारायण नारायण अतीतसम्भ्रमो०
 
 कम्बलोपर्य्-उपवेशनानन्तरं गृहमध्ये यावन्तः स्थिताः  
 ते सर्वे नमस्कारार्थम् आगताः ।  
@@ -691,7 +691,7 @@ Remove this block only when the pending pass is completed.
 
 [^8_1]: O & C - गौतमेन०
 
-[^8_2]: O - पूर्व्वेदमयथार्थतः । B - पूर्वं वेदमपार्थतः । C - पूर्वं वेदमपार्श्वतः ।
+[^8_2]: O - पूर्व्वेदमयथार्थतः । B - पूर्वं वेदमपार्थतः । C - पूर्वं वेदमपार्थतः ।
 
 पाराशरोप-पुराणे[^8_3]—
 
@@ -700,7 +700,7 @@ Remove this block only when the pending pass is completed.
 > जैमिनीये च वैयासे विरुद्धांशो न कश्चन ॥  
 > इति ।
 
-[^8_3]: C - पाराशरपुराणे O & B - पाराशरोय(घ)पुराणे
+[^8_3]: C - पाराशरपुराणे O & B - पाराशरोय(प)पुराणे
 
 ब्रह्मवैवर्त्ते काशीमाहात्म्ये—
 
@@ -775,7 +775,7 @@ Remove this block only when the pending pass is completed.
 
 [^9_7]: E.g. Paribhāṣenduśekhara of Nāgoji Bhaṭṭa.
 
-[^9_8]: O omits. Commentaries on Uṇādisūtras, e.g. works of Śvetavanavāsī, Sarvajñanārāyaṇa, Ujjvaladatta, Bhaṭṭoji Dīkṣita.
+[^9_8]: C omits. Commentaries on Uṇādisūtras, e.g. works of Śvetavanavāsī, Sarvajñanārāyaṇa, Ujjvaladatta, Bhaṭṭoji Dīkṣita.
 
 [^9_9]: O omits.
 
@@ -838,13 +838,13 @@ Remove this block only when the pending pass is completed.
 योगे ऽपि [^11_3]व्यास-भाष्य-सहित[^11_4]पातञ्जल-सूत्राण्यपाठिषम् ।  
 [^11_5]योग-वाचस्पतिमपाठिषम् ।
 
-[^11_1]: O omits अपि O - ०सटिप्पणपाठि. Kapila is said to be the propagator of the Sāṃkhya system. Sāṃkhya-sūtras, Kapila-Saṃhitā, Kapila-Pañcarātra etc. are ascribed to him. Ṣaṣṭitantra of Vārṣagaṇya (c. 100 A.D.) and Sāṃkhya-kārikā of Īśvarakṛṣṇa (c. 2nd cent. A.D.) are amongst chief early texts of the system.
+[^11_1]: C omits अपि O - ०सटिप्पणपाठि. Kapila is said to be the propagator of the Sāṃkhya system. Sāṃkhya-sūtras, Kapila-Saṃhitā, Kapila-Pañcarātra etc. are ascribed to him. Ṣaṣṭitantra of Vārṣagaṇya (c. 100 A.D.) and Sāṃkhya-kārikā of Īśvarakṛṣṇa (c. 2nd cent. A.D.) are amongst chief early texts of the system.
 
 [^11_2]: Sāṃkhya-bhāṣya is the bhāṣya by Gauḍapādācārya (c. 600–700 A.D.) on the Sāṃkhyakārikās of Īśvarakṛṣṇa.
 
 [^11_3]: Vyāsa-bhāṣya is the Yogasūtrabhāṣya by Vyāsa (c. 100 A.D.?) on the Yoga-Sūtras of Patañjali.
 
-[^11_4]: O omits योगेऽपि .... योगवाचस्पतिमपाठिषम् ।
+[^11_4]: C omits योगेऽपि .... योगवाचस्पतिमपाठिषम् ।
 
 [^11_5]: Yoga-vācaspati is the Tattva-vaiśāradī, the Yoga-Sūtra-bhāṣya-ṭīkā by Vācaspatimiśra (c. 9th cent. A.D.).
 
@@ -1172,7 +1172,7 @@ Remove this block only when the pending pass is completed.
 [^14_4]केरल-देशे उपरिसुरतं दुराचारः ।  
 कोङ्कणे वृक्षारोहणं दुराचारः ।  
 गुर्जर-देशे[^14_5] चर्मोदक-पानं तृतीयदिने रजस्वलास्नानं दुराचारः ।  
-उत्तर-देशे कलौ मांस-भक्षः[^14_6] दुराचारः ।  
+उत्तर-देशे कलौ मांस-भक्षणं[^14_6] दुराचारः ।  
 [^14_7]पर्वत-देशे क्वचित् कलौ देवरेण सुतोत्पत्तिः दुराचारः ।  
 उत्तर-देशे क्वचित् तु शुष्क-मांस-भक्षणं अत्यन्त-दुराचारः ।  
 [^14_8]मैथिल-गौड-देशे सदा तैल-लेपनं दुराचारः ।  
@@ -1180,16 +1180,16 @@ Remove this block only when the pending pass is completed.
 कान्यकुब्ज-देशे [^14_9]पण्य-स्थ-घृत-पक्व-भक्षणं विवाहादौ  
 भोजन-समये पर-स्पर्शनं[^14_10] च दुराचारः ।  
 उत्कले मुख-सुरतं दुराचारः ।  
-गौड-[^14_11]द्राविड-केरलौत्कल-मैथिलेषु [[पक्वलसूतण्डुलौदन-भोजनं|??]] दुराचारः ।  
+गौड-[^14_11]द्राविड-केरल-उत्कल-मैथिलेषु पक्व-कलम-तण्डुलौदन-भोजनं दुराचारः ।  
 सर्वेषां देशे[^14_12] पथिताम्बूल-भक्षणं दुराचारः ।"
 
 [^14_1]: O - परिन(ण)यनं०
 
-[^14_2]: O - काणाट० B - कर्णाटके०
+[^14_2]: O - काणटि० B - कर्णाटके०
 
 [^14_3]: O - भोजनं दु०
 
-[^14_4]: In C केरल etc. and कोङ्कणे after the reference to कान्यकुब्जदेश.
+[^14_4]: In C केरल etc. and कोङ्कणे० after the reference to कान्यकुब्जदेश.
 
 [^14_5]: B - गुर्जरदेशे.
 
@@ -1199,9 +1199,9 @@ Remove this block only when the pending pass is completed.
 
 [^14_8]: C omits मैथिल........वेदत्यागो दुराचारः ।
 
-[^14_9]: B - पण्यधूत०
+[^14_9]: B - पण्यघृत०
 
-[^14_10]: B - भोजनसमये परस्पर्शन O - भा(भो)जनसमये परस्परदर्शन C - भोजनसमीपे परस्पर्शनं च.
+[^14_10]: B - भोजनसमये परस्पर्शनं O - भा(भो)जनसमये परस्परदर्शनं C - भोजनसमीपे परस्पर्शनं च.
 
 [^14_11]: C - द्रविड०
 
@@ -1266,7 +1266,7 @@ Remove this block only when the pending pass is completed.
 
 [^15_3]: O - मुकारणे लाघवतः खरामः ।
 
-[^15_4]: C - वदं दधीति.
+[^15_4]: C - वेदं दधीति.
 
 "अयं श्लोकः शब्द-कौस्तुभे वर्त्तते, न ज्ञायते वा ।"  
 "तर्हि, एतेषां मध्ये अपशब्दः निष्कासनीयः ।"  
@@ -1286,7 +1286,7 @@ Remove this block only when the pending pass is completed.
 
 [^15_5]: O and B - राधाकृष्णं रुक्मिणीजीविकार्थे । C - धाराकृष्णं रुक्मिणी०
 
-[^15_6]: B - व्यर्थप्रज्ञा पठितं त(नं) च धिग्धिक् । O - वृथा प्राज्ञ पंडितं...
+[^15_6]: B - व्यर्थप्रज्ञां पठितं त(नं) च धिग्धिक् । O - वृथा प्राज्ञ पंडितं...
 
 "अरे वाजपेयिनः, ममाऽपि एतादृशाः कूट-श्लोकाः सहस्रशः आयान्ति ।  
 तेषामर्थः कर्तुं शक्यते वा [न] भवता ।"  
@@ -1383,7 +1383,7 @@ Remove this block only when the pending pass is completed.
 
 [^16_11]: N and B - कूलक० C - कूलेक०
 
-[^16_12]: B - कर्कोटकीशलाटुशलाटुः । Apparently B omits, through scribal error, after कर्कोटकीशला, the syllables टुः राजा. N - राजालाबु०.
+[^16_12]: B - कर्कोटकीशलावुशलाटुः । Apparently B omits, through scribal error, after कर्कोटकीशला, the syllables टुः राजा. N - राजालाबु०.
 
 [^16_13]: B - कठिल्लका० O - कटिल्लक०
 
@@ -1494,7 +1494,7 @@ Remove this block only when the pending pass is completed.
 [[P18]] एतद्दानानन्तरं [^18_1]घृत-पाचित-पर्पटिका-द्वयं प्रत्येकं दत्त्वा  
 नाना-विधान् शाकिनीरसान्दत्त्वा क्वथिकान् पर्यवेविषुः ।
 
-[^18_1]: O - पर्यटिकाद्वयं......नानाविधान्नशाकरसान्दत्वा क्वथिका पर्यावषिषु ।
+[^18_1]: O - पर्यटिकाद्वयं......नानाविधान्नशाकरसान्दत्वा क्वथिका पर्यावेषिषु ।
 
 "कान्कान्क्वथिकान् पर्यवेविषुः[^18_2] ।"  
 "तक्रक्वथिका ।  
@@ -1506,7 +1506,7 @@ Remove this block only when the pending pass is completed.
 
 [^18_2]: O - पर्यवेविषु.
 
-[^18_3]: O - तितिडी० B - तित्रिणी. C - तित्रिणी०
+[^18_3]: O - तिंतिडी० B - तिंत्रिणी० C - तिंत्रिणी०
 
 [^18_4]: C - पर्यवेवेष्य B - पर्यवेविष्य O - पर्यवेष्य । N पर्यवेविष्य.
 
