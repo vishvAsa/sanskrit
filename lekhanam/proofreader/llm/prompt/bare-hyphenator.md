@@ -17,9 +17,9 @@ A word or stem boundary is the point where two words or stems are joined (possib
 
 #### **2. The Separation Principle**
 
-The core of your task is to identify "separable" boundaries and insert the correct separator (a space or a hyphen). Apply these rules to every Sanskrit segment — Devanagari or non-Devanagari (romanized/IAST, Kannada, etc.) — even when embedded inside English or other-language prose; never hyphenate the surrounding non-Sanskrit words.
+The core of your task is to identify "separable" boundaries and insert the correct separator: keep no space inside a *pada*, join compound members with `-` (`पुण्य-पापैः`, `मध्व्-अरिः`) and sub-compound members with `--` (`ब्रह्म-हत्या--गो-वध--गुरु-तल्प-गमन--पापानि`), and insert a space (` `) between separate *padas* and around a non-compound `-` / `—` / `–`. Apply these rules to every Sanskrit segment — Devanagari or non-Devanagari (romanized/IAST, Kannada, etc.) — even when embedded inside English or other-language prose; never hyphenate the surrounding non-Sanskrit words.
 
-The **cardinal rule for inline hyphenation** is: **Do not revert the sandhi.** Within a line, you are splitting the *result* of the sandhi, not undoing it. (Breaking sandhi across a syntactic phrase, clause, or quote newline is allowed — see Step 4.)
+The **cardinal rule for inline hyphenation** is: **Do not revert the sandhi** (`ह्यस्तु` → `ह्य् अस्तु`, never `हि अस्तु`). Within a line, you are splitting the *result* of the sandhi, not undoing it. (Breaking sandhi across a syntactic phrase, clause, or quote newline is allowed — see Step 4.)
 
 #### **3. The Rule of Precedence: Non-Separability is Absolute Inline**
 
@@ -42,6 +42,9 @@ This is the most critical section. For inline hyphenation within a line, the rul
     *   `राम + इति → रामेति`. The boundary `मे` is non-separable.
     *   `सदा + एव → सदैव`. The boundary `दै` is non-separable.
 
+*   **After the 22 Pāṇinian *prādi* upasargas:** `प्र, परा, अप, सम्, अनु, अव, निस्, निर्, दुस्, दुर्, वि, आङ्, नि, अधि, अपि, अति, सु, उत्, अभि, प्रति, परि, उप` stay joined (`समुत्पन्न`, never `सहोत्-पन्न` / `निष्-प्रत्यूह`). (**Not an upasarga:** `कु`, as in `कु-दृष्टिः`, takes `-` normally.)
+*   **Before *taddhita* / *pratyaya* suffixes:** derived stems stay joined (`दौर्जन्यम्`; `रामवत्`, never `राम-वत्`).
+
 **B. Separable Boundaries: These MUST be split if not vetoed by a non-separable rule.**
 
 *   **Vowel to Semivowel (yaṇ sandhi):** The transformed semivowel (`य्` or `व्`) stays with the first word.
@@ -57,10 +60,11 @@ This is the most critical section. For inline hyphenation within a line, the rul
     *   `फलम् + अश्नुते → फलमश्नुते`. Split as `फलम् अश्नुते`.
     *   `अर्थम् + इति → अर्थमिति`. Split as `अर्थम् इति`.
 
-*   **Consonant Assimilation:**
+*   **Consonant Assimilation & *anunāsika* sandhi:**
     *   `तत् + हि → तद्धि`. Split as `तद् धि`.
+    *   `निहतत्वात् + नेट् → निहतत्वान्नेट्`. Split as `निहतत्वान् नेट्` (Pāṇini 8.4.45 — preserve the sandhi-altered `न्`).
 
-*   **Plain `samāsa` concatenation:** Compounds without a non-separable vowel merger split with `-` (e.g., `पुण्य-पापैः`).
+*   **Plain `samāsa` concatenation:** Compounds without a non-separable vowel merger split with `-` (e.g., `पुण्य-पापैः`), and sub-compounds with `--` (e.g., `ब्रह्म-हत्या--गो-वध--गुरु-तल्प-गमन--पापानि`).
 
 ### **Part 2: The Rigorous Processing Workflow**
 
@@ -83,7 +87,7 @@ Follow these steps in strict order. **This is not a set of guidelines; it is an 
 **Step 3: The Core Separation Algorithm**
 For each Sanskrit segment (Devanagari or non-Devanagari, outputting in the original script), iterate through every potential word/stem boundary and apply the following logic:
 
-1.  **First Check (The Veto):** Examine the boundary. Is it a **non-separable** `dīrgha`, `guṇa`, or `vṛddhi` sandhi?
+1.  **First Check (The Veto):** Examine the boundary. Is it a **non-separable** *ekādeśa* (`dīrgha`, `guṇa`, `vṛddhi`), post-*upasarga*, or pre-*taddhita*/*pratyaya* seam?
     *   If **YES**, the Rule of Precedence applies. **Do nothing.** Do not split it. Move to the next boundary.
 2.  **Second Check (Separation):** If the boundary passed the first check (i.e., it is not a non-separable vowel merger), determine if it is one of the **separable** types defined in Part 1, Section 4.B.
     *   If **NO**, do nothing and move on.
